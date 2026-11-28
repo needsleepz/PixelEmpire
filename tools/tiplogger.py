@@ -70,7 +70,7 @@ while not os.path.exists(os.path.join(outdir, "STOP")):
     x, y = cursor()
     # tooltips open to the lower-right of the cursor; only fall back to a wide
     # search (flipped tooltips near the right edge) when nothing is found there
-    box = (x + 8, max(0, y - 4), min(W, x + 800), min(H, y + 400))
+    box = (x + 8, max(0, y - 420), min(W, x + 800), min(H, y + 400))
     img = ImageGrab.grab(bbox=box)
     bb = find_box(np.asarray(img.convert("RGB")))
     if not bb and x > W - 700:
@@ -96,3 +96,4 @@ while not os.path.exists(os.path.join(outdir, "STOP")):
     else:
         last = None
     time.sleep(0.06)
+
