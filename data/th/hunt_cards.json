@@ -1,0 +1,14 @@
+{
+ "note": "ระหว่างล่ามอนในแมพ ทุกครั้งที่ Hunt level อัป เกมจะเสนอการ์ดรูน 3 ใบให้เลือก 1 ใบ (หรือเปิด Auto pick ให้เลือกเอง) การ์ดและ Hunt level จะหายเมื่อกลับเมืองหรือตาย ในเกมมีการ์ดล่าทั้งหมด 33 ใบ ค่าที่แสดงคือค่าที่การ์ดให้ตอน Lv 1 ขณะถูกเสนอ",
+ "cards": [
+  {"name": "Vitality", "type": "บัฟ", "effects": {"Common": "+12% HP สูงสุด", "Rare": "+17% HP สูงสุด"}},
+  {"name": "Expanse", "type": "บัฟ", "effects": {"Common": "+20% ขนาดพื้นที่สกิล"}},
+  {"name": "Magnet", "type": "บัฟ", "effects": {"Common": "+40% ระยะดูดเก็บของ"}},
+  {"name": "Haste", "type": "บัฟ", "effects": {"Common": "+12% ความเร็วโจมตี"}},
+  {"name": "Swiftness", "type": "บัฟ", "effects": {"Epic": "+16% ความเร็วเคลื่อนที่"}},
+  {"name": "Vampirism", "type": "บัฟ", "effects": {"Rare": "+2.1% ดูดเลือด"}},
+  {"name": "Multishot", "type": "บัฟ", "effects": {"Rare": "+1 กระสุน", "Epic": "+1 กระสุน"}},
+  {"name": "Fast Learner", "type": "การ์ดอาชีพ", "effects": {"Common": "+20% ค่าประสบการณ์", "Epic": "+36% ค่าประสบการณ์"}},
+  {"name": "Arc Ring", "type": "อาวุธรูน", "effects": {"Rare": "ดาเมจ 168% ทุก 3.1 วิ"}}
+ ]
+}

@@ -45,7 +45,7 @@
      "row": 0,
      "col": 3,
      "name": "Steadfast",
-     "summary": "+15% max I-IP, immune to knockback",
+     "summary": "+15% max HP, immune to knockback",
      "stats": [
       "+15% Max HP"
      ],
@@ -84,7 +84,7 @@
      "row": 1,
      "col": 1,
      "name": "Retribution",
-     "summary": "When hit, 30% chance to counter-strike nearby enemies for 80% damage (Is cooldown)",
+     "summary": "When hit, 30% chance to counter-strike nearby enemies for 80% damage (1s cooldown)",
      "stats": [],
      "src": "asc1/00009.png"
     },
@@ -194,7 +194,7 @@
      "row": 1,
      "col": 0,
      "name": "Raging Blood",
-     "summary": "Every hit leeches 8% of its damage as HPT but each has a 10% chance to cost you 5% of your HP",
+     "summary": "Every hit leeches 8% of its damage as HP, but each has a 10% chance to cost you 5% of your HP",
      "stats": [],
      "src": "asc1/00020.png"
     },
@@ -202,31 +202,34 @@
      "row": 1,
      "col": 1,
      "name": "Rend",
-     "summary": "Crits make the enemy bleed for 40% of the hit c",
+     "summary": "Crits make the enemy bleed for 40% of the hit o…",
      "stats": [],
-     "src": "asc1/00021.png"
+     "src": "asc1/00021.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 2,
      "name": "Savagery",
-     "summary": "Each skill cast grants +18% attack speed for stacks)",
+     "summary": "Each skill cast grants +18% attack speed for … stacks)",
      "stats": [],
-     "src": "asc1/00022.png"
+     "src": "asc1/00022.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 3,
      "name": "Skull Crusher",
-     "summary": "Hits have a 12% chance to stun the ener",
+     "summary": "Hits have a 12% chance to stun the ene…",
      "stats": [],
-     "src": "asc1/00023.png"
+     "src": "asc1/00023.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 4,
      "name": "Slaughter",
-     "summary": "Killing an enemy with a skill cuts thi by 2s",
+     "summary": "Killing an enemy with a skill cuts that skill's cooldown by 2s",
      "stats": [],
      "src": "asc1/00024.png"
     },
@@ -251,119 +254,133 @@
     {
      "row": 0,
      "col": 0,
-     "name": "Battle Standard +50% str",
-     "summary": "enemy Attack Down",
+     "name": "Rally",
+     "summary": "Battle Standard +50% str…, enemy Attack Down",
      "stats": [
       "+50% Aura Effect"
      ],
-     "src": "asc1/00026.png"
+     "src": "asc1/00026.png",
+     "unverified": true
     },
     {
      "row": 0,
      "col": 1,
      "name": "Veterans",
-     "summary": "Soldiers +40% HP anc",
+     "summary": "Soldiers +40% HP and …",
      "stats": [
       "+40% Pet Damage"
      ],
-     "src": "asc1/00027.png"
+     "src": "asc1/00027.png",
+     "unverified": true
     },
     {
      "row": 0,
      "col": 2,
-     "name": "Iron will",
-     "summary": "+20% armor, +100k",
+     "name": "Iron Will",
+     "summary": "+20% armor, +10% …",
      "stats": [
-      "+10% All Resistant",
+      "+10% All Resistances",
       "+20% Armor"
      ],
-     "src": "asc1/00028.png"
+     "src": "asc1/00028.png",
+     "unverified": true
     },
     {
      "row": 0,
      "col": 3,
      "name": "Tactician",
-     "summary": "Cooldowns -11",
+     "summary": "Cooldowns -12…",
      "stats": [
-      "+12% CD Redu"
+      "+12% CD Reduction"
      ],
-     "src": "asc1/00029.png"
+     "src": "asc1/00029.png",
+     "unverified": true
     },
     {
      "row": 0,
      "col": 4,
-     "name": "War Horr",
-     "summary": "War Cry k Unlocks a:",
+     "name": "War Horn",
+     "summary": "War Cry la…",
      "stats": [
-      "+50% Bufl"
+      "+50% Buff …"
      ],
-     "src": "asc1/00030.png"
+     "src": "asc1/00030.png",
+     "unverified": true
     },
     {
      "row": 0,
      "col": 5,
-     "name": "spoils",
-     "summary": "",
-     "stats": [],
-     "src": "asc1/00031.png"
+     "name": "Spoils",
+     "summary": "+20% …",
+     "stats": [
+      "+20% …"
+     ],
+     "src": "asc1/00031.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 0,
      "name": "War Machine",
-     "summary": "Casting a different skill vv damage (up to 3 stacks)",
+     "summary": "Casting a different skill w… damage (up to 3 stacks)",
      "stats": [],
-     "src": "asc1/00032.png"
+     "src": "asc1/00032.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 1,
      "name": "Retinue",
-     "summary": "Soldiers and pets +40",
+     "summary": "Soldiers and pets +40…",
      "stats": [
       "+40% Pet HP"
      ],
-     "src": "asc1/00033.png"
+     "src": "asc1/00033.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 2,
-     "name": "siege Breaker",
-     "summary": "+25% boss damac",
+     "name": "Siege Breaker",
+     "summary": "+25% boss damage",
      "stats": [
-      "+25% Damage to"
+      "+25% Damage to Bosses"
      ],
-     "src": "asc1/00034.png"
+     "src": "asc1/00034.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 3,
      "name": "Battle Drill",
-     "summary": "+10% armor; nearby enem",
+     "summary": "+10% armor; w… nearby enemi…",
      "stats": [
       "+10% Armor"
      ],
-     "src": "asc1/00035.png"
+     "src": "asc1/00035.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 4,
      "name": "Plunder",
-     "summary": "+25% goi Unlocks a",
+     "summary": "+25% gold …",
      "stats": [
-      "+10%"
+      "+10% Expe…"
      ],
-     "src": "asc1/00036.png"
+     "src": "asc1/00036.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 5,
-     "name": "Shoc",
-     "summary": "+10% back Unlocl",
+     "name": "Shock…",
+     "summary": "+10% a… back 3…",
      "stats": [
-      "+10%"
+      "+10% S…"
      ],
-     "src": "asc1/00037.png"
+     "src": "asc1/00037.png",
+     "unverified": true
     }
    ]
   },
@@ -473,7 +490,7 @@
      "row": 1,
      "col": 4,
      "name": "Phantom Step",
-     "summary": "Dodging leaves an afterimage that explodes after OSs for 100% damage",
+     "summary": "Dodging leaves an afterimage that explodes after 0.5s for 100% damage",
      "stats": [],
      "src": "asc1/00048.png"
     },
@@ -484,7 +501,7 @@
      "summary": "+15% attack speed, cooldowns -6%",
      "stats": [
       "+15% Attack Speed",
-      "CD Reduction"
+      "+6% CD Reduction"
      ],
      "src": "asc1/00049.png"
     }
@@ -527,7 +544,7 @@
     {
      "row": 0,
      "col": 3,
-     "name": "wild Heart",
+     "name": "Wild Heart",
      "summary": "A fainted pet revives after 20s. Swap it out and it stays down; bring it back and the 20s start over.",
      "stats": [],
      "src": "asc1/00053.png"
@@ -543,7 +560,7 @@
     {
      "row": 0,
      "col": 5,
-     "name": "spirit Link",
+     "name": "Spirit Link",
      "summary": "20% of damage you take goes to pets",
      "stats": [],
      "src": "asc1/00055.png"
@@ -562,7 +579,7 @@
     {
      "row": 1,
      "col": 1,
-     "name": "Ihick Hide",
+     "name": "Thick Hide",
      "summary": "Pets +50% HP",
      "stats": [
       "+50% Pet HP"
@@ -608,7 +625,7 @@
      "summary": "+10% all resistances, +8% max HP",
      "stats": [
       "+10% All Resistances",
-      "Max HP"
+      "+8% Max HP"
      ],
      "src": "asc1/00061.png"
     }
@@ -667,7 +684,7 @@
      "row": 0,
      "col": 5,
      "name": "Vanish",
-     "summary": "Cooldowns -10%, +8% move; a dodge roll turns you invisible for ISS (once every IOS)",
+     "summary": "Cooldowns -10%, +8% move; a dodge roll turns you invisible for 1.5s (once every 10s)",
      "stats": [
       "+10% CD Reduction",
       "+8% Move Speed"
@@ -694,7 +711,7 @@
      "row": 1,
      "col": 2,
      "name": "Phantasm",
-     "summary": "Dodging leaves an afterimage that explodes after OSs for 120% damage",
+     "summary": "Dodging leaves an afterimage that explodes after 0.5s for 120% damage",
      "stats": [],
      "src": "asc1/00070.png"
     },
@@ -809,7 +826,7 @@
      "row": 1,
      "col": 1,
      "name": "Mana Overflow",
-     "summary": "A skill that hits 3 or more enemies refunds 30% of its",
+     "summary": "A skill that hits 3 or more enemies refunds 30% of its MP",
      "stats": [],
      "src": "asc2/00008.png"
     },
@@ -918,26 +935,29 @@
     {
      "row": 1,
      "col": 0,
-     "name": "Temporal slip",
-     "summary": "Every hit has a 3% chance to cut your skill cooldow by Is",
+     "name": "Temporal Slip",
+     "summary": "Every hit has a 3% chance to cut your skill cooldow… by 1s",
      "stats": [],
-     "src": "asc2/00019.png"
+     "src": "asc2/00019.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 1,
      "name": "Looped Cast",
-     "summary": "12% chance for a skill to cast a second time at 5 damage",
+     "summary": "12% chance for a skill to cast a second time at 5…% damage",
      "stats": [],
-     "src": "asc2/00020.png"
+     "src": "asc2/00020.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 2,
      "name": "Borrowed Time",
-     "summary": "Falling below 35% HP wraps you in a barrier of max HP (every 30s)",
+     "summary": "Falling below 35% HP wraps you in a barrier … of max HP (every 30s)",
      "stats": [],
-     "src": "asc2/00021.png"
+     "src": "asc2/00021.png",
+     "unverified": true
     },
     {
      "row": 1,
@@ -954,22 +974,24 @@
      "row": 1,
      "col": 4,
      "name": "Mana Clock",
-     "summary": "Skills cost 10% less MP; a skill that hi enemies refunds 25% of its MP",
+     "summary": "Skills cost 10% less MP; a skill that hi… enemies refunds 25% of its MP",
      "stats": [
       "-10% Mana Cost"
      ],
-     "src": "asc2/00023.png"
+     "src": "asc2/00023.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 5,
      "name": "Eternity",
-     "summary": "Cooldowns -5%, and the cooldow higher",
+     "summary": "Cooldowns -5%, and the cooldow… higher",
      "stats": [
-      "CD Reduction",
+      "+5% CD Reduction",
       "+5% Cooldown Cap"
      ],
-     "src": "asc2/00024.png"
+     "src": "asc2/00024.png",
+     "unverified": true
     }
    ]
   },
@@ -982,7 +1004,7 @@
      "row": 0,
      "col": 0,
      "name": "Spellsteel",
-     "summary": "+20% damage, +10% max",
+     "summary": "+20% damage, +10% max HP",
      "stats": [
       "+10% Max HP",
       "+20% Damage"
@@ -995,7 +1017,7 @@
      "name": "Arcane Edge",
      "summary": "+25% crit damage",
      "stats": [
-      "+25% Critical Damagc"
+      "+25% Critical Damage"
      ],
      "src": "asc2/00026.png"
     },
@@ -1013,68 +1035,84 @@
      "row": 0,
      "col": 3,
      "name": "Flicker",
-     "summary": "Blade Dance",
+     "summary": "Blade Dance +…",
      "stats": [],
-     "src": "asc2/00028.png"
+     "src": "asc2/00028.png",
+     "unverified": true
     },
     {
      "row": 0,
      "col": 4,
      "name": "Siphon",
-     "summary": "+2% lifest Unlocks",
+     "summary": "+2% lifesteal …",
      "stats": [
-      "Lifest"
+      "+2% Lifesteal"
      ],
-     "src": "asc2/00029.png"
+     "src": "asc2/00029.png",
+     "unverified": true
     },
-    null,
+    {
+     "row": 0,
+     "col": 5,
+     "name": "Not captured",
+     "summary": "",
+     "stats": [],
+     "src": null,
+     "unverified": true
+    },
     {
      "row": 1,
      "col": 0,
      "name": "Runed Strikes",
-     "summary": "After a skill, your next 3 damage",
+     "summary": "After a skill, your next 3 b… damage",
      "stats": [],
-     "src": "asc2/00030.png"
+     "src": "asc2/00030.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 1,
      "name": "Arc Strike",
-     "summary": "Crits release lightninc 40% damage",
+     "summary": "Crits release lightning … 40% damage",
      "stats": [],
-     "src": "asc2/00031.png"
+     "src": "asc2/00031.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 2,
      "name": "Mana Barrier",
-     "summary": "20% of the dama«",
+     "summary": "20% of the damag… HP",
      "stats": [],
-     "src": "asc2/00032.png"
+     "src": "asc2/00032.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 3,
-     "name": "Blade Rhyth",
-     "summary": "Casting a diffi damage (up t«",
+     "name": "Blade Rhythm",
+     "summary": "Casting a diffe… damage (up to …",
      "stats": [],
-     "src": "asc2/00033.png"
+     "src": "asc2/00033.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 4,
-     "name": "Edge Wa",
-     "summary": "Every 6 cr (stacks to Unlocks",
+     "name": "Edge Wa…",
+     "summary": "Every 6 cr… (stacks to …",
      "stats": [],
-     "src": "asc2/00034.png"
+     "src": "asc2/00034.png",
+     "unverified": true
     },
     {
      "row": 1,
      "col": 5,
-     "name": "Arcan",
-     "summary": "Each stack Unlod",
+     "name": "Arcan…",
+     "summary": "Each s… stacks…",
      "stats": [],
-     "src": "asc2/00035.png"
+     "src": "asc2/00035.png",
+     "unverified": true
     }
    ]
   },
@@ -1107,7 +1145,7 @@
      "row": 0,
      "col": 2,
      "name": "Divine Ward",
-     "summary": "+12% rest +10% HP",
+     "summary": "+12% res, +10% HP",
      "stats": [
       "+10% Max HP",
       "+12% All Resistances"
@@ -1161,7 +1199,7 @@
     {
      "row": 1,
      "col": 2,
-     "name": "spirit Call",
+     "name": "Spirit Call",
      "summary": "Each kill frees a spirit that hunts the nearest enemy for 120% Holy damage",
      "stats": [],
      "src": "asc2/00056.png"
@@ -1189,7 +1227,7 @@
      "row": 1,
      "col": 5,
      "name": "Serene Mind",
-     "summary": "Skills cost less MP, +15% max MP",
+     "summary": "Skills cost 15% less MP, +15% max MP",
      "stats": [
       "+15% Max MP",
       "-15% Mana Cost"
@@ -1217,7 +1255,7 @@
      "row": 0,
      "col": 1,
      "name": "Grave Hunger",
-     "summary": "Skeletons +40% I-IP",
+     "summary": "Skeletons +40% HP",
      "stats": [
       "+40% Pet HP"
      ],
@@ -1245,7 +1283,7 @@
      "row": 0,
      "col": 4,
      "name": "Deathward",
-     "summary": "+15% shadow rest +10% HP",
+     "summary": "+15% shadow res, +10% HP",
      "stats": [
       "+10% Max HP",
       "+15% Shadow Resist"
@@ -1277,7 +1315,7 @@
      "summary": "+25% armor, +5% max HP",
      "stats": [
       "+25% Armor",
-      "Max HP"
+      "+5% Max HP"
      ],
      "src": "asc2/00061.png"
     },
@@ -1293,7 +1331,7 @@
      "row": 1,
      "col": 3,
      "name": "Plague",
-     "summary": "Hits have a 12% chance to poison: 10% of the hit's damage every second for 5st stacking up to 5 times",
+     "summary": "Hits have a 12% chance to poison: 10% of the hit's damage every second for 5s, stacking up to 5 times",
      "stats": [],
      "src": "asc2/00063.png"
     },
@@ -1315,7 +1353,7 @@
      "summary": "+10% move speed, cooldowns -8%",
      "stats": [
       "+10% Move Speed",
-      "CD Reduction"
+      "+8% CD Reduction"
      ],
      "src": "asc2/00065.png"
     }
@@ -1387,7 +1425,7 @@
      "row": 1,
      "col": 0,
      "name": "Blood Price",
-     "summary": "Every hit leeches 6% of its damage as I-IP, but each crit has a 10% chance to cost you 5% of your HP",
+     "summary": "Every hit leeches 6% of its damage as HP, but each crit has a 10% chance to cost you 5% of your HP",
      "stats": [],
      "src": "asc2/00066.png"
     },
@@ -1395,14 +1433,14 @@
      "row": 1,
      "col": 1,
      "name": "Cursed Fang",
-     "summary": "Hits have a 15% chance to poison: 10% of the hit's damage every second for 5st stacking up to 5 times",
+     "summary": "Hits have a 15% chance to poison: 10% of the hit's damage every second for 5s, stacking up to 5 times",
      "stats": [],
      "src": "asc2/00067.png"
     },
     {
      "row": 1,
      "col": 2,
-     "name": "void Barrier",
+     "name": "Void Barrier",
      "summary": "15% of the damage you take is paid from MP instead of HP; +15% Shadow resistance",
      "stats": [
       "+15% Shadow Resist"

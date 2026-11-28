@@ -1,0 +1,34 @@
+{
+ "note": "รายการสินค้าเก็บจากในเกม ร้าน NPC การคราฟต์ และอุปกรณ์ที่ดรอปจะเพิ่มเมื่อพบข้อมูล",
+ "royal_market": {
+  "desc": "Royal Market (ปุ่ม Shop ฝั่งซ้ายของ HUD): ไอเทมและสิทธิพิเศษที่ซื้อด้วย Robux หรือเพชร",
+  "products": [
+   {"type": "พาส", "name": "VIP Pass", "effect": "EXP +50%, ทอง +50% ใช้ร่วมกับ Gold Pass และ EXP Pass ได้", "duration": "ถาวร", "robux": 299},
+   {"type": "พาส", "name": "Gold Pass", "effect": "ทอง +50% (มี VIP ด้วย: ทอง +100%)", "duration": "ถาวร", "robux": 199},
+   {"type": "พาส", "name": "EXP Pass", "effect": "EXP +50% (มี VIP ด้วย: EXP +100%)", "duration": "ถาวร", "robux": 249},
+   {"type": "กระเป๋า", "name": "Bag +100 slots", "effect": "ช่องกระเป๋า +100", "duration": "ถาวร", "robux": 109},
+   {"type": "กระเป๋า", "name": "Bag +200 slots", "effect": "ช่องกระเป๋า +200", "duration": "ถาวร", "robux": 149},
+   {"type": "กระเป๋า", "name": "Bag +300 slots", "effect": "ช่องกระเป๋า +300", "duration": "ถาวร", "robux": 249},
+   {"type": "กระเป๋า", "name": "Portable Storage Pass", "effect": "เปิดคลังเก็บของได้ทุกที่ ใส่ได้เฉพาะของที่ล็อกเก็บแล้ว (secured loot)", "duration": "ถาวร", "robux": 299},
+   {"type": "ยา", "name": "Double Drop Potion", "qty": "5 ขวด", "effect": "อัตราดรอป x2 ขวดละ 15 นาที", "robux": 89},
+   {"type": "ยา", "name": "Swiftstep Potion +100%", "qty": "5 ขวด", "effect": "ความเร็วเคลื่อนที่ +100% ขวดละ 15 นาที", "robux": 39},
+   {"type": "ยา", "name": "Phoenix Revival Potion", "qty": "10 ขวด", "effect": "ฟื้นคืนชีพ 1 ครั้งต่อขวด", "robux": 49},
+   {"type": "หิน", "name": "Upgrade Stone", "qty": "10 ก้อน", "effect": "ใช้ตีบวกอุปกรณ์ที่ช่างตีเหล็ก (Blacksmith)", "diamonds": 129, "robux": 39},
+   {"type": "หิน", "name": "Stat Lock Stone", "qty": "10 ก้อน", "effect": "ล็อกออปชันโบนัส 1 ตัวไว้ตอนรีฟอร์จ", "diamonds": 129, "robux": 39},
+   {"type": "หิน", "name": "Reforge Stone", "qty": "10 ก้อน", "effect": "สุ่มออปชันโบนัสของอุปกรณ์ใหม่ที่ Enchanter", "diamonds": 129, "robux": 39},
+   {"type": "หิน", "name": "Golden Temper Stone", "qty": "10 ก้อน", "effect": "ซ่อมอุปกรณ์ที่แตกจากการตีบวก", "diamonds": 159, "robux": 59},
+   {"type": "หิน", "name": "Ancient Lineage Lockstone", "qty": "1 ก้อน", "effect": "ตัดเผ่า 1 เผ่าออกจากการสุ่มเผ่าครั้งถัดไป", "diamonds": 399, "robux": 99}
+  ],
+  "diamond_packs": [
+   {"diamonds": 100, "bonus": 0, "robux": 99},
+   {"diamonds": 550, "bonus": "500 + 50 (+10%)", "robux": 449},
+   {"diamonds": 1200, "bonus": "1,000 + 200 (+20%)", "robux": 899},
+   {"diamonds": 2500, "bonus": "2,000 + 500 (+25%)", "robux": 1699}
+  ]
+ },
+ "consumables": [
+  {"name": "Small HP Potion", "key": "H", "effect": "ฟื้น HP 114 (25%) สำหรับตัวละครเลเวล 4", "note": "คลิกขวา (หรือลากไปวางที่ช่อง AUTO) เพื่อใช้อัตโนมัติ"},
+  {"name": "Soul Crystal", "key": "T", "tiers": ["Lesser", "Greater", "Grand", "Mythic"], "effect": "จับมอน: เล็งแล้วคลิกมอนสเตอร์ที่ HP ต่ำกว่า 30% เพื่อปา Soul Crystal และจับมาเป็นสัตว์เลี้ยง"},
+  {"name": "Town Portal Scroll", "key": "X", "effect": "วาร์ปกลับเมืองและเก็บของที่ได้ให้ปลอดภัย"}
+ ]
+}

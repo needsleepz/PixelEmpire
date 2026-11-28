@@ -1,0 +1,237 @@
+{
+ "note": "ข้อมูลจาก Codex ในเกม รางวัล = เพชรที่ได้เมื่อเก็บหน้า Codex ของแมพนั้นครบ รายละเอียดมอนสเตอร์จะปลดล็อกหลังล้มมอนตัวนั้นครั้งแรก",
+ "total_monsters": 649,
+ "maps": [
+  {
+   "name": "Whisperwood",
+   "levels": "1-10",
+   "monsters": 17,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Elderwood Deep",
+   "levels": "10-18",
+   "monsters": 17,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Sunscar Oasis",
+   "levels": "15-23",
+   "monsters": 17,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Mirewood Bog",
+   "levels": "18-27",
+   "monsters": 18,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Dunes of Khar",
+   "levels": "23-31",
+   "monsters": 17,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Fallen Outskirts",
+   "levels": "28-36",
+   "monsters": 17,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Emberfall Caldera",
+   "levels": "31-40",
+   "monsters": 18,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Ashen Ruins",
+   "levels": "36-44",
+   "monsters": 17,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Varn Necropolis",
+   "levels": "44-52",
+   "monsters": 17,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Frostvale Hills",
+   "levels": "48-56",
+   "monsters": 17,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Abyssal Rift",
+   "levels": "52-62",
+   "monsters": 18,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Glacier Pass",
+   "levels": "56-63",
+   "monsters": 17,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Crown of Winter",
+   "levels": "63-70",
+   "monsters": 17,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Skyreach Spires",
+   "levels": "66-70",
+   "monsters": 18,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Blightwood Wastes",
+   "levels": "70-78",
+   "monsters": 12,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Bonebleach Barrens",
+   "levels": "76-84",
+   "monsters": 13,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Shardglow Caverns",
+   "levels": "82-90",
+   "monsters": 13,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Starfall Isles",
+   "levels": "88-96",
+   "monsters": 13,
+   "reward": 5,
+   "kind": "field"
+  },
+  {
+   "name": "Coralhollow Reef",
+   "levels": "94-102",
+   "monsters": 14,
+   "reward": 10,
+   "kind": "field"
+  },
+  {
+   "name": "Ashveil Badlands",
+   "levels": "100-108",
+   "monsters": 12,
+   "reward": 10,
+   "kind": "field"
+  },
+  {
+   "name": "The Crimson Deep",
+   "levels": "106-114",
+   "monsters": 13,
+   "reward": 10,
+   "kind": "field"
+  },
+  {
+   "name": "Rimeveil Abyss",
+   "levels": "112-120",
+   "monsters": 13,
+   "reward": 10,
+   "kind": "field"
+  },
+  {
+   "name": "Glimmerfen Hollows",
+   "levels": "118-126",
+   "monsters": 12,
+   "reward": 10,
+   "kind": "field"
+  },
+  {
+   "name": "The Sunforge",
+   "levels": "124-130",
+   "monsters": 13,
+   "reward": 10,
+   "kind": "field"
+  },
+  {
+   "name": "Drumfield Carnival",
+   "levels": "130-180",
+   "monsters": 15,
+   "reward": 10,
+   "kind": "field"
+  },
+  {
+   "name": "Candlewax Abbey",
+   "levels": "180-220",
+   "monsters": 13,
+   "reward": 15,
+   "kind": "field"
+  },
+  {
+   "name": "Toppled Gameboard",
+   "levels": "220-280",
+   "monsters": 16,
+   "reward": 15,
+   "kind": "field"
+  },
+  {
+   "name": "Gilded Glass Palace",
+   "levels": "280-360",
+   "monsters": 13,
+   "reward": 15,
+   "kind": "field"
+  },
+  {
+   "name": "Mossbound Tribunal",
+   "levels": "360-430",
+   "monsters": 13,
+   "reward": 20,
+   "kind": "field"
+  },
+  {
+   "name": "Duskhollow of Lost Things",
+   "levels": "430-490",
+   "monsters": 15,
+   "reward": 20,
+   "kind": "field"
+  },
+  {
+   "name": "Tower of Trials F1-40",
+   "levels": "80-191",
+   "monsters": 96,
+   "reward": 50,
+   "kind": "special"
+  },
+  {
+   "name": "Tower of Trials F41-80",
+   "levels": "196-391",
+   "monsters": 95,
+   "reward": 100,
+   "kind": "special"
+  },
+  {
+   "name": "The Lightless Realm",
+   "levels": "???",
+   "monsters": 4,
+   "reward": 150,
+   "kind": "special"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "note": "แท็บในสมุดเควสต์: Journal, Main Story, Side, Bounties, Tower, Daily รับเควสต์พร้อมกันได้สูงสุด 10 เควสต์",
+ "quests": [
+  {"tab": "เนื้อเรื่องหลัก", "name": "First Steps", "level": 1, "giver": "Elder Rowan", "desc": "ออกทางประตูตะวันตกแล้วกำจัดมอนสเตอร์ 10 ตัวใน Whisperwood", "objective": "กำจัดมอนสเตอร์ 10 ตัวใน Whisperwood", "rewards": ["300 ทอง", "370 XP", "Soul Crystal ×1", "HP Potion ×5"]},
+  {"tab": "เนื้อเรื่องหลัก", "name": "A Loyal Friend", "level": 1, "giver": "Elder Rowan", "desc": "ตีมอนสเตอร์ให้ HP ต่ำกว่า 30% แล้วใช้ Soul Crystal จับมันมาเป็นของคุณ", "objective": "จับมอนสเตอร์ 1 ตัว", "rewards": ["450 XP", "ดอกไม้ ×1", "Soul Crystal ×2"]},
+  {"tab": "เนื้อเรื่องหลัก", "name": "The Job Trial", "level": 8, "desc": "พิสูจน์ฝีมือ: กำจัดมอนสเตอร์ 30 ตัวในป่าฝั่งตะวันตก แล้วเลือกอาชีพเมื่อถึง Lv 10", "objective": "กำจัดมอนสเตอร์ 30 ตัวใน Whisperwood, Elderwood Deep", "rewards": ["500 ทอง", "3,770 XP"]},
+  {"tab": "เนื้อเรื่องหลัก", "name": "Trial of Ascension", "level": 33, "desc": "กำจัดมอนสเตอร์ Lv 28 ขึ้นไป 150 ตัว จากนั้นนำ Ascension Sigil ไปหา Job Master พร้อมสเตตัสหลักถึง 40", "objective": "กำจัดมอนสเตอร์ Lv 28+ จำนวน 150 ตัว", "items_needed": ["Ascension Sigil — ดรอปจากบอส Lv 25 ขึ้นไป โอกาสประมาณ 50% ต่อการล้มบอสหนึ่งครั้ง"]}
+ ]
+}

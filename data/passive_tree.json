@@ -823,7 +823,7 @@
    "kind": "notable",
    "name": "Runed Steel",
    "stats": [
-    "+12% Arm or"
+    "+12% Armor"
    ],
    "desc": [],
    "src": "t0/00017.png"
@@ -1307,10 +1307,10 @@
    "name": "Haste Field",
    "stats": [],
    "desc": [
-    "Each skill cast gives you an",
-    "move speed for 3s."
+    "Each skill cast gives you an… move speed for 3s."
    ],
-   "src": "rG/00041.png"
+   "src": "rG/00041.png",
+   "note": "text cut off"
   },
   {
    "id": 107,
@@ -1497,7 +1497,8 @@
     "+1% Crit Chance"
    ],
    "desc": [],
-   "src": "t0/00050.png"
+   "src": "t0/00050.png",
+   "note": "suspect: same Cheap Shot tooltip as the node at -9.46,-4.59; mirror position is a small node, real content not captured"
   },
   {
    "id": 122,
@@ -1533,8 +1534,7 @@
     "+2% Crit Chance"
    ],
    "desc": [
-    "• Mechanic",
-    "A projectile that kills its target flies on to the next enemy."
+    "Mechanic: A projectile that kills its target flies on to the next enemy."
    ],
    "src": "t0/00054.png"
   },
@@ -1654,9 +1654,7 @@
    "name": "Static Overflow",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "crits release lightning that arcs to 2 nearby enemies for 40%",
-    "damage."
+    "Mechanic: Crits release lightning that arcs to 2 nearby enemies for 40% damage."
    ],
    "src": "rG/00063.png"
   },
@@ -1694,7 +1692,8 @@
    "desc": [
     "Mechanic: Hits have a 5% chance to poison: 10% of the hit's damage every second for 5s, stacking up to 5 times."
    ],
-   "src": "rG/00065.png"
+   "src": "rG/00065.png",
+   "note": "suspect: same Venom Fang tooltip as the node at -4.18,-4.14 (from another tile); one of the two is a different keystone"
   },
   {
    "id": 138,
@@ -2289,8 +2288,7 @@
    "name": "Twin Spell",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Every 4th skill you cast is cast again at 60% damage."
+    "Mechanic: Every 4th skill you cast is cast again at 60% damage."
    ],
    "src": "rG/00014.png"
   },
@@ -2314,9 +2312,7 @@
    "name": "Afterimage",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Dodging leaves an afterimage that explodes after 0.5s for 80%",
-    "damage."
+    "Mechanic: Dodging leaves an afterimage that explodes after 0.5s for 80% damage."
    ],
    "src": "t0/00278.png"
   },
@@ -2328,8 +2324,7 @@
    "name": "Mana Shield",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "20% of the damage you take is paid from MP instead of HP."
+    "Mechanic: 20% of the damage you take is paid from MP instead of HP."
    ],
    "src": "tG/00004.png"
   },
@@ -2440,10 +2435,7 @@
    "name": "Cleaving Strikes",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Melee slashes (sweeping, leaping and dashing strikes, Thousand",
-    "Cuts) also hit enemies around the target for 35% of the damage.",
-    "spinst projectiles and spells don't count."
+    "Mechanic: Melee slashes (sweeping, leaping and dashing strikes, Thousand Cuts) also hit enemies around the target for 35% of the damage. Spins, projectiles and spells don't count."
    ],
    "src": "t0/00103.png"
   },
@@ -2783,8 +2775,7 @@
     "+4% Damage"
    ],
    "desc": [
-    "• Mechanic",
-    "crits make the enemy bleed for 30% of the hit over3s."
+    "Mechanic: Crits make the enemy bleed for 30% of the hit over 3s."
    ],
    "src": "t0/00127.png"
   },
@@ -2941,7 +2932,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "+3% Shadow Damag"
+    "+3% Shadow Damage"
    ],
    "desc": [],
    "src": "rG/00048.png"
@@ -2969,7 +2960,7 @@
    "name": "Duelist",
    "stats": [
     "+2% Crit Chance",
-    "+8% Arm or"
+    "+8% Armor"
    ],
    "desc": [],
    "src": "t0/00130.png"
@@ -2992,8 +2983,7 @@
    "name": "Spellstrike",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "After a skill, your next 3 basic attacks deal +30% damage."
+    "Mechanic: After a skill, your next 3 basic attacks deal +30% damage."
    ],
    "src": "t0/00140.png"
   },
@@ -3143,10 +3133,10 @@
    "name": "Soul Drain",
    "stats": [],
    "desc": [
-    "Hits on Cursed enemies dt",
-    "of the damage."
+    "Hits on Cursed enemies de… of the damage."
    ],
-   "src": "rG/00053.png"
+   "src": "rG/00053.png",
+   "note": "text cut off"
   },
   {
    "id": 256,
@@ -3293,8 +3283,7 @@
    "name": "Sanctified Strikes",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Every 6th hit heals you and nearby allies for 3% of max HP."
+    "Mechanic: Every 6th hit heals you and nearby allies for 3% of max HP."
    ],
    "src": "rG/00030.png"
   },
@@ -3318,8 +3307,7 @@
    "name": "Repel",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Hits have a 5% chance to knock the enemy back 3 units."
+    "Mechanic: Hits have a 5% chance to knock the enemy back 3 units."
    ],
    "src": "t0/00163.png"
   },
@@ -3343,8 +3331,7 @@
    "name": "Overflow",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "A skill that hits 3 or more enemies refunds 25% of its MP."
+    "Mechanic: A skill that hits 3 or more enemies refunds 25% of its MP."
    ],
    "src": "rG/00070.png"
   },
@@ -3613,10 +3600,10 @@
    "name": "Demonic Rebirth",
    "stats": [],
    "desc": [
-    "When you die you rise",
-    "minutes."
+    "When you die you rise… minutes."
    ],
-   "src": "rG/00056.png"
+   "src": "rG/00056.png",
+   "note": "text cut off"
   },
   {
    "id": 294,
@@ -3625,7 +3612,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "+4% Pet Damagc"
+    "+4% Pet Damage"
    ],
    "desc": [],
    "src": "rG/00037.png"
@@ -3770,7 +3757,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "+6% Arm or"
+    "+6% Armor"
    ],
    "desc": [],
    "src": "tE/00001.png"
@@ -3893,7 +3880,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "+6% Arm or"
+    "+6% Armor"
    ],
    "desc": [],
    "src": "t0/00197.png"
@@ -3943,9 +3930,7 @@
    "name": "Seismic Echo",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Every 4th hit sends a shockwave around the target for 60%",
-    "damage."
+    "Mechanic: Every 4th hit sends a shockwave around the target for 60% damage."
    ],
    "src": "t0/00314.png"
   },
@@ -4369,8 +4354,7 @@
    "name": "Concu ssion",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Hits have a 5% chance to stun the enemy for Is."
+    "Mechanic: Hits have a 5% chance to stun the enemy for 1s."
    ],
    "src": "tE/00014.png"
   },
@@ -4382,9 +4366,7 @@
    "name": "Thorn Burst",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Every 5 hits you taket your shield bursts outward for 20% of the",
-    "damage those 5 hits dealt."
+    "Mechanic: Every 5 hits you take, your shield bursts outward for 20% of the damage those 5 hits dealt."
    ],
    "src": "t0/00218.png"
   },
@@ -4407,7 +4389,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "+4% Arm or"
+    "+4% Armor"
    ],
    "desc": [],
    "src": "t0/00219.png"
@@ -4430,12 +4412,12 @@
    "y": 5.759,
    "kind": "notable",
    "name": "HP: your hits heal 4% of the damage dealt and deal 20%",
-   "stats": [],
-   "desc": [
-    "…0% HP: your hits heal 4% of the damage dealt and deal 20% … damage."
+   "stats": [
+    "+0.3% Lifesteal"
    ],
+   "desc": [],
    "src": "t0/00224.png",
-   "note": "name and start cut off (…Feast)"
+   "note": "was a cut-off Blood Feast tooltip; real capture t0/00223 (small node, mirror of a +0.3% Lifesteal node)"
   },
   {
    "id": 360,
@@ -4530,11 +4512,11 @@
    "kind": "notable",
    "name": "Spoils of War",
    "stats": [
-    "+12% Item Rarity",
-    "+5% Damage"
+    "+4% Pet Damage"
    ],
    "desc": [],
-   "src": "t0/00228.png"
+   "src": "t0/00228.png",
+   "note": "duplicate Spoils of War capture; real capture t0/00227 (small node)"
   },
   {
    "id": 368,
@@ -4702,7 +4684,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "+5% Arm or"
+    "+5% Armor"
    ],
    "desc": [],
    "src": "tE/00019.png"
@@ -4726,7 +4708,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "+4% Arm or"
+    "+4% Armor"
    ],
    "desc": [],
    "src": "tE/00029.png"
@@ -4811,11 +4793,11 @@
    "kind": "notable",
    "name": "Deathl",
    "stats": [
-    "+18% Pet ?"
+    "+18% Pet …"
    ],
    "desc": [],
    "src": "rE/00009.png",
-   "note": "name cut off (Death's …)"
+   "note": "name and stat cut off"
   },
   {
    "id": 391,
@@ -5012,10 +4994,11 @@
    "kind": "master",
    "name": "Passiv",
    "stats": [
-    "+4% Pet ?"
+    "+4% Pet …"
    ],
    "desc": [],
-   "src": "rE/00022.png"
+   "src": "rE/00022.png",
+   "note": "stat cut off; small node (kind mis-detected as master, mirror of a small node)"
   },
   {
    "id": 407,
@@ -5025,7 +5008,7 @@
    "name": "Vanguard",
    "stats": [
     "+10% Pet HP",
-    "+15% Arm or"
+    "+15% Armor"
    ],
    "desc": [],
    "src": "tE/00046.png"
@@ -5062,7 +5045,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "+4% Arm or"
+    "+4% Armor"
    ],
    "desc": [],
    "src": "tE/00068.png"
@@ -5147,7 +5130,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "+5% Arm or"
+    "+5% Armor"
    ],
    "desc": [],
    "src": "tE/00071.png"
@@ -5183,10 +5166,11 @@
    "kind": "master",
    "name": "Passi",
    "stats": [
-    "+4% Pet ?"
+    "+4% Pet …"
    ],
    "desc": [],
-   "src": "rE/00023.png"
+   "src": "rE/00023.png",
+   "note": "stat cut off; small node (kind mis-detected as master, mirror of a small node)"
   },
   {
    "id": 421,
@@ -5331,7 +5315,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "+5% Arm or"
+    "+5% Armor"
    ],
    "desc": [],
    "src": "tE/00081.png"
@@ -5367,7 +5351,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "+4% Shadow i"
+    "+4% Shadow Damage"
    ],
    "desc": [],
    "src": "rE/00031.png"
@@ -5491,7 +5475,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "+5% Arm or"
+    "+5% Armor"
    ],
    "desc": [],
    "src": "tE/00116.png"
@@ -5539,7 +5523,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "+5% Arm or"
+    "+5% Armor"
    ],
    "desc": [],
    "src": "tE/00112.png"
@@ -5576,9 +5560,7 @@
    "name": "Rending Pack",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Melee attacks of your pets, summons and raised skeletons also hit",
-    "enemies close to the target for 22% of the damage."
+    "Mechanic: Melee attacks of your pets, summons and raised skeletons also hit enemies close to the target for 22% of the damage."
    ],
    "src": "tE/00109.png"
   },
@@ -5589,7 +5571,7 @@
    "kind": "notable",
    "name": "Unyielding",
    "stats": [
-    "+12% Arm or",
+    "+12% Armor",
     "+6% Block Chance"
    ],
    "desc": [],
@@ -5614,7 +5596,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "+5% Arm or"
+    "+5% Armor"
    ],
    "desc": [],
    "src": "tE/00118.png"
@@ -5663,7 +5645,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "+4% Arm or"
+    "+4% Armor"
    ],
    "desc": [],
    "src": "tE/00133.png"
@@ -5677,7 +5659,7 @@
    "stats": [
     "+10% Healing",
     "+10% Max HP",
-    "+20% Arm or",
+    "+20% Armor",
     "+5% All Resistances"
    ],
    "desc": [],

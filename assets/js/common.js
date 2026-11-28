@@ -26,12 +26,12 @@
       `<li class="muted" style="padding:10px">${LANG === 'th' ? 'ไม่พบผลลัพธ์ ลองคำอื่น' : 'No matches. Try another word.'}</li>`;
   }
   async function open() { await loadIndex(); pal.hidden = false; input.value = ''; render(); input.focus(); }
-  function close() { pal.hidden = true; }
+  function close() { pal.hidden = true; input.blur(); } // a focused hidden input would swallow the '/' shortcut
   document.addEventListener('click', (e) => { if (e.target.closest('[data-open-search]')) { e.preventDefault(); open(); } else if (e.target === pal) close(); });
   input.addEventListener('input', render);
   input.addEventListener('keydown', (e) => {
     const a = [...list.querySelectorAll('a')];
-    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = (sel + (e.key === 'ArrowDown' ? 1 : -1) + a.length) % a.length; a.forEach((x, i) => x.setAttribute('aria-selected', i === sel)); a[sel]?.scrollIntoView({ block: 'nearest' }); }
+    if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && a.length) { e.preventDefault(); sel = (sel + (e.key === 'ArrowDown' ? 1 : -1) + a.length) % a.length; a.forEach((x, i) => x.setAttribute('aria-selected', i === sel)); a[sel]?.scrollIntoView({ block: 'nearest' }); }
     if (e.key === 'Enter' && a[sel]) location.href = a[sel].href;
     if (e.key === 'Escape') close();
   });

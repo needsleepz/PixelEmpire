@@ -1,0 +1,545 @@
+{
+ "note": "ทุกหมวดมี 6 ระดับ และแต่ละระดับให้รางวัลทอง/เพชรเท่ากันทุกหมวด",
+ "achievements": [
+  {
+   "category": "เลเวล",
+   "name": "Rising Adventurer I",
+   "rarity": "Common",
+   "requirement": "อัปเลเวลถึง 10",
+   "target": 10,
+   "gold": 500,
+   "diamonds": 5
+  },
+  {
+   "category": "เลเวล",
+   "name": "Rising Adventurer II",
+   "rarity": "Uncommon",
+   "requirement": "อัปเลเวลถึง 35",
+   "target": 35,
+   "gold": 2000,
+   "diamonds": 10
+  },
+  {
+   "category": "เลเวล",
+   "name": "Rising Adventurer III",
+   "rarity": "Rare",
+   "requirement": "อัปเลเวลถึง 70",
+   "target": 70,
+   "gold": 6000,
+   "diamonds": 15
+  },
+  {
+   "category": "เลเวล",
+   "name": "Rising Adventurer IV",
+   "rarity": "Epic",
+   "requirement": "อัปเลเวลถึง 130",
+   "target": 130,
+   "gold": 20000,
+   "diamonds": 20
+  },
+  {
+   "category": "เลเวล",
+   "name": "Rising Adventurer V",
+   "rarity": "Legendary",
+   "requirement": "อัปเลเวลถึง 300",
+   "target": 300,
+   "gold": 50000,
+   "diamonds": 50
+  },
+  {
+   "category": "เลเวล",
+   "name": "Rising Adventurer VI",
+   "rarity": "GOD",
+   "requirement": "อัปเลเวลถึง 1,000",
+   "target": 1000,
+   "gold": 120000,
+   "diamonds": 150
+  },
+  {
+   "category": "บอส",
+   "name": "Boss Vanquisher I",
+   "rarity": "Common",
+   "requirement": "กำจัดบอส 3 ตัว",
+   "target": 3,
+   "gold": 500,
+   "diamonds": 5
+  },
+  {
+   "category": "บอส",
+   "name": "Boss Vanquisher II",
+   "rarity": "Uncommon",
+   "requirement": "กำจัดบอส 15 ตัว",
+   "target": 15,
+   "gold": 2000,
+   "diamonds": 10
+  },
+  {
+   "category": "บอส",
+   "name": "Boss Vanquisher III",
+   "rarity": "Rare",
+   "requirement": "กำจัดบอส 50 ตัว",
+   "target": 50,
+   "gold": 6000,
+   "diamonds": 15
+  },
+  {
+   "category": "บอส",
+   "name": "Boss Vanquisher IV",
+   "rarity": "Epic",
+   "requirement": "กำจัดบอส 200 ตัว",
+   "target": 200,
+   "gold": 20000,
+   "diamonds": 20
+  },
+  {
+   "category": "บอส",
+   "name": "Boss Vanquisher V",
+   "rarity": "Legendary",
+   "requirement": "กำจัดบอส 600 ตัว",
+   "target": 600,
+   "gold": 50000,
+   "diamonds": 50
+  },
+  {
+   "category": "บอส",
+   "name": "Boss Vanquisher VI",
+   "rarity": "GOD",
+   "requirement": "กำจัดบอส 2,000 ตัว",
+   "target": 2000,
+   "gold": 120000,
+   "diamonds": 150
+  },
+  {
+   "category": "มินิบอส",
+   "name": "Elite Hunter I",
+   "rarity": "Common",
+   "requirement": "กำจัดมินิบอส 5 ตัว",
+   "target": 5,
+   "gold": 500,
+   "diamonds": 5
+  },
+  {
+   "category": "มินิบอส",
+   "name": "Elite Hunter II",
+   "rarity": "Uncommon",
+   "requirement": "กำจัดมินิบอส 25 ตัว",
+   "target": 25,
+   "gold": 2000,
+   "diamonds": 10
+  },
+  {
+   "category": "มินิบอส",
+   "name": "Elite Hunter III",
+   "rarity": "Rare",
+   "requirement": "กำจัดมินิบอส 100 ตัว",
+   "target": 100,
+   "gold": 6000,
+   "diamonds": 15
+  },
+  {
+   "category": "มินิบอส",
+   "name": "Elite Hunter IV",
+   "rarity": "Epic",
+   "requirement": "กำจัดมินิบอส 400 ตัว",
+   "target": 400,
+   "gold": 20000,
+   "diamonds": 20
+  },
+  {
+   "category": "มินิบอส",
+   "name": "Elite Hunter V",
+   "rarity": "Legendary",
+   "requirement": "กำจัดมินิบอส 1,200 ตัว",
+   "target": 1200,
+   "gold": 50000,
+   "diamonds": 50
+  },
+  {
+   "category": "มินิบอส",
+   "name": "Elite Hunter VI",
+   "rarity": "GOD",
+   "requirement": "กำจัดมินิบอส 4,000 ตัว",
+   "target": 4000,
+   "gold": 120000,
+   "diamonds": 150
+  },
+  {
+   "category": "มอนสเตอร์",
+   "name": "Monster Slayer I",
+   "rarity": "Common",
+   "requirement": "ล่ามอนสเตอร์ 500 ตัว (ไม่นับบอส)",
+   "target": 500,
+   "gold": 500,
+   "diamonds": 5
+  },
+  {
+   "category": "มอนสเตอร์",
+   "name": "Monster Slayer II",
+   "rarity": "Uncommon",
+   "requirement": "ล่ามอนสเตอร์ 2,500 ตัว (ไม่นับบอส)",
+   "target": 2500,
+   "gold": 2000,
+   "diamonds": 10
+  },
+  {
+   "category": "มอนสเตอร์",
+   "name": "Monster Slayer III",
+   "rarity": "Rare",
+   "requirement": "ล่ามอนสเตอร์ 10,000 ตัว (ไม่นับบอส)",
+   "target": 10000,
+   "gold": 6000,
+   "diamonds": 15
+  },
+  {
+   "category": "มอนสเตอร์",
+   "name": "Monster Slayer IV",
+   "rarity": "Epic",
+   "requirement": "ล่ามอนสเตอร์ 50,000 ตัว (ไม่นับบอส)",
+   "target": 50000,
+   "gold": 20000,
+   "diamonds": 20
+  },
+  {
+   "category": "มอนสเตอร์",
+   "name": "Monster Slayer V",
+   "rarity": "Legendary",
+   "requirement": "ล่ามอนสเตอร์ 150,000 ตัว (ไม่นับบอส)",
+   "target": 150000,
+   "gold": 50000,
+   "diamonds": 50
+  },
+  {
+   "category": "มอนสเตอร์",
+   "name": "Monster Slayer VI",
+   "rarity": "GOD",
+   "requirement": "ล่ามอนสเตอร์ 500,000 ตัว (ไม่นับบอส)",
+   "target": 500000,
+   "gold": 120000,
+   "diamonds": 150
+  },
+  {
+   "category": "ทุบแร่",
+   "name": "Crystal Prospector I",
+   "rarity": "Common",
+   "requirement": "ทุบแร่ 25 ก้อน",
+   "target": 25,
+   "gold": 500,
+   "diamonds": 5
+  },
+  {
+   "category": "ทุบแร่",
+   "name": "Crystal Prospector II",
+   "rarity": "Uncommon",
+   "requirement": "ทุบแร่ 150 ก้อน",
+   "target": 150,
+   "gold": 2000,
+   "diamonds": 10
+  },
+  {
+   "category": "ทุบแร่",
+   "name": "Crystal Prospector III",
+   "rarity": "Rare",
+   "requirement": "ทุบแร่ 600 ก้อน",
+   "target": 600,
+   "gold": 6000,
+   "diamonds": 15
+  },
+  {
+   "category": "ทุบแร่",
+   "name": "Crystal Prospector IV",
+   "rarity": "Epic",
+   "requirement": "ทุบแร่ 2,500 ก้อน",
+   "target": 2500,
+   "gold": 20000,
+   "diamonds": 20
+  },
+  {
+   "category": "ทุบแร่",
+   "name": "Crystal Prospector V",
+   "rarity": "Legendary",
+   "requirement": "ทุบแร่ 8,000 ก้อน",
+   "target": 8000,
+   "gold": 50000,
+   "diamonds": 50
+  },
+  {
+   "category": "ทุบแร่",
+   "name": "Crystal Prospector VI",
+   "rarity": "GOD",
+   "requirement": "ทุบแร่ 25,000 ก้อน",
+   "target": 25000,
+   "gold": 120000,
+   "diamonds": 150
+  },
+  {
+   "category": "เก็บดอกไม้",
+   "name": "Bloom Keeper I",
+   "rarity": "Common",
+   "requirement": "เก็บดอกไม้ 25 ดอก",
+   "target": 25,
+   "gold": 500,
+   "diamonds": 5
+  },
+  {
+   "category": "เก็บดอกไม้",
+   "name": "Bloom Keeper II",
+   "rarity": "Uncommon",
+   "requirement": "เก็บดอกไม้ 150 ดอก",
+   "target": 150,
+   "gold": 2000,
+   "diamonds": 10
+  },
+  {
+   "category": "เก็บดอกไม้",
+   "name": "Bloom Keeper III",
+   "rarity": "Rare",
+   "requirement": "เก็บดอกไม้ 600 ดอก",
+   "target": 600,
+   "gold": 6000,
+   "diamonds": 15
+  },
+  {
+   "category": "เก็บดอกไม้",
+   "name": "Bloom Keeper IV",
+   "rarity": "Epic",
+   "requirement": "เก็บดอกไม้ 2,500 ดอก",
+   "target": 2500,
+   "gold": 20000,
+   "diamonds": 20
+  },
+  {
+   "category": "เก็บดอกไม้",
+   "name": "Bloom Keeper V",
+   "rarity": "Legendary",
+   "requirement": "เก็บดอกไม้ 8,000 ดอก",
+   "target": 8000,
+   "gold": 50000,
+   "diamonds": 50
+  },
+  {
+   "category": "เก็บดอกไม้",
+   "name": "Bloom Keeper VI",
+   "rarity": "GOD",
+   "requirement": "เก็บดอกไม้ 25,000 ดอก",
+   "target": 25000,
+   "gold": 120000,
+   "diamonds": 150
+  },
+  {
+   "category": "คราฟต์",
+   "name": "Master Artisan I",
+   "rarity": "Common",
+   "requirement": "คราฟต์ 10 ครั้ง",
+   "target": 10,
+   "gold": 500,
+   "diamonds": 5
+  },
+  {
+   "category": "คราฟต์",
+   "name": "Master Artisan II",
+   "rarity": "Uncommon",
+   "requirement": "คราฟต์ 50 ครั้ง",
+   "target": 50,
+   "gold": 2000,
+   "diamonds": 10
+  },
+  {
+   "category": "คราฟต์",
+   "name": "Master Artisan III",
+   "rarity": "Rare",
+   "requirement": "คราฟต์ 200 ครั้ง",
+   "target": 200,
+   "gold": 6000,
+   "diamonds": 15
+  },
+  {
+   "category": "คราฟต์",
+   "name": "Master Artisan IV",
+   "rarity": "Epic",
+   "requirement": "คราฟต์ 750 ครั้ง",
+   "target": 750,
+   "gold": 20000,
+   "diamonds": 20
+  },
+  {
+   "category": "คราฟต์",
+   "name": "Master Artisan V",
+   "rarity": "Legendary",
+   "requirement": "คราฟต์ 2,000 ครั้ง",
+   "target": 2000,
+   "gold": 50000,
+   "diamonds": 50
+  },
+  {
+   "category": "คราฟต์",
+   "name": "Master Artisan VI",
+   "rarity": "GOD",
+   "requirement": "คราฟต์ 5,000 ครั้ง",
+   "target": 5000,
+   "gold": 120000,
+   "diamonds": 150
+  },
+  {
+   "category": "หีบสมบัติ",
+   "name": "Treasure Seeker I",
+   "rarity": "Common",
+   "requirement": "เปิดหีบสมบัติ 10 ใบ",
+   "target": 10,
+   "gold": 500,
+   "diamonds": 5
+  },
+  {
+   "category": "หีบสมบัติ",
+   "name": "Treasure Seeker II",
+   "rarity": "Uncommon",
+   "requirement": "เปิดหีบสมบัติ 50 ใบ",
+   "target": 50,
+   "gold": 2000,
+   "diamonds": 10
+  },
+  {
+   "category": "หีบสมบัติ",
+   "name": "Treasure Seeker III",
+   "rarity": "Rare",
+   "requirement": "เปิดหีบสมบัติ 200 ใบ",
+   "target": 200,
+   "gold": 6000,
+   "diamonds": 15
+  },
+  {
+   "category": "หีบสมบัติ",
+   "name": "Treasure Seeker IV",
+   "rarity": "Epic",
+   "requirement": "เปิดหีบสมบัติ 750 ใบ",
+   "target": 750,
+   "gold": 20000,
+   "diamonds": 20
+  },
+  {
+   "category": "หีบสมบัติ",
+   "name": "Treasure Seeker V",
+   "rarity": "Legendary",
+   "requirement": "เปิดหีบสมบัติ 2,000 ใบ",
+   "target": 2000,
+   "gold": 50000,
+   "diamonds": 50
+  },
+  {
+   "category": "หีบสมบัติ",
+   "name": "Treasure Seeker VI",
+   "rarity": "GOD",
+   "requirement": "เปิดหีบสมบัติ 6,000 ใบ",
+   "target": 6000,
+   "gold": 120000,
+   "diamonds": 150
+  },
+  {
+   "category": "สำรวจ",
+   "name": "Pathfinder I",
+   "rarity": "Common",
+   "requirement": "ค้นพบแมพล่ามอน 3 แห่ง",
+   "target": 3,
+   "gold": 500,
+   "diamonds": 5
+  },
+  {
+   "category": "สำรวจ",
+   "name": "Pathfinder II",
+   "rarity": "Uncommon",
+   "requirement": "ค้นพบแมพล่ามอน 6 แห่ง",
+   "target": 6,
+   "gold": 2000,
+   "diamonds": 10
+  },
+  {
+   "category": "สำรวจ",
+   "name": "Pathfinder III",
+   "rarity": "Rare",
+   "requirement": "ค้นพบแมพล่ามอน 10 แห่ง",
+   "target": 10,
+   "gold": 6000,
+   "diamonds": 15
+  },
+  {
+   "category": "สำรวจ",
+   "name": "Pathfinder IV",
+   "rarity": "Epic",
+   "requirement": "ค้นพบแมพล่ามอน 15 แห่ง",
+   "target": 15,
+   "gold": 20000,
+   "diamonds": 20
+  },
+  {
+   "category": "สำรวจ",
+   "name": "Pathfinder V",
+   "rarity": "Legendary",
+   "requirement": "ค้นพบแมพล่ามอน 20 แห่ง",
+   "target": 20,
+   "gold": 50000,
+   "diamonds": 50
+  },
+  {
+   "category": "สำรวจ",
+   "name": "Pathfinder VI",
+   "rarity": "GOD",
+   "requirement": "ค้นพบแมพล่ามอน 24 แห่ง",
+   "target": 24,
+   "gold": 120000,
+   "diamonds": 150
+  },
+  {
+   "category": "เควสต์",
+   "name": "Oath Keeper I",
+   "rarity": "Common",
+   "requirement": "ทำเควสต์สำเร็จ 10 เควสต์",
+   "target": 10,
+   "gold": 500,
+   "diamonds": 5
+  },
+  {
+   "category": "เควสต์",
+   "name": "Oath Keeper II",
+   "rarity": "Uncommon",
+   "requirement": "ทำเควสต์สำเร็จ 40 เควสต์",
+   "target": 40,
+   "gold": 2000,
+   "diamonds": 10
+  },
+  {
+   "category": "เควสต์",
+   "name": "Oath Keeper III",
+   "rarity": "Rare",
+   "requirement": "ทำเควสต์สำเร็จ 100 เควสต์",
+   "target": 100,
+   "gold": 6000,
+   "diamonds": 15
+  },
+  {
+   "category": "เควสต์",
+   "name": "Oath Keeper IV",
+   "rarity": "Epic",
+   "requirement": "ทำเควสต์สำเร็จ 300 เควสต์",
+   "target": 300,
+   "gold": 20000,
+   "diamonds": 20
+  },
+  {
+   "category": "เควสต์",
+   "name": "Oath Keeper V",
+   "rarity": "Legendary",
+   "requirement": "ทำเควสต์สำเร็จ 750 เควสต์",
+   "target": 750,
+   "gold": 50000,
+   "diamonds": 50
+  },
+  {
+   "category": "เควสต์",
+   "name": "Oath Keeper VI",
+   "rarity": "GOD",
+   "requirement": "ทำเควสต์สำเร็จ 2,000 เควสต์",
+   "target": 2000,
+   "gold": 120000,
+   "diamonds": 150
+  }
+ ]
+}

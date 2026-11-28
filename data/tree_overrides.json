@@ -176,7 +176,8 @@
   "desc": [
    "Mechanic: Hits have a 5% chance to poison: 10% of the hit's damage every second for 5s, stacking up to 5 times."
   ],
-  "name": "Venom Fang"
+  "name": "Venom Fang",
+  "note": "suspect: same Venom Fang tooltip as the node at -4.18,-4.14 (from another tile); one of the two is a different keystone"
  },
  "@3.38,-3.25": {
   "stats": [
@@ -397,12 +398,12 @@
   "name": "Passive"
  },
  "@-10.40,5.76": {
-  "stats": [],
-  "desc": [
-   "…0% HP: your hits heal 4% of the damage dealt and deal 20% … damage."
+  "stats": [
+   "+0.3% Lifesteal"
   ],
-  "note": "name and start cut off (…Feast)",
-  "name": "HP: your hits heal 4% of the damage dealt and deal 20%"
+  "desc": [],
+  "note": "was a cut-off Blood Feast tooltip; real capture t0/00223 (small node, mirror of a +0.3% Lifesteal node)",
+  "name": "Passive"
  },
  "@6.99,6.11": {
   "stats": [
@@ -443,11 +444,11 @@
  },
  "@7.60,7.67": {
   "stats": [
-   "+18% Pet ?"
+   "+18% Pet …"
   ],
   "desc": [],
-  "note": "name cut off (Death's …)",
-  "name": "Deathl"
+  "note": "name and stat cut off",
+  "name": "Death's …"
  },
  "@6.13,7.89": {
   "stats": [
@@ -467,10 +468,11 @@
  },
  "@7.60,8.54": {
   "stats": [
-   "+4% Pet ?"
+   "+4% Pet …"
   ],
   "desc": [],
-  "name": "Passiv"
+  "name": "Passive",
+  "note": "stat cut off; small node (kind mis-detected as master, mirror of a small node)"
  },
  "@6.21,8.62": {
   "stats": [
@@ -482,10 +484,11 @@
  },
  "@7.90,9.10": {
   "stats": [
-   "+4% Pet ?"
+   "+4% Pet …"
   ],
   "desc": [],
-  "name": "Passi"
+  "name": "Passive",
+  "note": "stat cut off; small node (kind mis-detected as master, mirror of a small node)"
  },
  "@6.26,9.31": {
   "stats": [
@@ -526,5 +529,324 @@
   ],
   "desc": [],
   "name": "Hand of the Divine"
+ },
+ "@5.22,-7.18": {
+  "stats": [
+   "+12% Armor"
+  ],
+  "desc": [],
+  "name": "Runed Steel"
+ },
+ "@12.83,0.04": {
+  "stats": [
+   "+3% Shadow Damage"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-7.96,0.09": {
+  "stats": [
+   "+2% Crit Chance",
+   "+8% Armor"
+  ],
+  "desc": [],
+  "name": "Duelist"
+ },
+ "@13.78,2.58": {
+  "stats": [
+   "+4% Pet Damage"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-2.90,3.00": {
+  "stats": [
+   "+6% Armor"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-1.05,3.47": {
+  "stats": [
+   "+6% Armor"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-0.01,5.66": {
+  "stats": [
+   "+4% Armor"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-2.13,7.06": {
+  "stats": [
+   "+5% Armor"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-0.01,7.24": {
+  "stats": [
+   "+4% Armor"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-6.19,8.62": {
+  "stats": [
+   "+10% Pet HP",
+   "+15% Armor"
+  ],
+  "desc": [],
+  "name": "Vanguard"
+ },
+ "@-0.01,8.75": {
+  "stats": [
+   "+4% Armor"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-2.08,9.10": {
+  "stats": [
+   "+5% Armor"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-5.28,9.91": {
+  "stats": [
+   "+5% Armor"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@6.39,9.96": {
+  "stats": [
+   "+4% Shadow Damage"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-2.73,11.08": {
+  "stats": [
+   "+5% Armor"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-4.29,11.30": {
+  "stats": [
+   "+5% Armor"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-4.72,11.77": {
+  "stats": [
+   "+12% Armor",
+   "+6% Block Chance"
+  ],
+  "desc": [],
+  "name": "Unyielding"
+ },
+ "@-1.00,11.82": {
+  "stats": [
+   "+5% Armor"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-0.01,12.16": {
+  "stats": [
+   "+4% Armor"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-5.24,12.38": {
+  "stats": [
+   "+10% Healing",
+   "+10% Max HP",
+   "+20% Armor",
+   "+5% All Resistances"
+  ],
+  "desc": [],
+  "name": "Bulwark of Faith"
+ },
+ "@-0.01,-4.24": {
+  "stats": [
+   "+2% Crit Chance"
+  ],
+  "desc": [
+   "Mechanic: A projectile that kills its target flies on to the next enemy."
+  ],
+  "name": "Ricochet"
+ },
+ "@3.81,-3.78": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Crits release lightning that arcs to 2 nearby enemies for 40% damage."
+  ],
+  "name": "Static Overflow"
+ },
+ "@5.62,-1.65": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Every 4th skill you cast is cast again at 60% damage."
+  ],
+  "name": "Twin Spell"
+ },
+ "@-5.53,-1.60": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Dodging leaves an afterimage that explodes after 0.5s for 80% damage."
+  ],
+  "name": "Afterimage"
+ },
+ "@4.85,-1.59": {
+  "stats": [],
+  "desc": [
+   "Mechanic: 20% of the damage you take is paid from MP instead of HP."
+  ],
+  "name": "Mana Shield"
+ },
+ "@-13.44,-1.21": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Melee slashes (sweeping, leaping and dashing strikes, Thousand Cuts) also hit enemies around the target for 35% of the damage. Spins, projectiles and spells don't count."
+  ],
+  "name": "Cleaving Strikes"
+ },
+ "@-4.33,0.04": {
+  "stats": [
+   "+4% Damage"
+  ],
+  "desc": [
+   "Mechanic: Crits make the enemy bleed for 30% of the hit over 3s."
+  ],
+  "name": "Hemorrhage"
+ },
+ "@-4.18,0.63": {
+  "stats": [],
+  "desc": [
+   "Mechanic: After a skill, your next 3 basic attacks deal +30% damage."
+  ],
+  "name": "Spellstrike"
+ },
+ "@5.07,1.63": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Every 6th hit heals you and nearby allies for 3% of max HP."
+  ],
+  "name": "Sanctified Strikes"
+ },
+ "@-5.63,1.73": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Hits have a 5% chance to knock the enemy back 3 units."
+  ],
+  "name": "Repel"
+ },
+ "@5.57,1.74": {
+  "stats": [],
+  "desc": [
+   "Mechanic: A skill that hits 3 or more enemies refunds 25% of its MP."
+  ],
+  "name": "Overflow"
+ },
+ "@-3.84,3.87": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Every 4th hit sends a shockwave around the target for 60% damage."
+  ],
+  "name": "Seismic Echo"
+ },
+ "@-1.65,5.64": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Hits have a 5% chance to stun the enemy for 1s."
+  ],
+  "name": "Concussion"
+ },
+ "@1.69,5.61": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Every 5 hits you take, your shield bursts outward for 20% of the damage those 5 hits dealt."
+  ],
+  "name": "Thorn Burst"
+ },
+ "@-6.06,11.38": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Melee attacks of your pets, summons and raised skeletons also hit enemies close to the target for 22% of the damage."
+  ],
+  "name": "Rending Pack"
+ },
+ "@-0.01,-7.92": {
+  "stats": [
+   "+10% Lightning Damage",
+   "+2% Crit Chance"
+  ],
+  "desc": [],
+  "name": "Arcane Archer"
+ },
+ "@10.34,-3.10": {
+  "stats": [
+   "+5% Move Speed",
+   "+6% Attack Speed"
+  ],
+  "desc": [],
+  "name": "Accelerate"
+ },
+ "@6.11,6.16": {
+  "stats": [
+   "+15% Pet Damage",
+   "+6% Shadow Damage"
+  ],
+  "desc": [],
+  "name": "Bone Weaver"
+ },
+ "@12.28,-5.19": {
+  "stats": [],
+  "desc": [
+   "Each skill cast gives you an… move speed for 3s."
+  ],
+  "name": "Haste Field",
+  "note": "text cut off"
+ },
+ "@12.48,1.13": {
+  "stats": [],
+  "desc": [
+   "Hits on Cursed enemies de… of the damage."
+  ],
+  "name": "Soul Drain",
+  "note": "text cut off"
+ },
+ "@13.18,2.58": {
+  "stats": [],
+  "desc": [
+   "When you die you rise… minutes."
+  ],
+  "name": "Demonic Rebirth",
+  "note": "text cut off"
+ },
+ "@-9.26,6.31": {
+  "stats": [
+   "+4% Pet Damage"
+  ],
+  "desc": [],
+  "name": "Passive",
+  "note": "duplicate Spoils of War capture; real capture t0/00227 (small node)"
+ },
+ "@-11.25,-4.29": {
+  "stats": [
+   "+1% Crit Chance"
+  ],
+  "desc": [],
+  "name": "Cheap Shot",
+  "note": "suspect: same Cheap Shot tooltip as the node at -9.46,-4.59; mirror position is a small node, real content not captured"
  }
 }

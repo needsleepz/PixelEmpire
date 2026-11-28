@@ -2,9 +2,16 @@
    over the captured inner circle, with game-style links, path preview and stat totals. */
 (async function () {
   const app = document.getElementById('tree-app'); if (!app) return;
-  const { ROOT, esc, store } = window.PE;
+  const { ROOT, esc, store, LANG } = window.PE;
   const I18 = JSON.parse(document.getElementById('tree-i18n').textContent);
-  const [data, atlasMeta] = await Promise.all([fetch(`${ROOT}data/passive_tree.json`).then((r) => r.json()), fetch(`${ROOT}assets/tree/atlas.json`).then((r) => r.json())]);
+  const getJson = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  const treeUrl = `${ROOT}data/passive_tree.json`;
+  const [data, atlasMeta] = await Promise.all([ // translated tree (same ids/edges) for /th, English as fallback
+    LANG !== 'en' ? getJson(`${ROOT}data/${LANG}/passive_tree.json`).catch(() => getJson(treeUrl)) : getJson(treeUrl),
+    getJson(`${ROOT}assets/tree/atlas.json`)]);
+  // search also matches the English text on translated pages (players often type English stat names)
+  const enText = new Map();
+  if (LANG !== 'en') getJson(treeUrl).then((en) => { for (const n of en.nodes) enText.set(n.id, [n.name, ...(n.stats || []), ...(n.desc || [])].join(' ').toLowerCase()); }).catch(() => {});
   const loadImg = (src) => new Promise((ok) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
   const [atlas, core] = await Promise.all([loadImg(`${ROOT}assets/tree/atlas.webp`), loadImg(`${ROOT}assets/tree/core.webp`)]);
 
@@ -178,7 +185,7 @@
     if (e.key === '0') fit();
   });
   searchEl.addEventListener('input', () => {
-    const v = searchEl.value.trim().toLowerCase(); matches = v.length > 1 ? nodes.filter((n) => (n.name + ' ' + n.stats.join(' ') + ' ' + n.desc.join(' ')).toLowerCase().includes(v)) : []; mi = -1;
+    const v = searchEl.value.trim().toLowerCase(); matches = v.length > 1 ? nodes.filter((n) => ((n.name + ' ' + (n.stats || []).join(' ') + ' ' + (n.desc || []).join(' ')).toLowerCase() + ' ' + (enText.get(n.id) || '')).includes(v)) : []; mi = -1;
     searchOut.textContent = v.length > 1 ? `${matches.length}` : ''; draw();
   });
   searchEl.addEventListener('keydown', (e) => { if (e.key === 'Enter' && matches.length) { mi = (mi + 1) % matches.length; const n = matches[mi]; view.x = n.x; view.y = n.y; view.s = Math.max(view.s, 60); searchOut.textContent = `${mi + 1}/${matches.length}`; draw(); } });

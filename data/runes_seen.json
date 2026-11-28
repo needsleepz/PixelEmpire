@@ -1,0 +1,944 @@
+[
+ {
+  "name_th": "ยิงหลายนัด",
+  "name_en_guess": "Multishot",
+  "type_th": "พรเสริม",
+  "type_en": "blessing / passive boon",
+  "rarity_th": "ธรรมดา",
+  "rarity_en": "common",
+  "stars": 1,
+  "effects_by_level": {
+   "1": "กระสุน +1"
+  },
+  "effect_en": {
+   "1": "Projectiles +1"
+  },
+  "sightings": [
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1",
+    "effect_th": "กระสุน +1",
+    "effect_en": "Projectiles +1",
+    "files": [
+     "raw/runes_th/001.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "แม่เหล็ก",
+  "name_en_guess": "Magnet",
+  "type_th": "พรเสริม",
+  "type_en": "blessing / passive boon",
+  "rarity_th": [
+   "ธรรมดา",
+   "หายาก"
+  ],
+  "rarity_en": [
+   "common",
+   "rare"
+  ],
+  "stars": [
+   1,
+   2
+  ],
+  "effects_by_level": {
+   "1": "ระยะเก็บของ +56% [หายาก]",
+   "2": "ระยะเก็บของ +112% [ธรรมดา]"
+  },
+  "effect_en": {
+   "1": "Pickup range +56% [rare]",
+   "2": "Pickup range +112% [common]"
+  },
+  "sightings": [
+   {
+    "rarity_th": "หายาก",
+    "stars": 2,
+    "level_shown": "1",
+    "effect_th": "ระยะเก็บของ +56%",
+    "effect_en": "Pickup range +56%",
+    "files": [
+     "raw/runes_th/001.png",
+     "raw/runes_th/003.png"
+    ]
+   },
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1→2",
+    "effect_th": "ระยะเก็บของ +112%",
+    "effect_en": "Pickup range +112%",
+    "files": [
+     "raw/runes_th/013.png",
+     "raw/runes_th/014.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "วงสายฟ้า",
+  "name_en_guess": "Lightning Ring",
+  "type_th": "อาวุธรูน",
+  "type_en": "rune weapon (auto-attack)",
+  "rarity_th": "หายาก",
+  "rarity_en": "rare",
+  "stars": 2,
+  "effects_by_level": {
+   "1": "ดาเมจ 168% / ทุก 3.1 วิ"
+  },
+  "effect_en": {
+   "1": "168% damage every 3.1 s"
+  },
+  "sightings": [
+   {
+    "rarity_th": "หายาก",
+    "stars": 2,
+    "level_shown": "1",
+    "effect_th": "ดาเมจ 168% / ทุก 3.1 วิ",
+    "effect_en": "168% damage every 3.1 s",
+    "files": [
+     "raw/runes_th/001.png",
+     "raw/runes_th/253.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "สมาธิ",
+  "name_en_guess": "Focus",
+  "type_th": "พรเสริม",
+  "type_en": "blessing / passive boon",
+  "rarity_th": "ธรรมดา",
+  "rarity_en": "common",
+  "stars": 1,
+  "effects_by_level": {
+   "1": "ลดคูลดาวน์ 8%"
+  },
+  "effect_en": {
+   "1": "Cooldown reduction 8%"
+  },
+  "sightings": [
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1",
+    "effect_th": "ลดคูลดาวน์ 8%",
+    "effect_en": "Cooldown reduction 8%",
+    "files": [
+     "raw/runes_th/003.png",
+     "raw/runes_th/010.png",
+     "raw/runes_th/206.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "ฝีเท้าว่องไว",
+  "name_en_guess": "Swift Feet",
+  "type_th": "พรเสริม",
+  "type_en": "blessing / passive boon",
+  "rarity_th": [
+   "ธรรมดา",
+   "หายาก",
+   "มหากาพย์"
+  ],
+  "rarity_en": [
+   "common",
+   "rare",
+   "epic"
+  ],
+  "stars": [
+   1,
+   2,
+   3
+  ],
+  "effects_by_level": {
+   "1": "ความเร็วเดิน +11% [หายาก] | ความเร็วเดิน +14% [มหากาพย์]",
+   "2": "ความเร็วเดิน +29% [ธรรมดา]"
+  },
+  "effect_en": {
+   "1": "Move speed +11% [rare] | Move speed +14% [epic]",
+   "2": "Move speed +29% [common]"
+  },
+  "sightings": [
+   {
+    "rarity_th": "มหากาพย์",
+    "stars": 3,
+    "level_shown": "1",
+    "effect_th": "ความเร็วเดิน +14%",
+    "effect_en": "Move speed +14%",
+    "files": [
+     "raw/runes_th/003.png",
+     "raw/runes_th/288.png"
+    ]
+   },
+   {
+    "rarity_th": "หายาก",
+    "stars": 2,
+    "level_shown": "1",
+    "effect_th": "ความเร็วเดิน +11%",
+    "effect_en": "Move speed +11%",
+    "files": [
+     "raw/runes_th/011.png"
+    ]
+   },
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1→2",
+    "effect_th": "ความเร็วเดิน +29%",
+    "effect_en": "Move speed +29%",
+    "files": [
+     "raw/runes_th/345.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "ขวานบูมเมอแรง",
+  "name_en_guess": "Boomerang Axe",
+  "type_th": "อาวุธรูน",
+  "type_en": "rune weapon (auto-attack)",
+  "rarity_th": [
+   "ธรรมดา",
+   "หายาก"
+  ],
+  "rarity_en": [
+   "common",
+   "rare"
+  ],
+  "stars": [
+   1,
+   2
+  ],
+  "effects_by_level": {
+   "1": "ดาเมจ 125% / ทุก 2.2 วิ [ธรรมดา] | ดาเมจ 175% / ทุก 2.2 วิ [หายาก]"
+  },
+  "effect_en": {
+   "1": "125% damage every 2.2 s [common] | 175% damage every 2.2 s [rare]"
+  },
+  "sightings": [
+   {
+    "rarity_th": "หายาก",
+    "stars": 2,
+    "level_shown": "1",
+    "effect_th": "ดาเมจ 175% / ทุก 2.2 วิ",
+    "effect_en": "175% damage every 2.2 s",
+    "files": [
+     "raw/runes_th/004.png",
+     "raw/runes_th/005.png",
+     "raw/runes_th/012.png"
+    ]
+   },
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1",
+    "effect_th": "ดาเมจ 125% / ทุก 2.2 วิ",
+    "effect_en": "125% damage every 2.2 s",
+    "files": [
+     "raw/runes_th/253.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "ปัญญา",
+  "name_en_guess": "Wisdom",
+  "type_th": "พรเสริม",
+  "type_en": "blessing / passive boon",
+  "rarity_th": "ธรรมดา",
+  "rarity_en": "common",
+  "stars": 1,
+  "effects_by_level": {
+   "3": "EXP +42% สูงสุด"
+  },
+  "effect_en": {
+   "3": "EXP +42% (MAX level)"
+  },
+  "sightings": [
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "2→3",
+    "effect_th": "EXP +42% สูงสุด",
+    "effect_en": "EXP +42% (MAX level)",
+    "files": [
+     "raw/runes_th/004.png",
+     "raw/runes_th/005.png",
+     "raw/runes_th/013.png",
+     "raw/runes_th/014.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "เรียนรู้ไว",
+  "name_en_guess": "Quick Learner",
+  "type_th": "การ์ดอาชีพ",
+  "type_en": "class card",
+  "rarity_th": [
+   "ธรรมดา",
+   "หายาก"
+  ],
+  "rarity_en": [
+   "common",
+   "rare"
+  ],
+  "stars": [
+   1,
+   2
+  ],
+  "effects_by_level": {
+   "2": "EXP +56% [หายาก]",
+   "3": "EXP +84% [ธรรมดา]"
+  },
+  "effect_en": {
+   "2": "EXP +56% [rare]",
+   "3": "EXP +84% [common]"
+  },
+  "sightings": [
+   {
+    "rarity_th": "หายาก",
+    "stars": 2,
+    "level_shown": "1→2",
+    "effect_th": "EXP +56%",
+    "effect_en": "EXP +56%",
+    "files": [
+     "raw/runes_th/004.png",
+     "raw/runes_th/005.png"
+    ]
+   },
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "2→3",
+    "effect_th": "EXP +84%",
+    "effect_en": "EXP +84%",
+    "files": [
+     "raw/runes_th/011.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "พละกำลัง",
+  "name_en_guess": "Might",
+  "type_th": "พรเสริม",
+  "type_en": "blessing / passive boon",
+  "rarity_th": [
+   "ธรรมดา",
+   "หายาก"
+  ],
+  "rarity_en": [
+   "common",
+   "rare"
+  ],
+  "stars": [
+   1,
+   2
+  ],
+  "effects_by_level": {
+   "1": "ดาเมจ +15% [ธรรมดา]",
+   "2": "ดาเมจ +30% [ธรรมดา]",
+   "3": "ดาเมจ +63% (▲ หายาก) [หายาก]",
+   "4": "ดาเมจ +84% [ธรรมดา]"
+  },
+  "effect_en": {
+   "1": "Damage +15% [common]",
+   "2": "Damage +30% [common]",
+   "3": "Damage +63% (card tagged '▲ Rare' = rarity upgrade) [rare]",
+   "4": "Damage +84% [common]"
+  },
+  "sightings": [
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1",
+    "effect_th": "ดาเมจ +15%",
+    "effect_en": "Damage +15%",
+    "files": [
+     "raw/runes_th/006.png",
+     "raw/runes_th/007.png"
+    ]
+   },
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1→2",
+    "effect_th": "ดาเมจ +30%",
+    "effect_en": "Damage +30%",
+    "files": [
+     "raw/runes_th/008.png",
+     "raw/runes_th/009.png"
+    ]
+   },
+   {
+    "rarity_th": "หายาก",
+    "stars": 2,
+    "level_shown": "2→3",
+    "effect_th": "ดาเมจ +63% (▲ หายาก)",
+    "effect_en": "Damage +63% (card tagged '▲ Rare' = rarity upgrade)",
+    "files": [
+     "raw/runes_th/012.png"
+    ]
+   },
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "3→4",
+    "effect_th": "ดาเมจ +84%",
+    "effect_en": "Damage +84%",
+    "files": [
+     "raw/runes_th/345.png",
+     "raw/runes_th/402.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "ปราการ",
+  "name_en_guess": "Bulwark",
+  "type_th": "พรเสริม",
+  "type_en": "blessing / passive boon",
+  "rarity_th": [
+   "ธรรมดา",
+   "หายาก"
+  ],
+  "rarity_en": [
+   "common",
+   "rare"
+  ],
+  "stars": [
+   1,
+   2
+  ],
+  "effects_by_level": {
+   "1": "ต้านทานทุกธาตุ +4% / เกราะ +15% [ธรรมดา] | ต้านทานทุกธาตุ +6% / เกราะ +21% [หายาก]"
+  },
+  "effect_en": {
+   "1": "All elemental resistance +4%, Armor +15% [common] | All elemental resistance +6%, Armor +21% [rare]"
+  },
+  "sightings": [
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1",
+    "effect_th": "ต้านทานทุกธาตุ +4% / เกราะ +15%",
+    "effect_en": "All elemental resistance +4%, Armor +15%",
+    "files": [
+     "raw/runes_th/006.png",
+     "raw/runes_th/007.png",
+     "raw/runes_th/010.png"
+    ]
+   },
+   {
+    "rarity_th": "หายาก",
+    "stars": 2,
+    "level_shown": "1",
+    "effect_th": "ต้านทานทุกธาตุ +6% / เกราะ +21%",
+    "effect_en": "All elemental resistance +6%, Armor +21%",
+    "files": [
+     "raw/runes_th/512.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "บ่อพิษ",
+  "name_en_guess": "Poison Pool",
+  "type_th": "อาวุธรูน",
+  "type_en": "rune weapon (auto-attack)",
+  "rarity_th": "หายาก",
+  "rarity_en": "rare",
+  "stars": 2,
+  "effects_by_level": {
+   "1": "ดาเมจ 38% / ทุก 4.0 วิ"
+  },
+  "effect_en": {
+   "1": "38% damage every 4.0 s"
+  },
+  "sightings": [
+   {
+    "rarity_th": "หายาก",
+    "stars": 2,
+    "level_shown": "1",
+    "effect_th": "ดาเมจ 38% / ทุก 4.0 วิ",
+    "effect_en": "38% damage every 4.0 s",
+    "files": [
+     "raw/runes_th/006.png",
+     "raw/runes_th/007.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "แวมไพร์",
+  "name_en_guess": "Vampire",
+  "type_th": "พรเสริม",
+  "type_en": "blessing / passive boon",
+  "rarity_th": "หายาก",
+  "rarity_en": "rare",
+  "stars": 2,
+  "effects_by_level": {
+   "1": "ดูดเลือด +2.1%"
+  },
+  "effect_en": {
+   "1": "Lifesteal +2.1%"
+  },
+  "sightings": [
+   {
+    "rarity_th": "หายาก",
+    "stars": 2,
+    "level_shown": "1",
+    "effect_th": "ดูดเลือด +2.1%",
+    "effect_en": "Lifesteal +2.1%",
+    "files": [
+     "raw/runes_th/008.png",
+     "raw/runes_th/009.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "ศรวิญญาณ",
+  "name_en_guess": "Spirit Arrow",
+  "type_th": "พรเสริม",
+  "type_en": "blessing / passive boon",
+  "rarity_th": "ธรรมดา",
+  "rarity_en": "common",
+  "stars": 1,
+  "effects_by_level": {
+   "1": "+1 ทะลุทุกตัว"
+  },
+  "effect_en": {
+   "1": "+1 pierce (passes through all)"
+  },
+  "sightings": [
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1",
+    "effect_th": "+1 ทะลุทุกตัว",
+    "effect_en": "+1 pierce (passes through all)",
+    "files": [
+     "raw/runes_th/008.png",
+     "raw/runes_th/009.png",
+     "raw/runes_th/010.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "แม่นยำ",
+  "name_en_guess": "Precision",
+  "type_th": "พรเสริม",
+  "type_en": "blessing / passive boon",
+  "rarity_th": [
+   "ธรรมดา",
+   "หายาก"
+  ],
+  "rarity_en": [
+   "common",
+   "rare"
+  ],
+  "stars": [
+   1,
+   2
+  ],
+  "effects_by_level": {
+   "1": "โอกาสคริ +4.0% [ธรรมดา] | โอกาสคริ +5.6% [หายาก]"
+  },
+  "effect_en": {
+   "1": "Crit chance +4.0% [common] | Crit chance +5.6% [rare]"
+  },
+  "sightings": [
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1",
+    "effect_th": "โอกาสคริ +4.0%",
+    "effect_en": "Crit chance +4.0%",
+    "files": [
+     "raw/runes_th/011.png",
+     "raw/runes_th/446.png"
+    ]
+   },
+   {
+    "rarity_th": "หายาก",
+    "stars": 2,
+    "level_shown": "1",
+    "effect_th": "โอกาสคริ +5.6%",
+    "effect_en": "Crit chance +5.6%",
+    "files": [
+     "raw/runes_th/512.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "เร่งความเร็ว",
+  "name_en_guess": "Haste",
+  "type_th": "พรเสริม",
+  "type_en": "blessing / passive boon",
+  "rarity_th": "ธรรมดา",
+  "rarity_en": "common",
+  "stars": 1,
+  "effects_by_level": {
+   "1": "ความเร็วโจมตี +12%"
+  },
+  "effect_en": {
+   "1": "Attack speed +12%"
+  },
+  "sightings": [
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1",
+    "effect_th": "ความเร็วโจมตี +12%",
+    "effect_en": "Attack speed +12%",
+    "files": [
+     "raw/runes_th/012.png",
+     "raw/runes_th/206.png",
+     "raw/runes_th/446.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "เศษน้ำแข็ง",
+  "name_en_guess": "Ice Shards",
+  "type_th": "อาวุธรูน",
+  "type_en": "rune weapon (auto-attack)",
+  "rarity_th": [
+   "ธรรมดา",
+   "หายาก"
+  ],
+  "rarity_en": [
+   "common",
+   "rare"
+  ],
+  "stars": [
+   1,
+   2
+  ],
+  "effects_by_level": {
+   "1": "ดาเมจ 65% x4 / ทุก 2.4 วิ [ธรรมดา]",
+   "2": "ดาเมจ 80% x5 / ทุก 2.4 วิ [ธรรมดา]",
+   "3": "ดาเมจ 133% x6 / ทุก 2.4 วิ (▲ หายาก) [หายาก]",
+   "4": "ดาเมจ 154% x7 / ทุก 2.4 วิ [ธรรมดา]",
+   "5": "ดาเมจ 175% x8 / ทุก 2.4 วิ [หายาก]"
+  },
+  "effect_en": {
+   "1": "65% damage x4 every 2.4 s [common]",
+   "2": "80% damage x5 every 2.4 s [common]",
+   "3": "133% damage x6 every 2.4 s (rarity upgrade to Rare) [rare]",
+   "4": "154% damage x7 every 2.4 s [common]",
+   "5": "175% damage x8 every 2.4 s [rare]"
+  },
+  "sightings": [
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1",
+    "effect_th": "ดาเมจ 65% x4 / ทุก 2.4 วิ",
+    "effect_en": "65% damage x4 every 2.4 s",
+    "files": [
+     "raw/runes_th/013.png",
+     "raw/runes_th/014.png"
+    ]
+   },
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1→2",
+    "effect_th": "ดาเมจ 80% x5 / ทุก 2.4 วิ",
+    "effect_en": "80% damage x5 every 2.4 s",
+    "files": [
+     "raw/runes_th/108.png"
+    ]
+   },
+   {
+    "rarity_th": "หายาก",
+    "stars": 2,
+    "level_shown": "2→3",
+    "effect_th": "ดาเมจ 133% x6 / ทุก 2.4 วิ (▲ หายาก)",
+    "effect_en": "133% damage x6 every 2.4 s (rarity upgrade to Rare)",
+    "files": [
+     "raw/runes_th/253.png"
+    ]
+   },
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "3→4",
+    "effect_th": "ดาเมจ 154% x7 / ทุก 2.4 วิ",
+    "effect_en": "154% damage x7 every 2.4 s",
+    "files": [
+     "raw/runes_th/345.png"
+    ]
+   },
+   {
+    "rarity_th": "หายาก",
+    "stars": 2,
+    "level_shown": "4→5",
+    "effect_th": "ดาเมจ 175% x8 / ทุก 2.4 วิ",
+    "effect_en": "175% damage x8 every 2.4 s",
+    "files": [
+     "raw/runes_th/446.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "ชีวิตชีวา",
+  "name_en_guess": "Vitality",
+  "type_th": "พรเสริม",
+  "type_en": "blessing / passive boon",
+  "rarity_th": "ธรรมดา",
+  "rarity_en": "common",
+  "stars": 1,
+  "effects_by_level": {
+   "1": "HP สูงสุด +12%"
+  },
+  "effect_en": {
+   "1": "Max HP +12%"
+  },
+  "sightings": [
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1",
+    "effect_th": "HP สูงสุด +12%",
+    "effect_en": "Max HP +12%",
+    "files": [
+     "raw/runes_th/108.png",
+     "raw/runes_th/288.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "น้ำพุศักดิ์สิทธิ์",
+  "name_en_guess": "Holy Fountain",
+  "type_th": "อาวุธรูน",
+  "type_en": "rune weapon (auto-attack)",
+  "rarity_th": "ธรรมดา",
+  "rarity_en": "common",
+  "stars": 1,
+  "effects_by_level": {
+   "1": "ดาเมจ 33% / ทุก 6.0 วิ"
+  },
+  "effect_en": {
+   "1": "33% damage every 6.0 s"
+  },
+  "sightings": [
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1",
+    "effect_th": "ดาเมจ 33% / ทุก 6.0 วิ",
+    "effect_en": "33% damage every 6.0 s",
+    "files": [
+     "raw/runes_th/108.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "วิญญาณเปลวไฟ",
+  "name_en_guess": "Flame Spirit",
+  "type_th": "อาวุธรูน",
+  "type_en": "rune weapon (auto-attack)",
+  "rarity_th": [
+   "ธรรมดา",
+   "หายาก"
+  ],
+  "rarity_en": [
+   "common",
+   "rare"
+  ],
+  "stars": [
+   1,
+   2
+  ],
+  "effects_by_level": {
+   "1": "ดาเมจ 140% / ทุก 1.7 วิ [หายาก]",
+   "2": "ดาเมจ 168% x2 / ทุก 1.5 วิ [ธรรมดา]"
+  },
+  "effect_en": {
+   "1": "140% damage every 1.7 s [rare]",
+   "2": "168% damage x2 every 1.5 s [common]"
+  },
+  "sightings": [
+   {
+    "rarity_th": "หายาก",
+    "stars": 2,
+    "level_shown": "1",
+    "effect_th": "ดาเมจ 140% / ทุก 1.7 วิ",
+    "effect_en": "140% damage every 1.7 s",
+    "files": [
+     "raw/runes_th/148.png"
+    ]
+   },
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1→2",
+    "effect_th": "ดาเมจ 168% x2 / ทุก 1.5 วิ",
+    "effect_en": "168% damage x2 every 1.5 s",
+    "files": [
+     "raw/runes_th/512.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "โชคลาภ",
+  "name_en_guess": "Fortune",
+  "type_th": "พรเสริม",
+  "type_en": "blessing / passive boon",
+  "rarity_th": [
+   "ธรรมดา",
+   "หายาก"
+  ],
+  "rarity_en": [
+   "common",
+   "rare"
+  ],
+  "stars": [
+   1,
+   2
+  ],
+  "effects_by_level": {
+   "1": "โชคการ์ด +10 / โอกาสของหายาก +10% [ธรรมดา] | โชคการ์ด +14 / โอกาสของหายาก +14% [หายาก]"
+  },
+  "effect_en": {
+   "1": "Card luck +10, rare-drop chance +10% [common] | Card luck +14, rare-drop chance +14% [rare]"
+  },
+  "sightings": [
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1",
+    "effect_th": "โชคการ์ด +10 / โอกาสของหายาก +10%",
+    "effect_en": "Card luck +10, rare-drop chance +10%",
+    "files": [
+     "raw/runes_th/148.png"
+    ]
+   },
+   {
+    "rarity_th": "หายาก",
+    "stars": 2,
+    "level_shown": "1",
+    "effect_th": "โชคการ์ด +14 / โอกาสของหายาก +14%",
+    "effect_en": "Card luck +14, rare-drop chance +14%",
+    "files": [
+     "raw/runes_th/205.png",
+     "raw/runes_th/206.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "ดาบวน",
+  "name_en_guess": "Whirling Blades",
+  "type_th": "อาวุธรูน",
+  "type_en": "rune weapon (auto-attack)",
+  "rarity_th": [
+   "ธรรมดา",
+   "หายาก"
+  ],
+  "rarity_en": [
+   "common",
+   "rare"
+  ],
+  "stars": [
+   1,
+   2
+  ],
+  "effects_by_level": {
+   "1": "ดาเมจ 47% x2 [ธรรมดา] | ดาเมจ 66% x2 [หายาก]"
+  },
+  "effect_en": {
+   "1": "47% damage x2 [common] | 66% damage x2 [rare]"
+  },
+  "sightings": [
+   {
+    "rarity_th": "หายาก",
+    "stars": 2,
+    "level_shown": "1",
+    "effect_th": "ดาเมจ 66% x2",
+    "effect_en": "66% damage x2",
+    "files": [
+     "raw/runes_th/148.png"
+    ]
+   },
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1",
+    "effect_th": "ดาเมจ 47% x2",
+    "effect_en": "47% damage x2",
+    "files": [
+     "raw/runes_th/402.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "แผ่ขยาย",
+  "name_en_guess": "Expansion",
+  "type_th": "พรเสริม",
+  "type_en": "blessing / passive boon",
+  "rarity_th": "หายาก",
+  "rarity_en": "rare",
+  "stars": 2,
+  "effects_by_level": {
+   "1": "พื้นที่สกิล +28%"
+  },
+  "effect_en": {
+   "1": "Skill area +28%"
+  },
+  "sightings": [
+   {
+    "rarity_th": "หายาก",
+    "stars": 2,
+    "level_shown": "1",
+    "effect_th": "พื้นที่สกิล +28%",
+    "effect_en": "Skill area +28%",
+    "files": [
+     "raw/runes_th/288.png"
+    ]
+   }
+  ]
+ },
+ {
+  "name_th": "อสนีบาต",
+  "name_en_guess": "Thunderbolt",
+  "type_th": "อาวุธรูน",
+  "type_en": "rune weapon (auto-attack)",
+  "rarity_th": "ธรรมดา",
+  "rarity_en": "common",
+  "stars": 1,
+  "effects_by_level": {
+   "1": "ดาเมจ 150% / ทุก 1.7 วิ"
+  },
+  "effect_en": {
+   "1": "150% damage every 1.7 s"
+  },
+  "sightings": [
+   {
+    "rarity_th": "ธรรมดา",
+    "stars": 1,
+    "level_shown": "1",
+    "effect_th": "ดาเมจ 150% / ทุก 1.7 วิ",
+    "effect_en": "150% damage every 1.7 s",
+    "files": [
+     "raw/runes_th/402.png"
+    ]
+   }
+  ]
+ }
+]

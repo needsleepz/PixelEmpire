@@ -7,6 +7,8 @@
   const COL = { STR: 'var(--str)', DEX: 'var(--dex)', INT: 'var(--int)', FAI: 'var(--fai)', VIT: 'var(--vit)' };
   const th = LANG === 'th';
   const st = Object.assign({ race: 'Orc', level: 10, attrs: { STR: 5, DEX: 5, INT: 5, FAI: 5, VIT: 5 }, tree: store.get('lastTree', '') || '' }, store.get('sim', {}));
+  if (!races.races.some((r) => r.name === st.race)) st.race = (races.races.find((r) => r.name === 'Orc') || races.races[0]).name;
+  st.attrs = Object.assign({ STR: 5, DEX: 5, INT: 5, FAI: 5, VIT: 5 }, st.attrs); st.tree = String(st.tree || '');
   host.innerHTML = `
   <section class="win" style="padding:6px"><div class="win-title">${th ? 'ตัวละคร' : 'Character'}</div>
     <label>${th ? 'เผ่า' : 'Race'} <select id="s-race" class="chip" style="width:100%;height:42px">${races.races.map((r) => `<option ${r.name === st.race ? 'selected' : ''}>${esc(r.name)}</option>`).join('')}</select></label>
@@ -16,7 +18,7 @@
     <div id="s-attrs" style="margin-top:8px"></div></section>
   <section class="win" style="padding:6px"><div class="win-title">Passive Tree</div>
     <input id="s-tree" class="chip" style="width:100%;height:42px" placeholder="${th ? 'วางลิงก์จากหน้า Passive Tree' : 'Paste a link from the Passive Tree page'}" value="${esc(st.tree)}">
-    <p style="margin-top:8px"><a href="../tree/${esc(st.tree)}">${th ? 'เปิด Passive Tree' : 'Open the Passive Tree'}</a></p>
+    <p style="margin-top:8px"><a id="s-tree-link" href="../tree/">${th ? 'เปิด Passive Tree' : 'Open the Passive Tree'}</a></p>
     <div id="s-out"></div></section>`;
   const $ = (s) => host.querySelector(s);
   function parse(s) { const m = s.match(/^([+-]?\d+(?:\.\d+)?)(%?)\s+(.+)$/); return m ? { v: parseFloat(m[1]), pct: !!m[2], label: m[3].trim() } : null; }
@@ -33,7 +35,7 @@
     const add = new Map(); const put = (label, v, pct) => { const k = (pct ? '%' : '') + label; const c = add.get(k) || { label, pct, v: 0 }; c.v += v; add.set(k, c); };
     const at = { ...st.attrs };
     for (const b of race.bonuses) { const p = parse(b); if (!p) continue; if (A.includes(p.label)) at[p.label] += p.v; else if (p.label === 'All Attributes') A.forEach((a) => (at[a] += p.v)); else put(p.label, p.v, p.pct); }
-    const ids = (st.tree.match(/b=([0-9a-z.]+)/) || [])[1]; const set = new Set(ids ? ids.split('.').map((s) => parseInt(s, 36)) : []);
+    const ids = (st.tree.match(/b=([0-9a-z.]+)/) || [])[1]; $('#s-tree-link').href = '../tree/' + (ids ? `?b=${ids}` : ''); const set = new Set(ids ? ids.split('.').map((s) => parseInt(s, 36)) : []);
     const picked = tree.nodes.filter((n) => set.has(n.id));
     for (const n of picked) for (const s of n.stats) { const p = parse(s); if (!p) continue; if (A.includes(p.label)) at[p.label] += p.v; else put(p.label, p.v, p.pct); }
     const pct = (k) => (add.get('%' + k)?.v || 0) / 100;

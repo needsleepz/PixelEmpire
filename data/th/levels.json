@@ -1,0 +1,26 @@
+{
+  "title": "เลเวล & EXP",
+  "intro": "EXP ที่ต้องใช้ในแต่ละเลเวล ค่า HP และ MP พื้นฐานตามเลเวล และเลเวลสำคัญสำหรับเปลี่ยนอาชีพและ Ascendancy",
+  "max_level": 100,
+  "exp_known": [
+    {"level": 4, "exp": 2111, "source": "แถบ EXP ของตัวละครเลเวล 4"},
+    {"level": 5, "exp": 3449, "source": "แถบ EXP ของตัวละครเลเวล 5"}
+  ],
+  "exp_note": "เฉพาะแถวที่มีป้าย ยืนยันแล้ว เท่านั้นที่อ่านจากในเกมจริง แถวอื่นทั้งหมดเป็นค่าประมาณจากเส้นโค้งกำลัง (EXP ถึงเลเวลถัดไป = a × Lv^b) ที่ฟิตผ่านจุดที่รู้ค่า ตัวเลขเลเวลสูงจึงเป็นแค่แนวทางคร่าว ๆ จนกว่าจะวัดเลเวลอื่นเพิ่ม",
+  "party_bonus": 1.38,
+  "party_note": "ล่าแบบปาร์ตี้ EXP ที่ได้จะคูณ ×1.38 ทำให้แต่ละเลเวลฟาร์มน้อยลงราว 28%",
+  "base_hp": {"base": 108, "per_level": 12},
+  "base_mp": {"base": 56, "per_level": 4},
+  "base_note": "HP และ MP พื้นฐานก่อนรวมแอตทริบิวต์ เผ่า และพาสซีฟ บวก 3 HP ต่อ STR, 15 HP ต่อ VIT, 4 MP ต่อ INT และ 2 MP ต่อ FAI",
+  "milestones": [
+    {"level": 10, "title": "เปลี่ยนอาชีพครั้งแรก", "desc": "ทำเควสต์ The Job Trial ให้จบและถึง Lv 10 แล้วเลือก Warrior, Ranger, Mage หรือ Acolyte กับครูอาชีพในเมือง", "quest": "The Job Trial"},
+    {"level": 35, "title": "Ascendancy", "desc": "ทำเควสต์ Trial of Ascension ให้จบ นำ Ascension Sigil และแอตทริบิวต์หลัก 40+ ไปหาครูอาชีพเพื่อเลือก 1 ใน 3 Ascendancy", "quest": "Trial of Ascension"}
+  ],
+  "labels": {
+    "known": "ยืนยันแล้ว", "estimated": "ประมาณ", "level": "Lv", "to_next": "EXP ถึงเลเวลถัดไป", "total": "EXP สะสม",
+    "party": "EXP เมื่อเล่นปาร์ตี้", "hp": "HP พื้นฐาน", "mp": "MP พื้นฐาน", "milestone": "เหตุการณ์สำคัญ",
+    "curve": "เส้นโค้งที่ฟิต", "table": "ตารางเลเวล", "milestones": "เลเวลสำคัญ", "calc": "คำนวณ EXP",
+    "from": "จาก Lv", "to": "ถึง Lv", "solo": "เล่นเดี่ยว", "with_party": "เล่นปาร์ตี้", "asc_points": "แต้ม Ascendancy",
+    "class_change": "เปลี่ยนอาชีพ", "asc": "Ascendancy", "kind": "ที่มา", "est_mark": "≈"
+  }
+}

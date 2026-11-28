@@ -116,8 +116,24 @@ def icon(name, depth, size=32, alt=""):
     return f'<img class="pix" src="{rel(depth)}assets/ui/hud/{name}.png" width="{size}" height="{size}" alt="{e(alt)}" loading="lazy">'
 
 
+# Thai meta descriptions for section pages whose generator passes an English string (avoids duplicate TH/EN descriptions).
+DESC_TH = {
+    "asc": "โหนด Ascendancy ของ Pixel Empire ครบทั้ง 12 สาย: Paladin, Berserker, Warlord, Marksman, Beastmaster, Shadowstalker, Elementalist, Chronomancer, Spellblade, Saint, Necromancer, Warlock",
+    "skills": "สกิลอาชีพและสกิลเผ่าทั้งหมดของ Pixel Empire พร้อมค่า MP คูลดาวน์ และคำอธิบาย",
+    "maps": "แผนที่ทั้งหมดของ Pixel Empire พร้อมช่วงเลเวล จำนวนมอนสเตอร์ และรางวัล Codex ตั้งแต่ Whisperwood ถึง Tower of Trials",
+    "items": "ราคาสินค้า Royal Market ของ Pixel Empire (Robux และเพชร) แพ็กเพชร และของใช้ทั้งหมด",
+    "quests": "เควสต์หลักของ Pixel Empire: เป้าหมาย NPC และรางวัล",
+    "ach": "ความสำเร็จทั้ง 60 รายการของ Pixel Empire พร้อมเงื่อนไขและรางวัลทอง/เพชร และเช็กลิสต์เก็บความคืบหน้า",
+    "cards": "การ์ดล่า (การ์ดรูน) ของ Pixel Empire ที่สุ่มให้เลือกระหว่างล่ามอน พร้อมเอฟเฟกต์ตามระดับความหายาก",
+    "stats": "เอฟเฟกต์ของแอตทริบิวต์ (STR, DEX, INT, FAI, VIT) และสูตรคำนวณสเตตัสที่ตรวจสอบแล้วของ Pixel Empire",
+    "sim": "จำลอง Build ของ Pixel Empire: รวมเผ่า แต้มสเตตัส และ Passive Tree เป็นแผ่นสเตตัสเดียว",
+}
+
+
 def layout(lang, key, title, desc, body, depth, sub="", crumbs=None, jsonld=None, page_cls="", scripts=(), img=None, head_extra=""):
     t = T[lang]
+    if lang == "th" and not sub and key in DESC_TH and desc.isascii():
+        desc = DESC_TH[key]
     other = "en" if lang == "th" else "th"
     path = PATH[key] + sub
     canon = f"{BASE}/{lang}/{path}"
