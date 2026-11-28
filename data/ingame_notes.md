@@ -114,3 +114,65 @@ Note: Equip best sometimes needs a second click (first click only shows the tool
 
 Mirewood bosses (verified 2026-11-28/29): Rotheart the Bog Mother Lv29 and Sszarak the Lizard King Lv29 roam the whole map (Drowned Grove, Rotwood Hollow, Witch's Stilt-Hut) and repeatedly follow players to the central waystone and the south (town) gate. A Lv41 Warrior (4,116 HP, Mirewood chest) + Lv42 Mage die in seconds inside their red zones. Town Warp Scroll (X) does not start while in combat. Safe escape: walk out the south gate into Eldoria or use the waystone E twice.
 EXP falls off sharply once you outlevel a zone: Lv41 in Mirewood (Lv18-27) gives +30 to +300 per pack vs +2,000-4,300 at Lv30-33.
+
+## World map: zones around Eldoria (seen 2026-11-29, Lv41-42)
+
+Map labels read from the EN client (Larisse) and TH client (Nerissa).
+
+| EN | TH | Level |
+|---|---|---|
+| Mirewood Bog | หนองมิเรวูด | 18-27 |
+| Fallen Outskirts | ชานเมืองล่มสลาย | 28-36 |
+| Ashen Ruins | (ซาก)เมืองเถ้าธุลี | 36-44 |
+| Necropolis | - | 44-52 |
+| Abyssal Rift | - | 52-62 |
+| Emberfall Caldera | ปล่องภูเขาไฟเอมเบอร์ฟอลล์ | - |
+| Rimeveil Abyss | ห้วงเหวม่านน้ำแข็ง | 112-120 |
+| ...en Hollows | ...ทยกลิมเมอร์เฟน | 118-126 |
+| The Crimson Deep | ห้วงลึกโลหิต | 106-? |
+| Eldoria (capital) | เมืองหลวงเอลโดเรีย | town |
+
+Sub-areas:
+- **Mirewood:**
+  - Drowned Grove = ป่าจมน้ำ
+  - Witch's Stilt-Hut = กระท่อมแม่มดกลางหนอง
+  - Lilypad Shallows = ท้องน้ำบัวสาย
+  - Rotwood Hollow = โพรงไม้ผุ
+- **Fallen Outskirts:**
+  - Old Farmstead = ฟาร์มเก่า
+  - Crow's Field = ทุ่งอีกา
+  - Broken Mill = โรงสีพัง
+  - Hollow Chapel = โบสถ์ร้าง
+- **Ashen Ruins:**
+  - Fallen Barracks = ค่ายทหารล่มสลาย
+  - Ashen Market = ตลาดเถ้าธุลี
+- **Emberfall Caldera:**
+  - Obsidian Field = ทุ่งหินออบซิเดียน
+  - Magma Falls = น้ำตกแมกมา
+- **Whisperwood:** Mushroom Glade, Scarecrow Field, Old Stone Circle, Brookside
+- **Abyssal Rift:** Eldritch Sanctum, Maw of the Rift
+
+Map tooltips (hover a zone label):
+- **Ashen Ruins:**
+  - Mobs: Skeleton Soldier, Wraith, Ash Gargoyle, Ash Cultist, Cinder Imp, Ember Skull, Ashen Halberdier, Ash Zealot, +4 more
+  - Special: Gilded Mimic (★)
+  - Bosses: Eclipsar Judge, Fallen Captain Aldric, Gargoyle Matriarch, Vexis the Cinder Fiend
+- **Whisperwood:**
+  - Mobs: Green Slime, Mushroom Imp, Forest Boar, Thorn Sprite, Shroomling, Spore Puffball, Hornet Drone, Grass Viper, +4 more
+  - Special: Silverhorn Stag (★), Verdant Quetzal
+  - Bosses: Slime King, Old Grove Treant, Grubble the Toad King
+
+Routes:
+- Whisperwood has no south exit to Ashen Ruins. Ashen Ruins is reached from the **west gate of Fallen Outskirts** (map shows the two gates facing each other).
+- Fallen Outskirts has gates north (to Eldoria south gate), west (Ashen Ruins) and east (Emberfall Caldera). Its waystone is in the middle, a short walk south-east of the north entrance. Its "Return to town" drops you at Eldoria's south gate.
+
+Boss spawns seen:
+- Fallen Outskirts: The Scarecrow King (Lv28-36 zone).
+- Mirewood: Rotheart, the Bog Mother.
+
+Waystone return dialog (TH): "กลับเมืองไหม?" with buttons "ไป (E)" / "อยู่ต่อ".
+
+EXP comparison at Lv41-42, duo:
+- Mirewood: ~+50 to +450 EXP per pack.
+- Fallen Outskirts: ~+600 to +2,300 EXP per pack.
+- A Warrior left idle in Fallen Outskirts dies within about a minute, so retreat to town between play sessions.
