@@ -28,12 +28,14 @@ def _sections(lang, bonus):
         {"id": "town", "ico": "world-map", "art": "art-lanterns",
          "t": "เมือง Eldoria" if th else "Eldoria, the starting town",
          "items": ([("ประตู 4 ทิศ", "ทิศตะวันตก → Whisperwood, ตะวันออก → Dunes of Khar, ใต้ → Fallen Outskirts, เหนือ → Mirewood Bog"),
-                    ("โหมด AFK", "คุยกับทหารที่กองไฟหน้าป้อมเพื่อเข้าโหมด AFK"),
+                    ("โหมด AFK", "คุยกับทหารยาม (Guard) ที่ป้อมทางเหนือของร้านค้าทั่วไปเพื่อเข้าโหมด AFK"),
+                    ("น้ำพุกลางเมือง", "เป็นของตกแต่ง กดหรือเดินชนไม่มีผล ไม่ได้วาร์ปไปไหน"),
                     ("Guild Hall", "มี Job Master ของ Warrior, Ranger, Mage และ Acolyte สำหรับเปลี่ยนอาชีพ"),
                     ("กระดานค่าหัว", "Bounty board ในเมืองให้เควสต์ล่ามอนสเตอร์"),
                     ("ลีดเดอร์บอร์ด", "แสดงผู้เล่นอันดับต้น ๆ ซึ่งเลเวลอยู่ราว 1,600–2,000+")] if th else
                    [("Four gates", "West → Whisperwood, East → Dunes of Khar, South → Fallen Outskirts, North → Mirewood Bog."),
-                    ("AFK mode", "Talk to the soldier at the campfire in front of the fort."),
+                    ("AFK mode", "Talk to the Guard at the fort north of the General Store."),
+                    ("Central fountain", "Decorative only: walking into it or clicking it does nothing (no teleport)."),
                     ("Guild Hall", "Home of the Warrior, Ranger, Mage and Acolyte Job Masters (class change)."),
                     ("Bounty board", "Picks up monster-hunting quests."),
                     ("Leaderboard", "Shows the top players, currently around Lv 1,600–2,000+.")]),
@@ -73,10 +75,57 @@ def _sections(lang, bonus):
          "tips": ("กลางคืนเหมาะกับการฟาร์มของถ้าตัวละครแข็งแรงพอ" if th else "Night is the best time to farm drops if your character can handle stronger monsters.")},
 
         {"id": "respawn", "ico": "world-map",
-         "t": "เสาวาร์ป & จุดเกิด" if th else "Warp pillars & respawn",
-         "items": ([("เสาวาร์ป", "เสาวาร์ปของแต่ละแมพจะกลายเป็นจุดเกิดใหม่ของคุณเมื่อเปิดใช้")] if th else
-                   [("Warp pillar", "Each map's warp pillar becomes your respawn point once activated.")]),
+         "t": "เสาวาร์ป จุดเกิด & การตาย" if th else "Warp pillars, respawn & death",
+         "items": ([("เสาวาร์ป", "เสาวาร์ปของแต่ละแมพจะกลายเป็นจุดเกิดใหม่ของคุณเมื่อเปิดใช้"),
+                    ("ตาย", "ขึ้นข้อความ \"You died… returning to town\" แล้วเกิดใหม่ที่เสาวาร์ปล่าสุดหรือในเมือง"),
+                    ("ของที่เสี่ยง", "ของ Unsecured ที่ยังไม่ได้เก็บให้ปลอดภัยมีความเสี่ยงจะหายเมื่อตาย")] if th else
+                   [("Warp pillar", "Each map's warp pillar becomes your respawn point once activated."),
+                    ("Death", "\"You died… returning to town\": you respawn at your last warp pillar or in town."),
+                    ("Loot at risk", "Unsecured loot that you have not secured yet is at risk when you die.")]),
          "tips": ("เปิดเสาวาร์ปทุกครั้งที่เข้าแมพใหม่" if th else "Activate the warp pillar every time you reach a new map.")},
+
+        {"id": "warp-scroll", "ico": "inventory",
+         "t": "ม้วนวาร์ปกลับเมือง vs เดินกลับ" if th else "Town Warp Scroll vs walking back",
+         "items": ([("ม้วนกระดาษวาร์ปกลับเมือง", "150 gold ที่ร้านค้าทั่วไป วาร์ปกลับเมืองทันทีและทำให้ของที่เก็บมาปลอดภัย (Secured)"),
+                    ("เดินกลับ", "ฟรี แต่ใช้เวลาและยังเสี่ยงตายระหว่างทาง ของจะปลอดภัยเมื่อถึงเมืองเท่านั้น")] if th else
+                   [("Town Warp Scroll", "150 gold at the General Store: warps you to town at once and secures the loot you picked up."),
+                    ("Walking back", "Free, but slow, and you can still die on the way; loot is only secured once you reach town.")]),
+         "tips": ("เมื่ออยู่ลึกในแมพหรือ Threat สูง ม้วน 150 gold คุ้มกว่าเสี่ยงเสียของ" if th else
+                  "Deep in a map or at high Threat, a 150-gold scroll is cheaper than losing the haul.")},
+
+        {"id": "afk", "ico": "achievements",
+         "t": "โหมด AFK" if th else "AFK mode",
+         "items": ([("เข้า AFK", "คุยกับทหารยาม (Guard) ที่ป้อมทางเหนือของร้านค้าทั่วไป เกมจะย้ายไปเซิร์ฟเวอร์ AFK แยกต่างหาก"),
+                    ("EXP", "ได้ EXP ทุก 10 วินาที เช่น ~458 ที่ Lv 17 (Mage) และ 479 ที่ Lv 16 (Warrior)"),
+                    ("ของรางวัล", "ได้ของทุก 5 นาที เช่น อุปกรณ์และยา"),
+                    ("ออกจาก AFK", "จะถูกส่งไปเซิร์ฟเวอร์อื่น ปาร์ตี้จึงอาจแยกกัน ต้องรวมปาร์ตี้ใหม่")] if th else
+                   [("Entering", "Talk to the Guard at the fort north of the General Store; you are moved to a separate AFK server."),
+                    ("EXP", "EXP every 10 seconds, e.g. ~458 at Lv 17 (Mage) and 479 at Lv 16 (Warrior)."),
+                    ("Loot", "A loot drop every 5 minutes, e.g. gear and potions."),
+                    ("Leaving", "Leaving AFK puts you on another server, so parties split and must regroup.")]),
+         "tips": ("AFK เหมาะตอนไม่ได้อยู่หน้าจอ แต่การล่าเองได้เงินและของมากกว่า" if th else
+                  "Use AFK when you are away; active hunting still earns more gold and loot.")},
+
+        {"id": "settings", "ico": "codex",
+         "t": "การตั้งค่าที่มีประโยชน์ & โค้ด" if th else "Useful settings & codes",
+         "items": ([("ยาอัตโนมัติ", "Settings > Auto potions ดื่มยา HP/MP อัตโนมัติ ค่าเริ่มต้นที่ 50%"),
+                    ("ตัวกรองการเก็บของ", "Settings มีตัวกรองระดับความหายากของไอเทมที่จะเก็บอัตโนมัติ"),
+                    ("โค้ด", "Settings > Code ใส่โค้ดรับของ โค้ดแจกตามอีเวนต์/Discord ใช้ได้ครั้งเดียวต่อตัวละคร (ยังไม่พบรายการโค้ดสาธารณะ)")] if th else
+                   [("Auto potions", "Settings > Auto potions drinks HP/MP potions for you; thresholds default to 50%."),
+                    ("Pick-up filter", "Settings has a rarity filter for which items you pick up."),
+                    ("Redeem codes", "Settings > Code. Codes come from events/Discord and work once per character (no public code list found).")]),
+         "tips": ("เปิดยาอัตโนมัติก่อนออกล่า และกรองของ Common ทิ้งเมื่อกระเป๋าเต็มเร็ว" if th else
+                  "Turn on auto potions before hunting, and filter out Common items if your bag fills too fast.")},
+
+        {"id": "quests", "ico": "quests",
+         "t": "เควสต์ & กระดาน" if th else "Quests & boards",
+         "items": ([("สมุดเควสต์", "รับเควสต์ได้สูงสุด 10 อัน การยกเลิกต้องกดยืนยันอีกครั้ง"),
+                    ("กระดาน", "มีกระดานค่าหัว (Bounty) และกระดานเควสต์รายวัน (Daily) ในเมือง"),
+                    ("รางวัลยอดไลก์", "เมื่อเกมถึงเป้ายอดไลก์ จะมีป๊อปอัปแจกของ (เช่น 1,000 ไลก์ → ไอเทม x6)")] if th else
+                   [("Quest log", "Up to 10 active quests; abandoning needs a second click."),
+                    ("Boards", "Town has a bounty board and a daily quest board."),
+                    ("Like-goal rewards", "When the game hits a like goal, a popup hands out rewards (e.g. 1,000 likes → item x6).")]),
+         "links": [("เควสต์" if th else "Quests", "../quests/")]},
 
         {"id": "class", "ico": "character", "art": "art-duel",
          "t": "เปลี่ยนอาชีพ (Lv 10)" if th else "Class change (Lv 10)",

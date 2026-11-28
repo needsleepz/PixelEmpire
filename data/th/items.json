@@ -30,5 +30,16 @@
   {"name": "Small HP Potion", "key": "H", "effect": "ฟื้น HP 114 (25%) สำหรับตัวละครเลเวล 4", "note": "คลิกขวา (หรือลากไปวางที่ช่อง AUTO) เพื่อใช้อัตโนมัติ"},
   {"name": "Soul Crystal", "key": "T", "tiers": ["Lesser", "Greater", "Grand", "Mythic"], "effect": "จับมอน: เล็งแล้วคลิกมอนสเตอร์ที่ HP ต่ำกว่า 30% เพื่อปา Soul Crystal และจับมาเป็นสัตว์เลี้ยง"},
   {"name": "Town Portal Scroll", "key": "X", "effect": "วาร์ปกลับเมืองและเก็บของที่ได้ให้ปลอดภัย"}
+ ],
+ "materials": [
+  {"id": "blessing-stone", "name": "หินพร", "name_en": "Blessing Stone", "name_th": "หินพร", "effect": "เสริมแกร่งตั้งแต่ +7 ขึ้นไป ถ้าล้มเหลวระดับไม่ลดลง และใช้เอนชานต์ธาตุจนถึงระดับสูงสุด", "crafts": []},
+  {"id": "orb-of-regret", "name": "ลูกแก้วแห่งความเสียใจ", "name_en": "Orb of Regret", "name_th": "ลูกแก้วแห่งความเสียใจ", "effect": "ลบโหนดพาสซีฟ 1 โหนดได้ฟรี", "crafts": []},
+  {"id": "upgrade-stone", "name": "หินอัปเกรด", "name_en": "Upgrade Stone", "name_th": "หินอัปเกรด", "effect": "เสริมแกร่งอุปกรณ์ +1 ถึง +15", "crafts": ["หินพร"]},
+  {"id": "feather-crystal", "name": "ผลึกขนนก", "name_en": "Feather Crystal", "name_th": "ผลึกขนนก", "effect": "เอนชานต์ธาตุลงบนอาวุธหรือเกราะ", "crafts": []},
+  {"id": "glowcap-spore", "name": "สปอร์เห็ดเรืองแสง", "name_en": "Glowcap Spore", "name_th": "สปอร์เห็ดเรืองแสง", "effect": "วัตถุดิบคราฟต์ เควสต์: Glowcap Harvest", "crafts": ["ยาฟื้นพลังชีวิต (ใหญ่)", "อุปกรณ์เซ็ต Whisperwood"]},
+  {"id": "rune-shard", "name": "เศษรูน", "name_en": "Rune Shard", "name_th": "เศษรูน", "effect": "ใช้ใส่รูนลงในอุปกรณ์", "crafts": ["รูน"]},
+  {"id": "arcane-dust", "name": "ผงเวท", "name_en": "Arcane Dust", "name_th": "ผงเวท", "effect": "วัตถุดิบคราฟต์", "crafts": ["หินพร"]},
+  {"id": "scrap-iron", "name": "เศษเหล็ก", "name_en": "Scrap Iron", "name_th": "เศษเหล็ก", "effect": "วัตถุดิบคราฟต์ เควสต์: Scrap Collector", "crafts": ["หินอัปเกรด"]},
+  {"id": "slime-gel", "name": "เมือกสไลม์", "name_en": "Slime Gel", "name_th": "เมือกสไลม์", "effect": "วัตถุดิบคราฟต์ เควสต์: Slime Wrangler", "crafts": ["ยาฟื้นพลังชีวิต (กลาง)", "อุปกรณ์เซ็ต Whisperwood"]}
  ]
 }

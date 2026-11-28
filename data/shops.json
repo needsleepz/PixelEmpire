@@ -1,0 +1,72 @@
+{
+ "note": "NPC shops and services in Eldoria, checked in game on 2026-11-28 (Thai and English clients). Prices are in gold.",
+ "merchant": {
+  "name": "General Store (Merchant)",
+  "name_th": "ร้านค้าทั่วไป (พ่อค้า)",
+  "desc": "The Merchant in the General Store sells potions, scrolls and reset items for gold and buys your loot. Buy buttons are x1 / x5 / x10; the reset scrolls and the Rebirth Tome can only be bought one at a time.",
+  "items": [
+   {"id": "hp-s", "name": "HP Potion (S)", "name_th": "ยาฟื้นพลังชีวิต (เล็ก)", "price": 50, "buy": "x1 / x5 / x10", "effect": "Restores HP (small)."},
+   {"id": "hp-m", "name": "HP Potion (M)", "name_th": "ยาฟื้นพลังชีวิต (กลาง)", "price": 300, "buy": "x1 / x5 / x10", "effect": "Restores HP (medium). Also crafted from Slime Gel."},
+   {"id": "hp-l", "name": "HP Potion (L)", "name_th": "ยาฟื้นพลังชีวิต (ใหญ่)", "price": 1500, "buy": "x1 / x5 / x10", "effect": "Restores HP (large). Also crafted from Glowcap Spore."},
+   {"id": "mp-s", "name": "MP Potion (S)", "name_th": "ยาฟื้นมานา (เล็ก)", "price": 40, "buy": "x1 / x5 / x10", "effect": "Restores MP (small)."},
+   {"id": "mp-m", "name": "MP Potion (M)", "name_th": "ยาฟื้นมานา (กลาง)", "price": 250, "buy": "x1 / x5 / x10", "effect": "Restores MP (medium)."},
+   {"id": "mp-l", "name": "MP Potion (L)", "name_th": "ยาฟื้นมานา (ใหญ่)", "price": 1200, "buy": "x1 / x5 / x10", "effect": "Restores MP (large)."},
+   {"id": "seal-basic", "name": "Basic Seal Crystal", "name_th": "คริสตัลผนึกขั้นต้น", "price": 400, "limit": "5 / day", "buy": "x1 / x5 / x10", "effect": "Captures a weakened monster (monster Lv 25 or lower). Material for the Mid Seal Crystal."},
+   {"id": "revival-herb", "name": "Revival Herb", "name_th": "สมุนไพรฟื้นใจ", "price": 2500, "buy": "x1 / x5 / x10", "effect": "Revives 1 fainted pet."},
+   {"id": "town-warp", "name": "Town Warp Scroll", "name_th": "ม้วนกระดาษวาร์ปกลับเมือง", "price": 150, "buy": "x1 / x5 / x10", "effect": "Warps you to town and secures the loot you picked up while hunting."},
+   {"id": "spirit-tome", "name": "Spirit Arrow Tome", "name_th": "คัมภีร์ศรวิญญาณ", "price": 3000, "buy": "x1 / x5 / x10", "effect": "For a while, your projectiles pierce every target."},
+   {"id": "stat-reset", "name": "Stat Reset Scroll", "name_th": "ม้วนรีเซ็ตสเตตัส", "price": 5500, "buy": "x1", "effect": "Refunds all attribute points."},
+   {"id": "oblivion", "name": "Scroll of Oblivion", "name_th": "ม้วนแห่งการลืมเลือน", "price": 1000000, "buy": "x1", "effect": "Forgets every passive node and refunds all points."},
+   {"id": "rebirth", "name": "Rebirth Tome", "name_th": "คัมภีร์เกิดใหม่", "price": 1500000, "buy": "x1", "effect": "Resets your class line and refunds all points, so you can pick a new class."}
+  ],
+  "sell": [
+   "Open the Merchant: your bag is on the right with Equipment and Materials tabs.",
+   "Click items to select them (several at once), then press Sell.",
+   "\"Sell all Common/Magic\" sells every Common and Magic item in one click; Rare and better are kept.",
+   "Example: a Wooden Sword (Common, T1, weapon Lv 1, +6 weapon damage) sells for 5 gold.",
+   "Loot from a hunt is Unsecured until you return to town; warp home before selling or storing it."
+  ]
+ },
+ "vip": {
+  "name": "VIP Pass (permanent)",
+  "name_th": "บัตร VIP (ถาวร)",
+  "desc": "Sold for Robux from the Merchant window (\"Buy VIP\"). Hunt gold and EXP +50%, 15 eggs per day, Tower drops +25%. Not tested by us. See the Royal Market for the other passes.",
+  "untested": true
+ },
+ "storage": {
+  "name": "Storage Keeper",
+  "name_th": "ผู้ดูแลคลังสินค้า",
+  "desc": "At the Inn & Storage in Eldoria. Stores items that you do not want in your bag (the starting bag holds 72).",
+  "slots": 100,
+  "first_price": 350,
+  "growth": 0.25,
+  "facts": [
+   "100 storage slots in total; you start with 0 and buy them one by one.",
+   "The first slot costs 350 gold; each new slot costs 25% more than the one before.",
+   "Click an item to move it across; right-click a stack to pick how many. \"Deposit all\" moves your whole bag.",
+   "Quick deposit buttons: Materials, Equipment, Enhancement stones.",
+   "Deposit filter by rarity: pick which rarities the quick deposit takes."
+  ],
+  "rarities": [
+   {"id": "common", "name": "Common", "name_th": "ธรรมดา"},
+   {"id": "magic", "name": "Magic", "name_th": "เวทมนตร์"},
+   {"id": "rare", "name": "Rare", "name_th": "หายาก"},
+   {"id": "epic", "name": "Epic", "name_th": "มหากาพย์"},
+   {"id": "legendary", "name": "Legendary", "name_th": "ตำนาน"},
+   {"id": "mythic", "name": "Mythic", "name_th": "เทพนิยาย"},
+   {"id": "god", "name": "GOD", "name_th": "GOD"}
+  ]
+ },
+ "royal_market": "The Royal Market (Shop button on the left of the HUD) sells passes, bag space, potions and stones for Robux or diamonds.",
+ "reset": {
+  "title": "How to reset stats, passives or change class",
+  "rows": [
+   {"what": "Attribute points", "how": "Stat Reset Scroll", "cost": "5,500 gold", "note": "Refunds every attribute point."},
+   {"what": "One passive node", "how": "Orb of Regret, or 50,000 gold", "cost": "1 orb / 50,000 gold per node", "note": "Removes a single node from the passive tree."},
+   {"what": "All passive nodes", "how": "Scroll of Oblivion", "cost": "1,000,000 gold", "note": "Forgets every passive node and refunds all points. Whether it also resets Ascendancy points is not tested yet."},
+   {"what": "Class (change class)", "how": "Rebirth Tome", "cost": "1,500,000 gold", "note": "Resets the class line and refunds all points; then pick a new class at a Job Master in the Guild Hall."},
+   {"what": "First class", "how": "The Job Trial (Lv 10)", "cost": "free", "note": "Kill 30 monsters in Whisperwood or Elderwood Deep, turn in at any Job Master, then Change class."}
+  ]
+ },
+ "materials_note": "Crafting materials drop while hunting. Store them with the Storage Keeper's Materials quick deposit."
+}

@@ -1,5 +1,5 @@
 {
- "note": "Attribute effects are quoted from the in-game tooltips (hover the + button on the character sheet). Every attribute starts at 5. Formulas are verified against a level-4 character; level scaling of base HP/MP is still being measured.",
+ "note": "Attribute effects are quoted from the in-game tooltips (hover the + button on the character sheet). Every attribute starts at 5. Formulas are verified against a level-4 character; level scaling of base HP/MP is still being measured. Verified tooltips: STR +3 HP and +0.5 armor per point; INT +4 MP and +0.2% cooldown reduction per point; your class main stat also gives +0.5 power and +1% weapon damage per point. Changing class resets attribute points.",
  "attributes": [
   {"key": "STR", "name": "Strength", "effect": "+3 HP and +0.5 armor per point", "per_point": {"Max HP": 3, "Armor": 0.5}},
   {"key": "DEX", "name": "Dexterity", "effect": "+0.1% crit, +0.3% attack speed, +1 evasion", "per_point": {"Crit Chance %": 0.1, "Attack Speed %": 0.3, "Evasion": 1}},
@@ -27,7 +27,9 @@
   {"name": "Item Rarity", "base": "+0%", "note": ""},
   {"name": "Experience", "base": "+0%", "note": ""},
   {"name": "Healing", "base": "+0%", "note": ""},
-  {"name": "Fire / Ice / Lightning / Holy / Shadow / Nature Res.", "base": "0%", "note": "0.2% per FAI to all resistances."}
+  {"name": "Fire / Ice / Lightning / Holy / Shadow / Nature Res.", "base": "0%", "note": "0.2% per FAI to all resistances."},
+  {"name": "Main stat bonus", "base": "class main stat", "note": "Each point in your class's main stat (Warrior STR, Ranger DEX, Mage INT, Acolyte FAI) also gives +0.5 power and +1% weapon damage (in-game tooltip)."},
+  {"name": "Class change", "base": "-", "note": "Changing class resets your attribute points so you can spend them again. Stat Reset Scroll (5,500 gold) also refunds them."}
  ],
  "formulas": {
   "Armor (base)": "0.5*a.STR + 0.3*a.VIT",
@@ -38,6 +40,8 @@
   "All Resistances %": "0.2*a.FAI",
   "HP from attributes": "3*a.STR + 15*a.VIT",
   "MP from attributes": "4*a.INT + 2*a.FAI",
-  "HP Regen/s from VIT": "0.1*a.VIT"
+  "HP Regen/s from VIT": "0.1*a.VIT",
+  "Power from main stat": "0.5*a.MAIN",
+  "Weapon damage % from main stat": "1*a.MAIN"
  }
 }

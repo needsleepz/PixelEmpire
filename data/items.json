@@ -30,5 +30,16 @@
   {"name": "Small HP Potion", "key": "H", "effect": "Restores 114 HP (25%) for a level-4 character", "note": "Right-click (or drop on AUTO) to auto-use."},
   {"name": "Soul Crystal", "key": "T", "tiers": ["Lesser", "Greater", "Grand", "Mythic"], "effect": "Capture: aim, then click a monster below 30% HP to throw a Soul Crystal and make it your pet."},
   {"name": "Town Portal Scroll", "key": "X", "effect": "Warp back to town and secure your loot."}
+ ],
+ "materials": [
+  {"id": "blessing-stone", "name": "Blessing Stone", "name_en": "Blessing Stone", "name_th": "หินพร", "effect": "Enhance gear from +7: on failure the level does not drop. Also enchants an element to its max level.", "crafts": []},
+  {"id": "orb-of-regret", "name": "Orb of Regret", "name_en": "Orb of Regret", "name_th": "ลูกแก้วแห่งความเสียใจ", "effect": "Removes 1 passive node for free.", "crafts": []},
+  {"id": "upgrade-stone", "name": "Upgrade Stone", "name_en": "Upgrade Stone", "name_th": "หินอัปเกรด", "effect": "Enhances gear from +1 to +15.", "crafts": ["Blessing Stone"]},
+  {"id": "feather-crystal", "name": "Feather Crystal", "name_en": "Feather Crystal", "name_th": "ผลึกขนนก", "effect": "Enchants an element onto a weapon or armor.", "crafts": []},
+  {"id": "glowcap-spore", "name": "Glowcap Spore", "name_en": "Glowcap Spore", "name_th": "สปอร์เห็ดเรืองแสง", "effect": "Crafting material. Quest: Glowcap Harvest.", "crafts": ["HP Potion (L)", "Whisperwood set gear"]},
+  {"id": "rune-shard", "name": "Rune Shard", "name_en": "Rune Shard", "name_th": "เศษรูน", "effect": "Sockets runes into gear.", "crafts": ["Rune"]},
+  {"id": "arcane-dust", "name": "Arcane Dust", "name_en": "Arcane Dust", "name_th": "ผงเวท", "effect": "Crafting material.", "crafts": ["Blessing Stone"]},
+  {"id": "scrap-iron", "name": "Scrap Iron", "name_en": "Scrap Iron", "name_th": "เศษเหล็ก", "effect": "Crafting material. Quest: Scrap Collector.", "crafts": ["Upgrade Stone"]},
+  {"id": "slime-gel", "name": "Slime Gel", "name_en": "Slime Gel", "name_th": "เมือกสไลม์", "effect": "Crafting material. Quest: Slime Wrangler.", "crafts": ["HP Potion (M)", "Whisperwood set gear"]}
  ]
 }

@@ -318,3 +318,5 @@ input[type=checkbox], input[type=radio] { accent-color: var(--gold); }
   input[type=checkbox], input[type=radio] { width: 22px; height: 22px; margin: 9px; }
 }
 @media (max-width: 980px), (pointer: coarse) { .crumbs { align-items: center; } .crumbs > span { display: inline-flex; align-items: center; min-height: 40px; } }
+/* .win-title: keep the header bar inside the frame's content box so its divider never crosses the gold edge */
+.win > .win-title { margin: 0 0 14px; padding: 2px 4px 10px; }

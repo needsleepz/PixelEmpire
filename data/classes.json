@@ -1,5 +1,5 @@
 {
- "note": "From the Class Info board in Eldoria. Base classes unlock at Lv 10 (quest \"The Job Trial\"); ascendancies at Lv 35 (Trial of Ascension, an Ascension Sigil and 40+ in the main stat).",
+ "note": "From the Class Info board and the Job Masters in Eldoria (verified in game). Base classes unlock at Lv 10 after the quest \"The Job Trial\" (30 kills in Whisperwood/Elderwood Deep); turn it in at any Job Master, then \"Change class\" and confirm twice. Ascendancies unlock at Lv 35: the quest \"Trial of Ascension\" is offered from Lv 33, and you also need an Ascension Sigil and 40+ in your main stat. Changing class resets your attribute points. The General Store's Rebirth Tome (1,500,000 gold) resets the class line and refunds all points.",
  "classes": [
   {
    "name": "Novice",
