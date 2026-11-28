@@ -33,18 +33,21 @@ def cursor():
     return p.x, p.y
 
 
-def longest_run(v):
-    best, cur, start, bs = 0, 0, 0, 0
-    for i, x in enumerate(v):
-        if x:
-            if cur == 0:
-                start = i
-            cur += 1
-            if cur > best:
-                best, bs = cur, start
-        else:
-            cur = 0
-    return bs, best
+def longest_run(v, gap=12):
+    """Longest run of True values, bridging gaps of up to `gap` False values."""
+    idx = np.flatnonzero(v)
+    if len(idx) == 0:
+        return 0, 0
+    best, bs, start, prev = 0, 0, idx[0], idx[0]
+    for i in idx[1:]:
+        if i - prev > gap:
+            if prev - start + 1 > best:
+                best, bs = prev - start + 1, start
+            start = i
+        prev = i
+    if prev - start + 1 > best:
+        best, bs = prev - start + 1, start
+    return int(bs), int(best)
 
 
 def find_box(a):
@@ -54,7 +57,8 @@ def find_box(a):
     if len(rows) < 2:
         return None
     y0, y1 = int(rows.min()), int(rows.max())
-    x0, w = longest_run(border[y0])
+    x0, w = max(longest_run(border[y0]), longest_run(border[y0 + 1]), longest_run(border[y1]),
+                key=lambda t: t[1])
     if w < 40 or y1 - y0 < 20:
         return None
     return x0, y0, x0 + w, y1 + 1
@@ -64,9 +68,15 @@ n = len([f for f in os.listdir(outdir) if f.endswith(".png")])
 last = None
 while not os.path.exists(os.path.join(outdir, "STOP")):
     x, y = cursor()
-    box = (max(0, x - 800), max(0, y - 400), min(W, x + 800), min(H, y + 400))
+    # tooltips open to the lower-right of the cursor; only fall back to a wide
+    # search (flipped tooltips near the right edge) when nothing is found there
+    box = (x + 8, max(0, y - 4), min(W, x + 800), min(H, y + 400))
     img = ImageGrab.grab(bbox=box)
     bb = find_box(np.asarray(img.convert("RGB")))
+    if not bb and x > W - 700:
+        box = (max(0, x - 800), max(0, y - 400), min(W, x + 800), min(H, y + 400))
+        img = ImageGrab.grab(bbox=box)
+        bb = find_box(np.asarray(img.convert("RGB")))
     if bb:
         gb = [bb[0] + box[0], bb[1] + box[1], bb[2] - bb[0], bb[3] - bb[1]]
         if gb != last:

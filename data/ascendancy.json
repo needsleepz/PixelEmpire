@@ -1,0 +1,1439 @@
+{
+ "rules": {
+  "points": "+2 points at Lv 35 / 50 / 60 / 70",
+  "node_cost": 2,
+  "unlock": "Pick your first class (Lv 10 and the quest \"The Job Trial\") at a class master in town"
+ },
+ "classes": [
+  {
+   "base": "Warrior",
+   "name": "Paladin",
+   "desc": "Holy tank who shields the party.",
+   "nodes": [
+    {
+     "row": 0,
+     "col": 0,
+     "name": "Aegis of Faith",
+     "summary": "+20% armor, block 10% of hits",
+     "stats": [
+      "+10% Block Chance",
+      "+20% Armor"
+     ],
+     "src": "asc1/00002.png"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "name": "Zeal",
+     "summary": "Holy damage +25%",
+     "stats": [
+      "+25% Holy Damage"
+     ],
+     "src": "asc1/00003.png"
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "name": "Lay on Hands",
+     "summary": "Heals +30%",
+     "stats": [
+      "+30% Healing"
+     ],
+     "src": "asc1/00004.png"
+    },
+    {
+     "row": 0,
+     "col": 3,
+     "name": "Steadfast",
+     "summary": "+15% max I-IP, immune to knockback",
+     "stats": [
+      "+15% Max HP"
+     ],
+     "src": "asc1/00005.png"
+    },
+    {
+     "row": 0,
+     "col": 4,
+     "name": "Judgment",
+     "summary": "Consecration radius +30%",
+     "stats": [
+      "+10% Damage",
+      "+15% Skill Area"
+     ],
+     "src": "asc1/00006.png"
+    },
+    {
+     "row": 0,
+     "col": 5,
+     "name": "Martyr",
+     "summary": "Take 15% of party damage, +10% res",
+     "stats": [
+      "+10% All Resistances"
+     ],
+     "src": "asc1/00007.png"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "name": "Holy Vengeance",
+     "summary": "Hits have a 15% chance to call down a pillar of light for 120% Holy damage",
+     "stats": [],
+     "src": "asc1/00008.png"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "name": "Retribution",
+     "summary": "When hit, 30% chance to counter-strike nearby enemies for 80% damage (Is cooldown)",
+     "stats": [],
+     "src": "asc1/00009.png"
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "name": "Last Stand",
+     "summary": "Falling below 35% HP wraps you in a barrier worth 20% of max HP (every 30s)",
+     "stats": [],
+     "src": "asc1/00010.png"
+    },
+    {
+     "row": 1,
+     "col": 3,
+     "name": "Thorn Aegis",
+     "summary": "Every 5 hits you take, your shield bursts outward for 30% of the damage those 5 hits dealt",
+     "stats": [],
+     "src": "asc1/00011.png"
+    },
+    {
+     "row": 1,
+     "col": 4,
+     "name": "Divine Stride",
+     "summary": "+10% move speed, +5 HP per second",
+     "stats": [
+      "+10% Move Speed",
+      "+5 HP Regen/s"
+     ],
+     "src": "asc1/00012.png"
+    },
+    {
+     "row": 1,
+     "col": 5,
+     "name": "Crusader",
+     "summary": "+12% damage, +15% boss damage",
+     "stats": [
+      "+12% Damage",
+      "+15% Damage to Bosses"
+     ],
+     "src": "asc1/00013.png"
+    }
+   ]
+  },
+  {
+   "base": "Warrior",
+   "name": "Berserker",
+   "desc": "The lower your HP, the harder you hit.",
+   "nodes": [
+    {
+     "row": 0,
+     "col": 0,
+     "name": "Bloodlust",
+     "summary": "+1% damage per 2% missing HP",
+     "stats": [],
+     "src": "asc1/00014.png"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "name": "Frenzy",
+     "summary": "+20% attack speed",
+     "stats": [
+      "+20% Attack Speed"
+     ],
+     "src": "asc1/00015.png"
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "name": "Butcher",
+     "summary": "+30% crit damage",
+     "stats": [
+      "+30% Critical Damage"
+     ],
+     "src": "asc1/00016.png"
+    },
+    {
+     "row": 0,
+     "col": 3,
+     "name": "Leech",
+     "summary": "+3% lifesteal",
+     "stats": [
+      "+3% Lifesteal"
+     ],
+     "src": "asc1/00017.png"
+    },
+    {
+     "row": 0,
+     "col": 4,
+     "name": "Unstoppable",
+     "summary": "Immune to Stun, Slow and Chill",
+     "stats": [],
+     "src": "asc1/00018.png"
+    },
+    {
+     "row": 0,
+     "col": 5,
+     "name": "War Blood",
+     "summary": "+15% damage, +10% max HP",
+     "stats": [
+      "+10% Max HP",
+      "+15% Damage"
+     ],
+     "src": "asc1/00019.png"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "name": "Raging Blood",
+     "summary": "Every hit leeches 8% of its damage as HPT but each has a 10% chance to cost you 5% of your HP",
+     "stats": [],
+     "src": "asc1/00020.png"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "name": "Rend",
+     "summary": "Crits make the enemy bleed for 40% of the hit c",
+     "stats": [],
+     "src": "asc1/00021.png"
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "name": "Savagery",
+     "summary": "Each skill cast grants +18% attack speed for stacks)",
+     "stats": [],
+     "src": "asc1/00022.png"
+    },
+    {
+     "row": 1,
+     "col": 3,
+     "name": "Skull Crusher",
+     "summary": "Hits have a 12% chance to stun the ener",
+     "stats": [],
+     "src": "asc1/00023.png"
+    },
+    {
+     "row": 1,
+     "col": 4,
+     "name": "Slaughter",
+     "summary": "Killing an enemy with a skill cuts thi by 2s",
+     "stats": [],
+     "src": "asc1/00024.png"
+    },
+    {
+     "row": 1,
+     "col": 5,
+     "name": "Iron Hide",
+     "summary": "+20% armor, +6 HP per second",
+     "stats": [
+      "+20% Armor",
+      "+6 HP Regen/s"
+     ],
+     "src": "asc1/00025.png"
+    }
+   ]
+  },
+  {
+   "base": "Warrior",
+   "name": "Warlord",
+   "desc": "Commander who empowers allies.",
+   "nodes": [
+    {
+     "row": 0,
+     "col": 0,
+     "name": "Battle Standard +50% str",
+     "summary": "enemy Attack Down",
+     "stats": [
+      "+50% Aura Effect"
+     ],
+     "src": "asc1/00026.png"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "name": "Veterans",
+     "summary": "Soldiers +40% HP anc",
+     "stats": [
+      "+40% Pet Damage"
+     ],
+     "src": "asc1/00027.png"
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "name": "Iron will",
+     "summary": "+20% armor, +100k",
+     "stats": [
+      "+10% All Resistant",
+      "+20% Armor"
+     ],
+     "src": "asc1/00028.png"
+    },
+    {
+     "row": 0,
+     "col": 3,
+     "name": "Tactician",
+     "summary": "Cooldowns -11",
+     "stats": [
+      "+12% CD Redu"
+     ],
+     "src": "asc1/00029.png"
+    },
+    {
+     "row": 0,
+     "col": 4,
+     "name": "War Horr",
+     "summary": "War Cry k Unlocks a:",
+     "stats": [
+      "+50% Bufl"
+     ],
+     "src": "asc1/00030.png"
+    },
+    {
+     "row": 0,
+     "col": 5,
+     "name": "spoils",
+     "summary": "",
+     "stats": [],
+     "src": "asc1/00031.png"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "name": "War Machine",
+     "summary": "Casting a different skill vv damage (up to 3 stacks)",
+     "stats": [],
+     "src": "asc1/00032.png"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "name": "Retinue",
+     "summary": "Soldiers and pets +40",
+     "stats": [
+      "+40% Pet HP"
+     ],
+     "src": "asc1/00033.png"
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "name": "siege Breaker",
+     "summary": "+25% boss damac",
+     "stats": [
+      "+25% Damage to"
+     ],
+     "src": "asc1/00034.png"
+    },
+    {
+     "row": 1,
+     "col": 3,
+     "name": "Battle Drill",
+     "summary": "+10% armor; nearby enem",
+     "stats": [
+      "+10% Armor"
+     ],
+     "src": "asc1/00035.png"
+    },
+    {
+     "row": 1,
+     "col": 4,
+     "name": "Plunder",
+     "summary": "+25% goi Unlocks a",
+     "stats": [
+      "+10%"
+     ],
+     "src": "asc1/00036.png"
+    },
+    {
+     "row": 1,
+     "col": 5,
+     "name": "Shoc",
+     "summary": "+10% back Unlocl",
+     "stats": [
+      "+10%"
+     ],
+     "src": "asc1/00037.png"
+    }
+   ]
+  },
+  {
+   "base": "Ranger",
+   "name": "Marksman",
+   "desc": "Long-range critical specialist.",
+   "nodes": [
+    {
+     "row": 0,
+     "col": 0,
+     "name": "Deadeye",
+     "summary": "+8% crit chance",
+     "stats": [
+      "+8% Crit Chance"
+     ],
+     "src": "asc1/00038.png"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "name": "Headshot",
+     "summary": "+40% crit damage",
+     "stats": [
+      "+40% Critical Damage"
+     ],
+     "src": "asc1/00039.png"
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "name": "Volley",
+     "summary": "+1 projectile",
+     "stats": [
+      "+1 Projectiles"
+     ],
+     "src": "asc1/00040.png"
+    },
+    {
+     "row": 0,
+     "col": 3,
+     "name": "Far Shot",
+     "summary": "+10% damage; crits make the target Vulnerable (+10% damage taken) for 3s",
+     "stats": [
+      "+10% Damage"
+     ],
+     "src": "asc1/00041.png"
+    },
+    {
+     "row": 0,
+     "col": 4,
+     "name": "Windwalker",
+     "summary": "+10% move, +15% evasion",
+     "stats": [
+      "+10% Move Speed",
+      "+15% Evasion"
+     ],
+     "src": "asc1/00042.png"
+    },
+    {
+     "row": 0,
+     "col": 5,
+     "name": "Ballistics",
+     "summary": "Projectiles pierce +2",
+     "stats": [
+      "+2 Pierce"
+     ],
+     "src": "asc1/00043.png"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "name": "Chain Arrow",
+     "summary": "Projectiles chain to 1 more enemy for 70% damage",
+     "stats": [],
+     "src": "asc1/00044.png"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "name": "Rebound",
+     "summary": "A projectile that kills its target flies on to the next enemy; +3% crit chance",
+     "stats": [
+      "+3% Crit Chance"
+     ],
+     "src": "asc1/00045.png"
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "name": "Sniper's Focus",
+     "summary": "+30% boss damage",
+     "stats": [
+      "+30% Damage to Bosses"
+     ],
+     "src": "asc1/00046.png"
+    },
+    {
+     "row": 1,
+     "col": 3,
+     "name": "Thunder Arrow",
+     "summary": "Crits release lightning that arcs to 2 nearby enemies for 40% damage",
+     "stats": [],
+     "src": "asc1/00047.png"
+    },
+    {
+     "row": 1,
+     "col": 4,
+     "name": "Phantom Step",
+     "summary": "Dodging leaves an afterimage that explodes after OSs for 100% damage",
+     "stats": [],
+     "src": "asc1/00048.png"
+    },
+    {
+     "row": 1,
+     "col": 5,
+     "name": "Hunter's Poise",
+     "summary": "+15% attack speed, cooldowns -6%",
+     "stats": [
+      "+15% Attack Speed",
+      "CD Reduction"
+     ],
+     "src": "asc1/00049.png"
+    }
+   ]
+  },
+  {
+   "base": "Ranger",
+   "name": "Beastmaster",
+   "desc": "Fights alongside up to 6 pets.",
+   "nodes": [
+    {
+     "row": 0,
+     "col": 0,
+     "name": "Alpha Bond",
+     "summary": "Pets +30% damage, +20% HP",
+     "stats": [
+      "+20% Pet HP",
+      "+30% Pet Damage"
+     ],
+     "src": "asc1/00050.png"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "name": "Pack Instinct",
+     "summary": "+6% attack speed per active pet",
+     "stats": [],
+     "src": "asc1/00051.png"
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "name": "Tamer's Grip",
+     "summary": "+15% capture chance, 25% keep crystal on fail",
+     "stats": [
+      "+15% Capture Chance"
+     ],
+     "src": "asc1/00052.png"
+    },
+    {
+     "row": 0,
+     "col": 3,
+     "name": "wild Heart",
+     "summary": "A fainted pet revives after 20s. Swap it out and it stays down; bring it back and the 20s start over.",
+     "stats": [],
+     "src": "asc1/00053.png"
+    },
+    {
+     "row": 0,
+     "col": 4,
+     "name": "Feral Command",
+     "summary": "Pack Command cooldown -40%",
+     "stats": [],
+     "src": "asc1/00054.png"
+    },
+    {
+     "row": 0,
+     "col": 5,
+     "name": "spirit Link",
+     "summary": "20% of damage you take goes to pets",
+     "stats": [],
+     "src": "asc1/00055.png"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "name": "Pack Hunger",
+     "summary": "Pets +25% damage, +1% lifesteal",
+     "stats": [
+      "+1% Lifesteal",
+      "+25% Pet Damage"
+     ],
+     "src": "asc1/00056.png"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "name": "Ihick Hide",
+     "summary": "Pets +50% HP",
+     "stats": [
+      "+50% Pet HP"
+     ],
+     "src": "asc1/00057.png"
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "name": "New Companion",
+     "summary": "+1 pet out at once",
+     "stats": [
+      "+1 Active Pets"
+     ],
+     "src": "asc1/00058.png"
+    },
+    {
+     "row": 1,
+     "col": 3,
+     "name": "Keen Nose",
+     "summary": "+40% pickup radius, +15% item rarity",
+     "stats": [
+      "+15% Item Rarity",
+      "+40% Pickup Radius"
+     ],
+     "src": "asc1/00059.png"
+    },
+    {
+     "row": 1,
+     "col": 4,
+     "name": "Primal Fury",
+     "summary": "+12% attack speed, +8% damage",
+     "stats": [
+      "+12% Attack Speed",
+      "+8% Damage"
+     ],
+     "src": "asc1/00060.png"
+    },
+    {
+     "row": 1,
+     "col": 5,
+     "name": "Beast Resolve",
+     "summary": "+10% all resistances, +8% max HP",
+     "stats": [
+      "+10% All Resistances",
+      "Max HP"
+     ],
+     "src": "asc1/00061.png"
+    }
+   ]
+  },
+  {
+   "base": "Ranger",
+   "name": "Shadowstalker",
+   "desc": "Assassin of poison and shadow.",
+   "nodes": [
+    {
+     "row": 0,
+     "col": 0,
+     "name": "Ambush",
+     "summary": "First hit on a target always crits",
+     "stats": [],
+     "src": "asc1/00062.png"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "name": "Venom",
+     "summary": "Hits poison enemies",
+     "stats": [],
+     "src": "asc1/00063.png"
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "name": "Shroud",
+     "summary": "+20% evasion",
+     "stats": [
+      "+20% Evasion"
+     ],
+     "src": "asc1/00064.png"
+    },
+    {
+     "row": 0,
+     "col": 3,
+     "name": "Executioner",
+     "summary": "+40% damage to enemies below 30% HP",
+     "stats": [],
+     "src": "asc1/00065.png"
+    },
+    {
+     "row": 0,
+     "col": 4,
+     "name": "Night Blade",
+     "summary": "Shadow damage +25%",
+     "stats": [
+      "+25% Shadow Damage"
+     ],
+     "src": "asc1/00066.png"
+    },
+    {
+     "row": 0,
+     "col": 5,
+     "name": "Vanish",
+     "summary": "Cooldowns -10%, +8% move; a dodge roll turns you invisible for ISS (once every IOS)",
+     "stats": [
+      "+10% CD Reduction",
+      "+8% Move Speed"
+     ],
+     "src": "asc1/00067.png"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "name": "Deadly Venom",
+     "summary": "Hits have a 12% chance to poison: 10% of the hit's damage every second for 5s, stacking up to 5 times",
+     "stats": [],
+     "src": "asc1/00068.png"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "name": "Lacerate",
+     "summary": "Crits make the enemy bleed for 35% of the hit over 3s",
+     "stats": [],
+     "src": "asc1/00069.png"
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "name": "Phantasm",
+     "summary": "Dodging leaves an afterimage that explodes after OSs for 120% damage",
+     "stats": [],
+     "src": "asc1/00070.png"
+    },
+    {
+     "row": 1,
+     "col": 3,
+     "name": "Cutthroat",
+     "summary": "+35% crit damage, +3% crit chance",
+     "stats": [
+      "+3% Crit Chance",
+      "+35% Critical Damage"
+     ],
+     "src": "asc1/00071.png"
+    },
+    {
+     "row": 1,
+     "col": 4,
+     "name": "Silent Kill",
+     "summary": "+5% move speed; killing an enemy with a skill cuts that skill's cooldown by 2s",
+     "stats": [
+      "+5% Move Speed"
+     ],
+     "src": "asc1/00072.png"
+    },
+    {
+     "row": 1,
+     "col": 5,
+     "name": "Elusive",
+     "summary": "+25% evasion, +5% all resistances",
+     "stats": [
+      "+25% Evasion",
+      "+5% All Resistances"
+     ],
+     "src": "asc1/00073.png"
+    }
+   ]
+  },
+  {
+   "base": "Mage",
+   "name": "Elementalist",
+   "desc": "Combines fire, ice and lightning.",
+   "nodes": [
+    {
+     "row": 0,
+     "col": 0,
+     "name": "Pyromancy",
+     "summary": "Fire damage +25%",
+     "stats": [
+      "+25% Fire Damage"
+     ],
+     "src": "asc2/00001.png"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "name": "Cryomancy",
+     "summary": "Ice damage +25%, your Chill lasts 50% longer",
+     "stats": [
+      "+25% Ice Damage"
+     ],
+     "src": "asc2/00002.png"
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "name": "Electromancy",
+     "summary": "Lightning damage +25%",
+     "stats": [
+      "+25% Lightning Damage"
+     ],
+     "src": "asc2/00003.png"
+    },
+    {
+     "row": 0,
+     "col": 3,
+     "name": "Conflux",
+     "summary": "+12% damage",
+     "stats": [
+      "+12% Damage"
+     ],
+     "src": "asc2/00004.png"
+    },
+    {
+     "row": 0,
+     "col": 4,
+     "name": "Cataclysm",
+     "summary": "Area +25%",
+     "stats": [
+      "+25% Skill Area"
+     ],
+     "src": "asc2/00005.png"
+    },
+    {
+     "row": 0,
+     "col": 5,
+     "name": "Mana Well",
+     "summary": "+30% max MP",
+     "stats": [
+      "+30% Max MP"
+     ],
+     "src": "asc2/00006.png"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "name": "Elemental Echo",
+     "summary": "15% chance for a skill to cast a second time at 50% damage",
+     "stats": [],
+     "src": "asc2/00007.png"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "name": "Mana Overflow",
+     "summary": "A skill that hits 3 or more enemies refunds 30% of its",
+     "stats": [],
+     "src": "asc2/00008.png"
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "name": "Static Field",
+     "summary": "Crits release lightning that arcs to 3 nearby enemies for 40% damage",
+     "stats": [],
+     "src": "asc2/00009.png"
+    },
+    {
+     "row": 1,
+     "col": 3,
+     "name": "Trinity of Elements",
+     "summary": "Fire, Ice and Lightning damage +15%",
+     "stats": [
+      "+15% Fire Damage",
+      "+15% Ice Damage",
+      "+15% Lightning Damage"
+     ],
+     "src": "asc2/00010.png"
+    },
+    {
+     "row": 1,
+     "col": 4,
+     "name": "Elemental Shell",
+     "summary": "+20% Fire, Ice and Lightning resistance",
+     "stats": [
+      "+20% Fire Resist",
+      "+20% Ice Resist",
+      "+20% Lightning Resist"
+     ],
+     "src": "asc2/00011.png"
+    },
+    {
+     "row": 1,
+     "col": 5,
+     "name": "Arcane Torrent",
+     "summary": "Every 100 MP you spend fires a homing arcane bolt for 180% damage",
+     "stats": [],
+     "src": "asc2/00012.png"
+    }
+   ]
+  },
+  {
+   "base": "Mage",
+   "name": "Chronomancer",
+   "desc": "Bends time: slows foes, speeds allies.",
+   "nodes": [
+    {
+     "row": 0,
+     "col": 0,
+     "name": "Temporal Haste",
+     "summary": "Cooldowns -12%",
+     "stats": [
+      "+12% CD Reduction"
+     ],
+     "src": "asc2/00013.png"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "name": "Entropy",
+     "summary": "Slowed enemies take +20% damage",
+     "stats": [],
+     "src": "asc2/00014.png"
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "name": "Rewind",
+     "summary": "Every 12s restore 8% HP",
+     "stats": [],
+     "src": "asc2/00015.png"
+    },
+    {
+     "row": 0,
+     "col": 3,
+     "name": "Paradox",
+     "summary": "15% chance skills don't go on cooldown",
+     "stats": [],
+     "src": "asc2/00016.png"
+    },
+    {
+     "row": 0,
+     "col": 4,
+     "name": "Quicken",
+     "summary": "+15% attack and move speed",
+     "stats": [
+      "+15% Attack Speed",
+      "+5% Move Speed"
+     ],
+     "src": "asc2/00017.png"
+    },
+    {
+     "row": 0,
+     "col": 5,
+     "name": "Epoch",
+     "summary": "+15% damage",
+     "stats": [
+      "+15% Damage"
+     ],
+     "src": "asc2/00018.png"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "name": "Temporal slip",
+     "summary": "Every hit has a 3% chance to cut your skill cooldow by Is",
+     "stats": [],
+     "src": "asc2/00019.png"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "name": "Looped Cast",
+     "summary": "12% chance for a skill to cast a second time at 5 damage",
+     "stats": [],
+     "src": "asc2/00020.png"
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "name": "Borrowed Time",
+     "summary": "Falling below 35% HP wraps you in a barrier of max HP (every 30s)",
+     "stats": [],
+     "src": "asc2/00021.png"
+    },
+    {
+     "row": 1,
+     "col": 3,
+     "name": "Long Watch",
+     "summary": "Buffs last 40% longer, +15% max MP",
+     "stats": [
+      "+15% Max MP",
+      "+40% Buff Duration"
+     ],
+     "src": "asc2/00022.png"
+    },
+    {
+     "row": 1,
+     "col": 4,
+     "name": "Mana Clock",
+     "summary": "Skills cost 10% less MP; a skill that hi enemies refunds 25% of its MP",
+     "stats": [
+      "-10% Mana Cost"
+     ],
+     "src": "asc2/00023.png"
+    },
+    {
+     "row": 1,
+     "col": 5,
+     "name": "Eternity",
+     "summary": "Cooldowns -5%, and the cooldow higher",
+     "stats": [
+      "CD Reduction",
+      "+5% Cooldown Cap"
+     ],
+     "src": "asc2/00024.png"
+    }
+   ]
+  },
+  {
+   "base": "Mage",
+   "name": "Spellblade",
+   "desc": "Melee mage wielding arcane",
+   "nodes": [
+    {
+     "row": 0,
+     "col": 0,
+     "name": "Spellsteel",
+     "summary": "+20% damage, +10% max",
+     "stats": [
+      "+10% Max HP",
+      "+20% Damage"
+     ],
+     "src": "asc2/00025.png"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "name": "Arcane Edge",
+     "summary": "+25% crit damage",
+     "stats": [
+      "+25% Critical Damagc"
+     ],
+     "src": "asc2/00026.png"
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "name": "Battlemage",
+     "summary": "+25% armor",
+     "stats": [
+      "+25% Armor"
+     ],
+     "src": "asc2/00027.png"
+    },
+    {
+     "row": 0,
+     "col": 3,
+     "name": "Flicker",
+     "summary": "Blade Dance",
+     "stats": [],
+     "src": "asc2/00028.png"
+    },
+    {
+     "row": 0,
+     "col": 4,
+     "name": "Siphon",
+     "summary": "+2% lifest Unlocks",
+     "stats": [
+      "Lifest"
+     ],
+     "src": "asc2/00029.png"
+    },
+    null,
+    {
+     "row": 1,
+     "col": 0,
+     "name": "Runed Strikes",
+     "summary": "After a skill, your next 3 damage",
+     "stats": [],
+     "src": "asc2/00030.png"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "name": "Arc Strike",
+     "summary": "Crits release lightninc 40% damage",
+     "stats": [],
+     "src": "asc2/00031.png"
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "name": "Mana Barrier",
+     "summary": "20% of the dama«",
+     "stats": [],
+     "src": "asc2/00032.png"
+    },
+    {
+     "row": 1,
+     "col": 3,
+     "name": "Blade Rhyth",
+     "summary": "Casting a diffi damage (up t«",
+     "stats": [],
+     "src": "asc2/00033.png"
+    },
+    {
+     "row": 1,
+     "col": 4,
+     "name": "Edge Wa",
+     "summary": "Every 6 cr (stacks to Unlocks",
+     "stats": [],
+     "src": "asc2/00034.png"
+    },
+    {
+     "row": 1,
+     "col": 5,
+     "name": "Arcan",
+     "summary": "Each stack Unlod",
+     "stats": [],
+     "src": "asc2/00035.png"
+    }
+   ]
+  },
+  {
+   "base": "Acolyte",
+   "name": "Saint",
+   "desc": "Supreme healer of the party.",
+   "nodes": [
+    {
+     "row": 0,
+     "col": 0,
+     "name": "Benediction",
+     "summary": "Heals +35%",
+     "stats": [
+      "+35% Healing"
+     ],
+     "src": "asc2/00036.png"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "name": "Radiance",
+     "summary": "Holy damage +25%",
+     "stats": [
+      "+25% Holy Damage"
+     ],
+     "src": "asc2/00037.png"
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "name": "Divine Ward",
+     "summary": "+12% rest +10% HP",
+     "stats": [
+      "+10% Max HP",
+      "+12% All Resistances"
+     ],
+     "src": "asc2/00038.png"
+    },
+    {
+     "row": 0,
+     "col": 3,
+     "name": "Grace",
+     "summary": "Cooldowns -10%",
+     "stats": [
+      "+10% CD Reduction"
+     ],
+     "src": "asc2/00039.png"
+    },
+    {
+     "row": 0,
+     "col": 4,
+     "name": "Lightbringer",
+     "summary": "Wisps +50% damage",
+     "stats": [
+      "+50% Pet Damage"
+     ],
+     "src": "asc2/00040.png"
+    },
+    {
+     "row": 0,
+     "col": 5,
+     "name": "Purity",
+     "summary": "Immune to Poison and Curse",
+     "stats": [],
+     "src": "asc2/00041.png"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "name": "Guardian Light",
+     "summary": "Falling below 35% HP wraps you in a barrier worth 25% of max HP (every 30s)",
+     "stats": [],
+     "src": "asc2/00054.png"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "name": "Holy Pillar",
+     "summary": "Hits have an 18% chance to call down a pillar of light for 120% Holy damage",
+     "stats": [],
+     "src": "asc2/00055.png"
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "name": "spirit Call",
+     "summary": "Each kill frees a spirit that hunts the nearest enemy for 120% Holy damage",
+     "stats": [],
+     "src": "asc2/00056.png"
+    },
+    {
+     "row": 1,
+     "col": 3,
+     "name": "Prayerful Mind",
+     "summary": "Every kill restores 3% of max MP and 1.5% of max HP",
+     "stats": [],
+     "src": "asc2/00057.png"
+    },
+    {
+     "row": 1,
+     "col": 4,
+     "name": "Blessed Flask",
+     "summary": "Potions +40% effect, +6 HP per second",
+     "stats": [
+      "+40% Potion Effect",
+      "+6 HP Regen/s"
+     ],
+     "src": "asc2/00058.png"
+    },
+    {
+     "row": 1,
+     "col": 5,
+     "name": "Serene Mind",
+     "summary": "Skills cost less MP, +15% max MP",
+     "stats": [
+      "+15% Max MP",
+      "-15% Mana Cost"
+     ],
+     "src": "asc2/00059.png"
+    }
+   ]
+  },
+  {
+   "base": "Acolyte",
+   "name": "Necromancer",
+   "desc": "Commands an army of the dead.",
+   "nodes": [
+    {
+     "row": 0,
+     "col": 0,
+     "name": "Bonelord",
+     "summary": "Skeletons +40% damage",
+     "stats": [
+      "+40% Pet Damage"
+     ],
+     "src": "asc2/00042.png"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "name": "Grave Hunger",
+     "summary": "Skeletons +40% I-IP",
+     "stats": [
+      "+40% Pet HP"
+     ],
+     "src": "asc2/00043.png"
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "name": "Corpse Blast",
+     "summary": "Skeletons that die explode for 150% of their damage within 10 studs",
+     "stats": [],
+     "src": "asc2/00044.png"
+    },
+    {
+     "row": 0,
+     "col": 3,
+     "name": "Legion",
+     "summary": "+2 max skeletons",
+     "stats": [
+      "+2 Max Summons"
+     ],
+     "src": "asc2/00045.png"
+    },
+    {
+     "row": 0,
+     "col": 4,
+     "name": "Deathward",
+     "summary": "+15% shadow rest +10% HP",
+     "stats": [
+      "+10% Max HP",
+      "+15% Shadow Resist"
+     ],
+     "src": "asc2/00046.png"
+    },
+    {
+     "row": 0,
+     "col": 5,
+     "name": "Soul Harvest",
+     "summary": "Every kill restores 8 HP to you, your skeletons and your pets",
+     "stats": [
+      "+8 HP on Kill"
+     ],
+     "src": "asc2/00047.png"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "name": "Grave Spirits",
+     "summary": "Each kill frees a spirit that hunts the nearest enemy for 100% Holy damage",
+     "stats": [],
+     "src": "asc2/00060.png"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "name": "Bone Armor",
+     "summary": "+25% armor, +5% max HP",
+     "stats": [
+      "+25% Armor",
+      "Max HP"
+     ],
+     "src": "asc2/00061.png"
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "name": "Marrow Drain",
+     "summary": "Every kill restores 3% of max MP and 1.5% of max HP",
+     "stats": [],
+     "src": "asc2/00062.png"
+    },
+    {
+     "row": 1,
+     "col": 3,
+     "name": "Plague",
+     "summary": "Hits have a 12% chance to poison: 10% of the hit's damage every second for 5st stacking up to 5 times",
+     "stats": [],
+     "src": "asc2/00063.png"
+    },
+    {
+     "row": 1,
+     "col": 4,
+     "name": "Undertaker",
+     "summary": "Skeletons and pets +15% damage, +30% HP",
+     "stats": [
+      "+15% Pet Damage",
+      "+30% Pet HP"
+     ],
+     "src": "asc2/00064.png"
+    },
+    {
+     "row": 1,
+     "col": 5,
+     "name": "Deathly Pace",
+     "summary": "+10% move speed, cooldowns -8%",
+     "stats": [
+      "+10% Move Speed",
+      "CD Reduction"
+     ],
+     "src": "asc2/00065.png"
+    }
+   ]
+  },
+  {
+   "base": "Acolyte",
+   "name": "Warlock",
+   "desc": "Curses and demonic power.",
+   "nodes": [
+    {
+     "row": 0,
+     "col": 0,
+     "name": "Malice",
+     "summary": "Curses deal +35% damage",
+     "stats": [],
+     "src": "asc2/00048.png"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "name": "Contagion",
+     "summary": "Your Curse spreads to 2 extra enemies when its target dies",
+     "stats": [],
+     "src": "asc2/00049.png"
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "name": "Dark Pact",
+     "summary": "Shadow damage +25%",
+     "stats": [
+      "+25% Shadow Damage"
+     ],
+     "src": "asc2/00050.png"
+    },
+    {
+     "row": 0,
+     "col": 3,
+     "name": "Soulfeast",
+     "summary": "+3% lifesteal",
+     "stats": [
+      "+3% Lifesteal"
+     ],
+     "src": "asc2/00051.png"
+    },
+    {
+     "row": 0,
+     "col": 4,
+     "name": "Infernal",
+     "summary": "Demon Pact lasts 50% longer",
+     "stats": [
+      "+50% Buff Duration"
+     ],
+     "src": "asc2/00052.png"
+    },
+    {
+     "row": 0,
+     "col": 5,
+     "name": "Abyssal Mind",
+     "summary": "+20% damage, -10% max HP",
+     "stats": [
+      "+20% Damage",
+      "-10% Max HP"
+     ],
+     "src": "asc2/00053.png"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "name": "Blood Price",
+     "summary": "Every hit leeches 6% of its damage as I-IP, but each crit has a 10% chance to cost you 5% of your HP",
+     "stats": [],
+     "src": "asc2/00066.png"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "name": "Cursed Fang",
+     "summary": "Hits have a 15% chance to poison: 10% of the hit's damage every second for 5st stacking up to 5 times",
+     "stats": [],
+     "src": "asc2/00067.png"
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "name": "void Barrier",
+     "summary": "15% of the damage you take is paid from MP instead of HP; +15% Shadow resistance",
+     "stats": [
+      "+15% Shadow Resist"
+     ],
+     "src": "asc2/00068.png"
+    },
+    {
+     "row": 1,
+     "col": 3,
+     "name": "Demonic Echo",
+     "summary": "12% chance for a skill to cast a second time at 50% damage",
+     "stats": [],
+     "src": "asc2/00069.png"
+    },
+    {
+     "row": 1,
+     "col": 4,
+     "name": "Soulreaper",
+     "summary": "Every kill restores 3% of max MP and 1.5% of max HP",
+     "stats": [],
+     "src": "asc2/00070.png"
+    },
+    {
+     "row": 1,
+     "col": 5,
+     "name": "Chaos Surge",
+     "summary": "Every 100 MP you spend fires a homing arcane bolt for 160% damage",
+     "stats": [],
+     "src": "asc2/00071.png"
+    }
+   ]
+  }
+ ]
+}
