@@ -1,0 +1,43 @@
+{
+ "note": "Attribute effects are quoted from the in-game tooltips (hover the + button on the character sheet). Every attribute starts at 5. Formulas are verified against a level-4 character; level scaling of base HP/MP is still being measured.",
+ "attributes": [
+  {"key": "STR", "name": "Strength", "effect": "+3 HP and +0.5 armor per point", "per_point": {"Max HP": 3, "Armor": 0.5}},
+  {"key": "DEX", "name": "Dexterity", "effect": "+0.1% crit, +0.3% attack speed, +1 evasion", "per_point": {"Crit Chance %": 0.1, "Attack Speed %": 0.3, "Evasion": 1}},
+  {"key": "INT", "name": "Intelligence", "effect": "+4 MP, +0.2% cooldown reduction", "per_point": {"Max MP": 4, "CD Reduction %": 0.2}},
+  {"key": "FAI", "name": "Faith", "effect": "+2 MP, +0.2% to all resistances", "per_point": {"Max MP": 2, "All Resistances %": 0.2}},
+  {"key": "VIT", "name": "Vitality", "effect": "+15 HP, +0.1 HP regen, +0.3 armor", "per_point": {"Max HP": 15, "HP Regen/s": 0.1, "Armor": 0.3}}
+ ],
+ "stats": [
+  {"name": "Attack", "base": "weapon", "note": "Comes from the equipped weapon (11 with the starter weapon)."},
+  {"name": "Damage", "base": "+0%", "note": "Additive % damage from race, passives and gear."},
+  {"name": "Crit Chance", "base": "5%", "note": "5% + 0.1% per DEX."},
+  {"name": "Critical Damage", "base": "150%", "note": ""},
+  {"name": "Attack Speed", "base": "1.0/s", "note": "Weapon speed × (1 + 0.3% per DEX)."},
+  {"name": "CD Reduction", "base": "0%", "note": "0.2% per INT."},
+  {"name": "Skill Area", "base": "+0%", "note": ""},
+  {"name": "Projectiles", "base": "+0", "note": ""},
+  {"name": "Lifesteal", "base": "0%", "note": ""},
+  {"name": "Pet Slots", "base": "1", "note": ""},
+  {"name": "Max HP", "base": "lv-based", "note": "(base + 3×STR + 15×VIT) × (1 + Max HP%). Base was 155.4 at level 4."},
+  {"name": "Max MP", "base": "lv-based", "note": "base + 4×INT + 2×FAI. Base was 72 at level 4."},
+  {"name": "Armor", "base": "0", "note": "0.5×STR + 0.3×VIT + gear, then × (1 + Armor%)."},
+  {"name": "Evasion", "base": "0", "note": "1 per DEX."},
+  {"name": "Block Chance", "base": "0%", "note": ""},
+  {"name": "Move Speed", "base": "66", "note": ""},
+  {"name": "Item Rarity", "base": "+0%", "note": ""},
+  {"name": "Experience", "base": "+0%", "note": ""},
+  {"name": "Healing", "base": "+0%", "note": ""},
+  {"name": "Fire / Ice / Lightning / Holy / Shadow / Nature Res.", "base": "0%", "note": "0.2% per FAI to all resistances."}
+ ],
+ "formulas": {
+  "Armor (base)": "0.5*a.STR + 0.3*a.VIT",
+  "Crit Chance %": "5 + 0.1*a.DEX",
+  "Attack Speed bonus %": "0.3*a.DEX",
+  "Evasion": "a.DEX",
+  "CD Reduction %": "0.2*a.INT",
+  "All Resistances %": "0.2*a.FAI",
+  "HP from attributes": "3*a.STR + 15*a.VIT",
+  "MP from attributes": "4*a.INT + 2*a.FAI",
+  "HP Regen/s from VIT": "0.1*a.VIT"
+ }
+}
