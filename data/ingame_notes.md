@@ -71,3 +71,15 @@ Press E next to a map's warp pillar: 'กลับเมืองไหม? / Re
 
 ## Party leveling (verified)
 Mirewood Bog with a Warrior+Mage duo at Lv19-23: 500-5,500 EXP per kill/event, ~1 level per 2-3 minutes; Whisperwood at Lv17+ gives only +6 to +30 per kill.
+
+## Fountain warp-back (verified, corrects earlier note)
+After returning to town via a map's warp pillar (waystone), the central fountain in Eldoria shows 'Warp back (E)' and sends you back to that waystone. Before any pillar warp, the fountain has no prompt (that is why it looked decorative). Round trip: pillar E -> town (loot secured, free) -> fountain E -> back to the same pillar.
+
+## Death penalty (verified)
+Dying costs about 5.6% of the current level's EXP requirement (Warrior Lv21: 12,445 -> 7,930 of 81,074) and returns you to your waystone (or town).
+
+## Waystone bosses (observed)
+Bosses roam near map waystones: Mirewood Bog: Sszarak the Lizard King, Rotheart the Bog Mother (Lv25), a giant turtle; Elderwood Deep: a giant spider at night. Under-geared characters die repeatedly when respawning there; use pillar E twice immediately to escape to town.
+
+## EXP rates measured (party Warrior+Mage, Lv22-25)
+Elderwood Deep near waystone: ~26-28k EXP/min each (109 s sample). Mirewood Bog waystone: 22.8k (Warrior) / 34.3k (Mage) EXP/min (48 s sample) but frequent deaths. Whisperwood at Lv17+: +6..+30 per kill (not worth).
