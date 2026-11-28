@@ -13,7 +13,7 @@
 
   const cache = {};
   async function load(name) {
-    if (!(name in cache)) cache[name] = fetch(`data/${name}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    if (!(name in cache)) cache[name] = fetch(`data/${name}.json`, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
     return cache[name];
   }
 
