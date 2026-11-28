@@ -14,7 +14,11 @@ L = {
            "approx": "ค่าประมาณจากสูตร 350 × 1.25^(n−1) การปัดเศษในเกมอาจต่างเล็กน้อย", "rarity": "ระดับความหายาก",
            "rm": "Royal Market (Robux/เพชร)", "rm_go": "ดูราคา Royal Market", "untested": "ยังไม่ได้ทดสอบ",
            "what": "ต้องการ", "how": "ใช้อะไร", "cost": "ค่าใช้จ่าย", "note": "หมายเหตุ", "mats": "วัตถุดิบ", "crafts": "ใช้ทำ",
-           "gold": "ทอง"},
+           "gold": "ทอง",
+           "bs": "ช่างตีเหล็ก (Blacksmith)", "bs_desc": "แท็บ: ตีบวก แยกชิ้นส่วน คราฟต์ อุปกรณ์ประจำโซน ซ่อม",
+           "zg": "อุปกรณ์ประจำโซน (Zone gear)", "zg_note": "ได้ไอเทมระดับ Magic+ ช่องใดก็ได้ 8 ช่อง (อาวุธ โล่ หมวก เกราะ ถุงมือ รองเท้า สร้อย แหวน) วัตถุดิบที่ไม่มีชื่อ = เศษจากมอนสเตอร์ในโซนนั้น (เห็นแค่ไอคอน)",
+           "zone": "โซน", "ilv": "เลเวลไอเทม", "result": "ได้", "qty": "จำนวน", "craft": "คราฟต์หิน",
+           "enh": "ตีบวก (Enhance)", "shard": "เศษจากโซน", "unk": "ไม่ทราบชื่อ", "inferred": "อนุมานจากเลเวล"},
     "en": {"title": "NPC Shops & Services", "sub": "Merchant, storage, resets and class change",
            "desc": "Pixel Empire General Store in Eldoria: potion and scroll prices, Stat Reset Scroll, Rebirth Tome (change class), how selling works, storage slot prices and crafting materials.",
            "item": "Item", "gloss": "Thai name", "price": "Price (gold)", "effect": "Effect", "limit": "Limit", "buy": "Buy",
@@ -22,7 +26,11 @@ L = {
            "approx": "Estimated from 350 × 1.25^(n−1); in-game rounding may differ slightly.", "rarity": "Rarity tiers",
            "rm": "Royal Market (Robux/diamonds)", "rm_go": "See Royal Market prices", "untested": "not tested",
            "what": "To reset", "how": "Use", "cost": "Cost", "note": "Notes", "mats": "Materials", "crafts": "Crafts",
-           "gold": "gold"},
+           "gold": "gold",
+           "bs": "Blacksmith", "bs_desc": "Tabs: Enhance, Salvage, Craft, Zone gear, Repair",
+           "zg": "Zone gear", "zg_note": "Gives a Magic+ item in any of 8 slots (weapon, shield, helm, armor, gloves, boots, necklace, ring). Unnamed materials are shards from that zone's monsters (icon only in the capture).",
+           "zone": "Zone", "ilv": "Item Lv", "result": "Result", "qty": "Qty", "craft": "Stone crafting",
+           "enh": "Enhance", "shard": "zone shard", "unk": "unnamed", "inferred": "inferred from level"},
 }
 RARC = {"common": "#d8d8d8", "magic": "#5aa0ff", "rare": "#f0d050", "epic": "#b070ff", "legendary": "#ff9a3c", "mythic": "#ff5a5a", "god": "#ffd6ff"}
 
@@ -32,6 +40,41 @@ def _load(S, lang):
         if os.path.exists(p):
             with open(p, encoding="utf-8") as f:
                 return json.load(f)
+
+
+def _mats(S, t, mats):
+    out = []
+    for x in mats:
+        nm = x.get("name")
+        out.append(f'{x["qty"]:,} × ' + (S.e(nm) + ("*" if x.get("name_inferred") else "") if nm
+                                          else f'<span class="muted">{S.e(t["unk"])}{" (" + S.e(x["icon"]) + ")" if x.get("icon") else ""}</span>'))
+    return "<br>".join(out)
+
+
+def _blacksmith(S, t):
+    p = os.path.join(S.ROOT, "data", "blacksmith.json")
+    if not os.path.exists(p):
+        return ""
+    with open(p, encoding="utf-8") as f:
+        B = json.load(f)
+    e = S.e
+    zrows = []
+    for z in B.get("zone_gear", []):
+        inf = f' <span class="tag">{e(t["inferred"])}</span>' if z.get("zone_inferred") else ""
+        mats = _mats(S, t, z["materials"]) if not z.get("materials_note") else \
+            f'<span class="muted">{e(t["shard"])}:</span> ' + ", ".join(f'{x["qty"]:,}' for x in z["materials"])
+        zrows.append(f'<tr><td><b>{e(z["zone"])}</b>{inf}</td><td>{e(z["lv_range"])}</td><td data-v="{z["item_lv"]}">{z["item_lv"]}</td>'
+                     f'<td>{mats}</td><td data-v="{z["gold"]}" style="white-space:nowrap">{z["gold"]:,}</td><td>{e(z["result"])}</td></tr>')
+    crows = [f'<tr><td><b>{e(c["result"])}</b> ×{c["qty"]}</td><td>{_mats(S, t, c["materials"])}</td>'
+             f'<td data-v="{c["gold"]}" style="white-space:nowrap">{c["gold"]:,}</td></tr>' for c in B.get("craft", [])]
+    en = B.get("enhance", {})
+    enh = (f'<div class="win sh-box"><h3>{e(t["enh"])}</h3><p>{e(en.get("example", ""))}</p><ul>'
+           + "".join(f"<li>{e(x)}</li>" for x in en.get("notes", [])) + "</ul>"
+           + "".join(f'<p class="muted"><i>“{e(x)}”</i></p>' for x in B.get("npc_lines", [])) + "</div>")
+    return (f'<section class="section" id="blacksmith"><h2>{e(t["bs"])}</h2><p>{e(t["bs_desc"])}</p>{enh}'
+            f'<h3>{e(t["zg"])}</h3><p>{e(t["zg_note"])}</p>'
+            + S.table([t["zone"], "Lv", t["ilv"], t["mats"], t["price"], t["result"]], zrows)
+            + f'<h3>{e(t["craft"])}</h3>' + S.table([t["result"], t["mats"], t["price"]], crows) + "</section>")
 
 
 def register(S):
@@ -96,15 +139,20 @@ def build(lang, S):
     materials = (f'<section class="section" id="materials"><h2>{e(t["mats"])}</h2><p>{e(G.get("materials_note", ""))}</p>'
                  f'<div class="grid">{mcards}</div></section>') if mats else ""
 
+    blacksmith = _blacksmith(S, t)
+    if blacksmith:
+        S.SEARCH[lang].append([t["bs"], f'{t["zg"]} · {t["craft"]}', f"{KEY}/#blacksmith", "inventory"])
+
     rm = (f'<section class="section" id="royal"><h2>{e(t["rm"])}</h2><p>{e(G["royal_market"])}</p>'
           f'<p><a class="btn" href="../items/">{e(t["rm_go"])}</a></p></section>')
 
     toc = "".join(f'<a class="chip" href="#{a}">{e(b)}</a>' for a, b in
-                  [("merchant", m["name"]), ("sell", t["sell"]), ("reset", R["title"]), ("storage", st["name"]), ("materials", t["mats"]), ("royal", "Royal Market")])
+                  [("merchant", m["name"]), ("sell", t["sell"]), ("reset", R["title"]), ("storage", st["name"])] + ([("blacksmith", t["bs"])] if blacksmith else [])
+                  + [("materials", t["mats"]), ("royal", "Royal Market")])
     style = ('<style>.sh-box{padding:12px 16px;margin:12px 0}.sh-box ul{margin:0;padding-left:20px}.sh-box li{margin:4px 0}'
              '.sh-box h3{margin:0 0 6px}.sh-toc{margin:0 0 16px}.sh-toc .chip{text-decoration:none}'
              'tr:target,.card:target{outline:3px solid var(--gold);outline-offset:2px}</style>')
     body = (S.phead(lang, KEY, t["title"], e(G["note"]), 2, "art-train", ico="inventory")
-            + f'<div class="wrap page">{style}<div class="chips sh-toc">{toc}</div>{merch}{reset}{sell}{storage}{materials}{rm}</div>')
+            + f'<div class="wrap page">{style}<div class="chips sh-toc">{toc}</div>{merch}{reset}{sell}{storage}{blacksmith}{materials}{rm}</div>')
     S.write(lang, KEY, S.layout(lang, KEY, t["title"], t["desc"], body, 2,
                                 crumbs=S.crumbs(lang, (t["title"], S.url(lang, KEY))), scripts=["list.js"]))
