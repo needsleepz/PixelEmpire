@@ -155,7 +155,26 @@
         ${data.stats.map((s) => `<tr><td><b>${esc(s.name)}</b></td><td>${esc(s.base ?? '')}</td><td>${esc(s.note || '')}</td></tr>`).join('')}</tbody></table></div>`;
     },
 
-    async classes(main) { const d = await load('classes'); if (!d) return coming(main, t('nav_classes')); main.innerHTML = `<h1>⚔️ ${t('nav_classes')}</h1>` + d.classes.map((c) => `<div class="card" style="margin-bottom:12px"><h3>${esc(c.name)}</h3><div class="sub">${esc(c.desc || '')}</div></div>`).join(''); },
+    async classes(main) {
+      const d = await load('classes'); if (!d) return coming(main, t('nav_classes'));
+      const statColor = { STR: 'var(--str)', DEX: 'var(--dex)', INT: 'var(--int)', FAI: 'var(--fai)' };
+      const skillHtml = (s) => `<div class="asc-node"><b>${s.key ? `[${s.key}] ` : ''}${esc(s.name)}</b>${s.level ? ` <span class="chip">Lv ${s.level}</span>` : ''}
+        <div>${esc(s.desc || '')}</div>${s.mp != null ? `<div class="stat">MP ${s.mp} · CD ${s.cd}s</div>` : ''}</div>`;
+      const card = (c) => `<section class="card asc-class" id="c-${esc(c.name)}" style="--ac:${statColor[c.main_stat] || 'var(--purple)'};margin-bottom:14px">
+          <h3>${esc(c.name)} ${c.main_stat !== '-' ? `<span class="chip" style="color:${statColor[c.main_stat]}">${c.main_stat}</span>` : ''} ${c.base ? `<span class="chip">${esc(c.base)} → Lv 35</span>` : c.tier === 1 ? '<span class="chip">Lv 10</span>' : ''}</h3>
+          <div class="sub">${esc(c.desc)}${c.change_at ? ` · ${LANG === 'th' ? 'เปลี่ยนอาชีพที่' : 'Change at'}: <b>${esc(c.change_at)}</b>` : ''}</div>
+          ${c.requires && c.requires.length ? `<div class="chips">${c.requires.map((r) => `<span class="chip">${esc(r)}</span>`).join('')}</div>` : ''}
+          <div class="asc-nodes">${c.skills.map(skillHtml).join('')}</div>
+          ${c.tier === 2 ? `<p style="margin:10px 0 0"><a href="#/asc">👑 ${t('nav_asc')} →</a></p>` : ''}
+        </section>`;
+      const tier = (n) => d.classes.filter((c) => c.tier === n);
+      main.innerHTML = `<h1>⚔️ ${t('nav_classes')}</h1><p class="lead">${esc(d.note)}</p>
+        <div class="chips">${d.classes.map((c) => `<a class="chip" href="#/classes" data-j="${esc(c.name)}">${esc(c.name)}</a>`).join('')}</div>
+        <h2>Novice</h2>${tier(0).map(card).join('')}
+        <h2>${LANG === 'th' ? 'อาชีพหลัก (Lv 10)' : 'Base classes (Lv 10)'}</h2>${tier(1).map(card).join('')}
+        <h2>${LANG === 'th' ? 'Ascendancy (Lv 35)' : 'Ascendancies (Lv 35)'}</h2>${tier(2).map(card).join('')}`;
+      main.querySelectorAll('[data-j]').forEach((a) => a.onclick = (e) => { e.preventDefault(); document.getElementById('c-' + a.dataset.j).scrollIntoView({ behavior: 'smooth' }); });
+    },
     async levels(main) { const d = await load('levels'); if (!d) return coming(main, t('nav_levels')); main.innerHTML = `<h1>📈 ${t('nav_levels')}</h1><div class="table-wrap"><table><thead><tr><th>${t('level')}</th><th>EXP</th></tr></thead><tbody>${d.levels.map((l) => `<tr><td>${l.level}</td><td>${l.exp.toLocaleString()}</td></tr>`).join('')}</tbody></table></div>`; },
     async runes(main) { const d = await load('runes'); if (!d) return coming(main, t('nav_runes')); main.innerHTML = `<h1>💠 ${t('nav_runes')}</h1><p class="lead">${esc(d.note || '')}</p><div class="grid">${d.groups.map((g) => `<div class="card"><h3>${esc(g.name)}</h3><div class="sub">${esc(g.desc || '')}</div></div>`).join('')}</div>`; },
     async items(main) { const d = await load('items'); if (!d) return coming(main, t('nav_items')); main.innerHTML = `<h1>🎒 ${t('nav_items')}</h1>`; },

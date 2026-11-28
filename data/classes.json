@@ -1,0 +1,755 @@
+{
+ "note": "From the Class Info board in Eldoria. Base classes unlock at Lv 10 (quest \"The Job Trial\"); ascendancies at Lv 35 (Trial of Ascension, an Ascension Sigil and 40+ in the main stat).",
+ "classes": [
+  {
+   "name": "Novice",
+   "tier": 0,
+   "main_stat": "-",
+   "desc": "Every adventurer starts here.",
+   "change_at": "Starting class",
+   "requires": [],
+   "skills": [
+    {
+     "name": "Power Strike",
+     "key": "Q",
+     "level": null,
+     "desc": "A heavy swing that knocks enemies back and dents their armor (Armor Down 10%, 3s).",
+     "mp": 12,
+     "cd": 4
+    }
+   ]
+  },
+  {
+   "name": "Warrior",
+   "tier": 1,
+   "main_stat": "STR",
+   "desc": "Front-line fighter with sword and shield.",
+   "change_at": "Warrior Master",
+   "requires": [
+    "Be a Novice first",
+    "Requires Lv 10",
+    "The Job Trial"
+   ],
+   "skills": [
+    {
+     "name": "Whirling Cleave",
+     "key": "Q",
+     "level": null,
+     "desc": "Spin and cleave everything around you, taunting them to attack you for 3s.",
+     "mp": 20,
+     "cd": 5
+    },
+    {
+     "name": "Shield Bash",
+     "key": "E",
+     "level": null,
+     "desc": "Charge forward and stun enemies in the way for 1s, then brace: Defense Up 25% for 3s.",
+     "mp": 24,
+     "cd": 7
+    },
+    {
+     "name": "War Cry",
+     "key": "R",
+     "level": null,
+     "desc": "Party: Attack Up 25% and Defense Up 20% for 8s. Enemies around you are taunted for 3s.",
+     "mp": 40,
+     "cd": 18
+    }
+   ]
+  },
+  {
+   "name": "Ranger",
+   "tier": 1,
+   "main_stat": "DEX",
+   "desc": "Fast archer who fights from range.",
+   "change_at": "Ranger Master",
+   "requires": [
+    "Be a Novice first",
+    "Requires Lv 10",
+    "The Job Trial"
+   ],
+   "skills": [
+    {
+     "name": "Multishot",
+     "key": "Q",
+     "level": null,
+     "desc": "Fire 5 arrows in a fan that slow enemies by 20% for 1.5s.",
+     "mp": 20,
+     "cd": 4
+    },
+    {
+     "name": "Evasive Roll",
+     "key": "E",
+     "level": null,
+     "desc": "Roll away with Haste 30% for 2s; next 3 attacks deal +50%.",
+     "mp": 16,
+     "cd": 6
+    },
+    {
+     "name": "Snare Trap",
+     "key": "R",
+     "level": null,
+     "desc": "Trap that roots enemies for 2s and leaves them Bleeding (2 stacks).",
+     "mp": 28,
+     "cd": 10
+    }
+   ]
+  },
+  {
+   "name": "Mage",
+   "tier": 1,
+   "main_stat": "INT",
+   "desc": "Master of fire, ice and lightning.",
+   "change_at": "Mage Master",
+   "requires": [
+    "Be a Novice first",
+    "Requires Lv 10",
+    "The Job Trial"
+   ],
+   "skills": [
+    {
+     "name": "Fireball",
+     "key": "Q",
+     "level": null,
+     "desc": "Explodes and burns enemies.",
+     "mp": 24,
+     "cd": 3.5
+    },
+    {
+     "name": "Frost Nova",
+     "key": "E",
+     "level": null,
+     "desc": "Freeze everything around you.",
+     "mp": 32,
+     "cd": 6
+    },
+    {
+     "name": "Chain Lightning",
+     "key": "R",
+     "level": null,
+     "desc": "Lightning jumps between 6 enemies.",
+     "mp": 28,
+     "cd": 5
+    }
+   ]
+  },
+  {
+   "name": "Acolyte",
+   "tier": 1,
+   "main_stat": "FAI",
+   "desc": "Healer and summoner blessed by the light.",
+   "change_at": "High Priest",
+   "requires": [
+    "Be a Novice first",
+    "Requires Lv 10",
+    "The Job Trial"
+   ],
+   "skills": [
+    {
+     "name": "Smite",
+     "key": "Q",
+     "level": null,
+     "desc": "A pillar of light strikes the target area and Blinds enemies for 1.5s.",
+     "mp": 24,
+     "cd": 4
+    },
+    {
+     "name": "Healing Circle",
+     "key": "E",
+     "level": null,
+     "desc": "Heal allies around you for 5s. Every party member in the circle, or who walks into it, has one debuff removed (once each).",
+     "mp": 48,
+     "cd": 14
+    }
+   ]
+  },
+  {
+   "name": "Paladin",
+   "tier": 2,
+   "base": "Warrior",
+   "main_stat": "STR",
+   "desc": "Holy tank who shields the party.",
+   "change_at": "Warrior Master",
+   "requires": [
+    "Be a Warrior first",
+    "Requires Lv 35",
+    "Trial of Ascension",
+    "You need an Ascension Sigil",
+    "Main status must be 40+"
+   ],
+   "skills": [
+    {
+     "name": "Whirling Cleave",
+     "key": "Q",
+     "level": null,
+     "desc": "Spin and cleave everything around you, taunting them to attack you for 3s.",
+     "mp": 20,
+     "cd": 5
+    },
+    {
+     "name": "Shield Bash",
+     "key": "E",
+     "level": null,
+     "desc": "Charge forward and stun enemies in the way for 1s, then brace: Defense Up 25% for 3s.",
+     "mp": 24,
+     "cd": 7
+    },
+    {
+     "name": "Consecration",
+     "key": "R",
+     "level": 65,
+     "desc": "Holy ground that burns foes and heals allies. Allies inside have Tenacity 40% (crowd control on them is shorter).",
+     "mp": 52,
+     "cd": 14
+    },
+    {
+     "name": "Divine Bulwark",
+     "key": "F",
+     "level": 80,
+     "desc": "The party is cleansed of every debuff, gains a Barrier of 25% max HP for 6s, Status Immunity for 4s and Bulwark Blessing for 25s (revive once at 30% HP, used before any other revive, does not stack). A golden circle of light spreads on the ground around you for 7s: allies standing in it take 50% less damage. Blasts foes.",
+     "mp": 100,
+     "cd": 25
+    }
+   ]
+  },
+  {
+   "name": "Berserker",
+   "tier": 2,
+   "base": "Warrior",
+   "main_stat": "STR",
+   "desc": "The lower your HP, the harder you hit.",
+   "change_at": "Warrior Master",
+   "requires": [
+    "Be a Warrior first",
+    "Requires Lv 35",
+    "Trial of Ascension",
+    "You need an Ascension Sigil",
+    "Main status must be 40+"
+   ],
+   "skills": [
+    {
+     "name": "Whirling Cleave",
+     "key": "Q",
+     "level": null,
+     "desc": "Spin and cleave everything around you, taunting them to attack you for 3s.",
+     "mp": 20,
+     "cd": 5
+    },
+    {
+     "name": "Shield Bash",
+     "key": "E",
+     "level": null,
+     "desc": "Charge forward and stun enemies in the way for 1s, then brace: Defense Up 25% for 3s.",
+     "mp": 24,
+     "cd": 7
+    },
+    {
+     "name": "Blood Whirlwind",
+     "key": "R",
+     "level": 65,
+     "desc": "Spin for 4s, hitting every 0.1s and healing 4% of every hit. Every hit adds a Bleeding stack (up to 10). Each stack deals 100% of the hit's damage per second.",
+     "mp": 40,
+     "cd": 12
+    },
+    {
+     "name": "Undying Rage",
+     "key": "F",
+     "level": 80,
+     "desc": "Cannot die for 10s. Attack Speed Up 300%, Move Speed +20%, Attack Up 150% and Tenacity 50% for 20s.",
+     "mp": 60,
+     "cd": 40
+    }
+   ]
+  },
+  {
+   "name": "Warlord",
+   "tier": 2,
+   "base": "Warrior",
+   "main_stat": "STR",
+   "desc": "Commander who empowers allies.",
+   "change_at": "Warrior Master",
+   "requires": [
+    "Be a Warrior first",
+    "Requires Lv 35",
+    "Trial of Ascension",
+    "You need an Ascension Sigil",
+    "Main status must be 40+"
+   ],
+   "skills": [
+    {
+     "name": "Whirling Cleave",
+     "key": "Q",
+     "level": null,
+     "desc": "Spin and cleave everything around you, taunting them to attack you for 3s.",
+     "mp": 20,
+     "cd": 5
+    },
+    {
+     "name": "Shield Bash",
+     "key": "E",
+     "level": null,
+     "desc": "Charge forward and stun enemies in the way for 1s, then brace: Defense Up 25% for 3s.",
+     "mp": 24,
+     "cd": 7
+    },
+    {
+     "name": "Battle Standard",
+     "key": "R",
+     "level": 65,
+     "desc": "Plant a banner for 10s: allies inside get Attack Up and Magic Power Up 20% and Attack Speed Up 15%; enemies inside get Attack Down 20%.",
+     "mp": 48,
+     "cd": 20
+    },
+    {
+     "name": "Call to Arms",
+     "key": "F",
+     "level": 80,
+     "desc": "Summon 4 soldiers for 20s. The party gets Defense Up 25% and Tenacity 30% for 10s.",
+     "mp": 90,
+     "cd": 40
+    }
+   ]
+  },
+  {
+   "name": "Marksman",
+   "tier": 2,
+   "base": "Ranger",
+   "main_stat": "DEX",
+   "desc": "Long-range critical specialist.",
+   "change_at": "Ranger Master",
+   "requires": [
+    "Be a Ranger first",
+    "Requires Lv 35",
+    "Trial of Ascension",
+    "You need an Ascension Sigil",
+    "Main status must be 40+"
+   ],
+   "skills": [
+    {
+     "name": "Multishot",
+     "key": "Q",
+     "level": null,
+     "desc": "Fire 5 arrows in a fan that slow enemies by 20% for 1.5s.",
+     "mp": 20,
+     "cd": 4
+    },
+    {
+     "name": "Evasive Roll",
+     "key": "E",
+     "level": null,
+     "desc": "Roll away with Haste 30% for 2s; next 3 attacks deal +50%.",
+     "mp": 16,
+     "cd": 6
+    },
+    {
+     "name": "Piercing Barrage",
+     "key": "R",
+     "level": 65,
+     "desc": "4 volleys of arrows that pierce everything and shred armor (Armor Down 20%, 5s).",
+     "mp": 44,
+     "cd": 9
+    },
+    {
+     "name": "Ballista Rain",
+     "key": "F",
+     "level": 80,
+     "desc": "Arrows rain over a wide area for 4s; anything hit is Vulnerable (+15% damage taken) for 4s.",
+     "mp": 90,
+     "cd": 12
+    }
+   ]
+  },
+  {
+   "name": "Beastmaster",
+   "tier": 2,
+   "base": "Ranger",
+   "main_stat": "DEX",
+   "desc": "Fights alongside up to 6 pets.",
+   "change_at": "Ranger Master",
+   "requires": [
+    "Be a Ranger first",
+    "Requires Lv 35",
+    "Trial of Ascension",
+    "You need an Ascension Sigil",
+    "Main status must be 40+"
+   ],
+   "skills": [
+    {
+     "name": "Multishot",
+     "key": "Q",
+     "level": null,
+     "desc": "Fire 5 arrows in a fan that slow enemies by 20% for 1.5s.",
+     "mp": 20,
+     "cd": 4
+    },
+    {
+     "name": "Evasive Roll",
+     "key": "E",
+     "level": null,
+     "desc": "Roll away with Haste 30% for 2s; next 3 attacks deal +50%.",
+     "mp": 16,
+     "cd": 6
+    },
+    {
+     "name": "Pack Command",
+     "key": "R",
+     "level": 65,
+     "desc": "All pets pounce the target for 250% damage and keep fighting around it for 4s. You get Haste 25%; your pets Haste 30% and Attack Up 20% for 4s.",
+     "mp": 36,
+     "cd": 10
+    },
+    {
+     "name": "Primal Roar",
+     "key": "F",
+     "level": 80,
+     "desc": "Pets grow huge (+60% damage, +50% HP) and enemies around you flee in Fear for 2s. You and your pets get Attack Speed Up 25% (pets also Haste 20%) for 30s.",
+     "mp": 80,
+     "cd": 40
+    }
+   ]
+  },
+  {
+   "name": "Shadowstalker",
+   "tier": 2,
+   "base": "Ranger",
+   "main_stat": "DEX",
+   "desc": "Assassin of poison and shadow.",
+   "change_at": "Ranger Master",
+   "requires": [
+    "Be a Ranger first",
+    "Requires Lv 35",
+    "Trial of Ascension",
+    "You need an Ascension Sigil",
+    "Main status must be 40+"
+   ],
+   "skills": [
+    {
+     "name": "Multishot",
+     "key": "Q",
+     "level": null,
+     "desc": "Fire 5 arrows in a fan that slow enemies by 20% for 1.5s.",
+     "mp": 20,
+     "cd": 4
+    },
+    {
+     "name": "Evasive Roll",
+     "key": "E",
+     "level": null,
+     "desc": "Roll away with Haste 30% for 2s; next 3 attacks deal +50%.",
+     "mp": 16,
+     "cd": 6
+    },
+    {
+     "name": "Shadow Step",
+     "key": "R",
+     "level": 65,
+     "desc": "Blink behind an enemy, backstab and Blind it for 2s, then vanish: Invisibility 2.5s (your next skill deals +50%). A killing stab halves what is left of every skill's cooldown, this one included.",
+     "mp": 28,
+     "cd": 6
+    },
+    {
+     "name": "Thousand Cuts",
+     "key": "F",
+     "level": 80,
+     "desc": "Vanish and cut every enemy around you in turn, appearing at each one (0.15s a cut, 12 cuts). With fewer than 12 enemies the rest land at random on those still standing; a lone enemy takes all 12. Untouchable until the last cut; every cut poisons and may Blind for 1.5s.",
+     "mp": 80,
+     "cd": 50
+    }
+   ]
+  },
+  {
+   "name": "Elementalist",
+   "tier": 2,
+   "base": "Mage",
+   "main_stat": "INT",
+   "desc": "Combines fire, ice and lightning.",
+   "change_at": "Mage Master",
+   "requires": [
+    "Be a Mage first",
+    "Requires Lv 35",
+    "Trial of Ascension",
+    "You need an Ascension Sigil",
+    "Main status must be 40+"
+   ],
+   "skills": [
+    {
+     "name": "Fireball",
+     "key": "Q",
+     "level": null,
+     "desc": "Explodes and burns enemies.",
+     "mp": 24,
+     "cd": 3.5
+    },
+    {
+     "name": "Frost Nova",
+     "key": "E",
+     "level": null,
+     "desc": "Freeze everything around you.",
+     "mp": 32,
+     "cd": 6
+    },
+    {
+     "name": "Meteor",
+     "key": "R",
+     "level": 65,
+     "desc": "Call down a meteor that burns, melts resistances (Magic Resistance Down 15%, 5s) and leaves burning ground.",
+     "mp": 60,
+     "cd": 8
+    },
+    {
+     "name": "Elemental Storm",
+     "key": "F",
+     "level": 80,
+     "desc": "Fire, ice and lightning strike around you for 6s.",
+     "mp": 100,
+     "cd": 25
+    }
+   ]
+  },
+  {
+   "name": "Chronomancer",
+   "tier": 2,
+   "base": "Mage",
+   "main_stat": "INT",
+   "desc": "Bends time: slows foes, speeds allies.",
+   "change_at": "Mage Master",
+   "requires": [
+    "Be a Mage first",
+    "Requires Lv 35",
+    "Trial of Ascension",
+    "You need an Ascension Sigil",
+    "Main status must be 40+"
+   ],
+   "skills": [
+    {
+     "name": "Fireball",
+     "key": "Q",
+     "level": null,
+     "desc": "Explodes and burns enemies.",
+     "mp": 24,
+     "cd": 3.5
+    },
+    {
+     "name": "Frost Nova",
+     "key": "E",
+     "level": null,
+     "desc": "Freeze everything around you.",
+     "mp": 32,
+     "cd": 6
+    },
+    {
+     "name": "Time Bomb",
+     "key": "R",
+     "level": 65,
+     "desc": "Explodes after 2s: Slow 50% for 3s and Exhaustion (attacks and skills 30% slower) for 4s.",
+     "mp": 44,
+     "cd": 9
+    },
+    {
+     "name": "Stasis Field",
+     "key": "F",
+     "level": 80,
+     "desc": "Deal 800% damage and stop time for every monster and boss around you for 5s: they can't move, attack or cast and take 100% more damage. When time resumes they deal 50% less damage for 5s. Friendly players nearby have their remaining cooldowns cut by 50% at once (except Stasis Field), and the party gets Haste 30% and Attack Speed Up 20% for 5s.",
+     "mp": 100,
+     "cd": 40
+    }
+   ]
+  },
+  {
+   "name": "Spellblade",
+   "tier": 2,
+   "base": "Mage",
+   "main_stat": "INT",
+   "desc": "Melee mage wielding arcane blades.",
+   "change_at": "Mage Master",
+   "requires": [
+    "Be a Mage first",
+    "Requires Lv 35",
+    "Trial of Ascension",
+    "You need an Ascension Sigil",
+    "Main status must be 40+"
+   ],
+   "skills": [
+    {
+     "name": "Fireball",
+     "key": "Q",
+     "level": null,
+     "desc": "Explodes and burns enemies.",
+     "mp": 24,
+     "cd": 3.5
+    },
+    {
+     "name": "Frost Nova",
+     "key": "E",
+     "level": null,
+     "desc": "Freeze everything around you.",
+     "mp": 32,
+     "cd": 6
+    },
+    {
+     "name": "Arcane Blade Dance",
+     "key": "R",
+     "level": 65,
+     "desc": "Dash through enemies for 150% damage, cutting their Magic Resistance by 15% for 5s. Holds 3 charges; each charge returns in 8s, one at a time. A dash that kills an enemy refills all 3 charges at once.",
+     "mp": 40,
+     "cd": 8
+    },
+    {
+     "name": "Sword Sovereign",
+     "key": "F",
+     "level": 80,
+     "desc": "8 copies of your weapon circle you for 20s. Each one flies out on its own to slash a random monster nearby at your attack speed for 100% magic damage, then returns. Magic Power Up 25% for 20s. Needs a weapon; taking it off ends the skill.",
+     "mp": 90,
+     "cd": 40
+    }
+   ]
+  },
+  {
+   "name": "Saint",
+   "tier": 2,
+   "base": "Acolyte",
+   "main_stat": "FAI",
+   "desc": "Supreme healer of the party.",
+   "change_at": "High Priest",
+   "requires": [
+    "Be a Acolyte first",
+    "Requires Lv 35",
+    "Trial of Ascension",
+    "You need an Ascension Sigil",
+    "Main status must be 40+"
+   ],
+   "skills": [
+    {
+     "name": "Smite",
+     "key": "Q",
+     "level": null,
+     "desc": "A pillar of light strikes the target area and Blinds enemies for 1.5s.",
+     "mp": 24,
+     "cd": 4
+    },
+    {
+     "name": "Sanctuary",
+     "key": "E",
+     "level": null,
+     "desc": "Holy zone for 8s: heals allies, burns enemies. Allies inside get Magic Resistance Up 15% and lose one debuff every second.",
+     "mp": 60,
+     "cd": 16
+    },
+    {
+     "name": "Summon Wisps",
+     "key": "R",
+     "level": 65,
+     "desc": "Summon 2 wisps (up to 6, raised by Max Summons to at most 10) that stay until destroyed.",
+     "mp": 52,
+     "cd": 16
+    },
+    {
+     "name": "Resurrection Light",
+     "key": "F",
+     "level": 80,
+     "desc": "Revive and fully heal nearby allies, then guard them: Revival Guard for 20s (the next killing blow leaves them at 30% HP).",
+     "mp": 120,
+     "cd": 40
+    }
+   ]
+  },
+  {
+   "name": "Necromancer",
+   "tier": 2,
+   "base": "Acolyte",
+   "main_stat": "FAI",
+   "desc": "Commands an army of the dead.",
+   "change_at": "High Priest",
+   "requires": [
+    "Be a Acolyte first",
+    "Requires Lv 35",
+    "Trial of Ascension",
+    "You need an Ascension Sigil",
+    "Main status must be 40+"
+   ],
+   "skills": [
+    {
+     "name": "Smite",
+     "key": "Q",
+     "level": null,
+     "desc": "A pillar of light strikes the target area and Blinds enemies for 1.5s.",
+     "mp": 24,
+     "cd": 4
+    },
+    {
+     "name": "Healing Circle",
+     "key": "E",
+     "level": null,
+     "desc": "Heal allies around you for 5s. Every party member in the circle, or who walks into it, has one debuff removed (once each).",
+     "mp": 48,
+     "cd": 14
+    },
+    {
+     "name": "Raise Skeletons",
+     "key": "R",
+     "level": 65,
+     "desc": "Raise 3 skeletons (max 6) that stay until destroyed; the grave burst curses nearby enemies (Curse: max HP -10% and Shadow damage over 6s).",
+     "mp": 48,
+     "cd": 8
+    },
+    {
+     "name": "Army of the Dead",
+     "key": "F",
+     "level": 80,
+     "desc": "Corpse blast (Healing Block 60% for 8s) + raise 10 skeletons for 1 minute. You get Lifesteal 8% for 10s.",
+     "mp": 110,
+     "cd": 70
+    }
+   ]
+  },
+  {
+   "name": "Warlock",
+   "tier": 2,
+   "base": "Acolyte",
+   "main_stat": "FAI",
+   "desc": "Curses and demonic power.",
+   "change_at": "High Priest",
+   "requires": [
+    "Be a Acolyte first",
+    "Requires Lv 35",
+    "Trial of Ascension",
+    "You need an Ascension Sigil",
+    "Main status must be 40+"
+   ],
+   "skills": [
+    {
+     "name": "Smite",
+     "key": "Q",
+     "level": null,
+     "desc": "A pillar of light strikes the target area and Blinds enemies for 1.5s.",
+     "mp": 24,
+     "cd": 4
+    },
+    {
+     "name": "Healing Circle",
+     "key": "E",
+     "level": null,
+     "desc": "Heal allies around you for 5s. Every party member in the circle, or who walks into it, has one debuff removed (once each).",
+     "mp": 48,
+     "cd": 14
+    },
+    {
+     "name": "Hex Plague",
+     "key": "R",
+     "level": 65,
+     "desc": "Curse (max HP -10%, Shadow damage over 6s) that Silences for 2s and spreads when the cursed one dies, up to 3 times in a row.",
+     "mp": 36,
+     "cd": 6
+    },
+    {
+     "name": "Demon Pact",
+     "key": "F",
+     "level": 80,
+     "desc": "Become a demon for 12s: damage +300%, critical chance +30%, critical damage +200% and move speed +30%. Enemies around you flee in Fear for 2s and your attacks become shadow flames that drain mana. Every kill while it lasts takes 1s off this skill's cooldown.",
+     "mp": 90,
+     "cd": 40
+    }
+   ]
+  }
+ ]
+}

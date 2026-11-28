@@ -50,18 +50,36 @@ def longest_run(v, gap=12):
     return int(bs), int(best)
 
 
+TARGET = (0, 0)  # cursor position inside the grabbed region, set per grab
+
+
 def find_box(a):
+    """Find lilac-bordered rectangles; return the one nearest the cursor."""
     r, g, b = a[..., 0].astype(int), a[..., 1].astype(int), a[..., 2].astype(int)
     border = (b > 150) & (r > 110) & (g > 95) & (b - g > 25)
     rows = np.where(border.sum(1) > 60)[0]
     if len(rows) < 2:
         return None
-    y0, y1 = int(rows.min()), int(rows.max())
-    x0, w = max(longest_run(border[y0]), longest_run(border[y0 + 1]), longest_run(border[y1]),
-                key=lambda t: t[1])
-    if w < 40 or y1 - y0 < 20:
+    # horizontal edges: (y, x0, w)
+    edges = []
+    for y in rows:
+        x0, w = longest_run(border[y])
+        if w >= 60:
+            edges.append((int(y), x0, w))
+    boxes = []
+    for i, (ya, xa, wa) in enumerate(edges):
+        for yb, xb, wb in edges[i + 1:]:
+            if yb - ya >= 20 and abs(xa - xb) <= 4 and abs(wa - wb) <= 6:
+                # left edge must be a vertical border too
+                col = border[ya:yb, max(0, xa):xa + 3].any(1).mean()
+                if col > 0.8:
+                    boxes.append((xa, ya, xa + max(wa, wb), yb + 1))
+    if not boxes:
         return None
-    return x0, y0, x0 + w, y1 + 1
+    # keep the largest box per top-left, then the one nearest the cursor
+    tx, ty = TARGET
+    best = min(boxes, key=lambda bx: (min(abs(bx[0] - tx), abs(bx[2] - tx)) + abs(bx[1] - ty)) - 0.01 * (bx[3] - bx[1]))
+    return best
 
 
 n = len([f for f in os.listdir(outdir) if f.endswith(".png")])
@@ -71,10 +89,12 @@ while not os.path.exists(os.path.join(outdir, "STOP")):
     # tooltips open to the lower-right of the cursor; only fall back to a wide
     # search (flipped tooltips near the right edge) when nothing is found there
     box = (x + 8, max(0, y - 420), min(W, x + 800), min(H, y + 400))
+    TARGET = (x - box[0], y - box[1])
     img = ImageGrab.grab(bbox=box)
     bb = find_box(np.asarray(img.convert("RGB")))
-    if not bb and x > W - 700:
-        box = (max(0, x - 800), max(0, y - 400), min(W, x + 800), min(H, y + 400))
+    if not bb:
+        box = (max(0, x - 800), max(0, y - 420), max(1, x - 4), min(H, y + 400))
+        TARGET = (x - box[0], y - box[1])
         img = ImageGrab.grab(bbox=box)
         bb = find_box(np.asarray(img.convert("RGB")))
     if bb:
@@ -96,4 +116,6 @@ while not os.path.exists(os.path.join(outdir, "STOP")):
     else:
         last = None
     time.sleep(0.06)
+
+
 
