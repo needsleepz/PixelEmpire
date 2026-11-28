@@ -1,0 +1,9 @@
+{
+ "note": "Quest log tabs: Journal, Main Story, Side, Bounties, Tower, Daily. Up to 10 active quests.",
+ "quests": [
+  {"tab": "Main Story", "name": "First Steps", "level": 1, "giver": "Elder Rowan", "desc": "Leave through the west gate and defeat 10 monsters in Whisperwood.", "objective": "Defeat 10 monsters in Whisperwood", "rewards": ["300 Gold", "370 XP", "Soul Crystal ×1", "HP Potion ×5"]},
+  {"tab": "Main Story", "name": "A Loyal Friend", "level": 1, "giver": "Elder Rowan", "desc": "Weaken a monster below 30% HP, then use a Soul Crystal on it to capture it.", "objective": "Capture 1 monster", "rewards": ["450 XP", "Flower ×1", "Soul Crystal ×2"]},
+  {"tab": "Main Story", "name": "The Job Trial", "level": 8, "desc": "Prove yourself: defeat 30 monsters in the western woods, then pick a class at Lv 10.", "objective": "Defeat 30 monsters in Whisperwood, Elderwood Deep", "rewards": ["500 Gold", "3,770 XP"]},
+  {"tab": "Main Story", "name": "Trial of Ascension", "level": 33, "desc": "Defeat 150 monsters of Lv 28+. Then bring an Ascension Sigil and 40 in your main status to your Job Master.", "objective": "Defeat 150 Lv 28+ monsters", "items_needed": ["Ascension Sigil — dropped by bosses of Lv 25 and up, about 50% per boss kill"]}
+ ]
+}

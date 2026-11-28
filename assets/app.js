@@ -19,7 +19,7 @@
 
   const NAV = [
     ['sec_tools', [['tree', '🌌', 'nav_tree'], ['sim', '🧪', 'nav_sim']]],
-    ['sec_reference', [['asc', '👑', 'nav_asc'], ['races', '🧬', 'nav_races'], ['classes', '⚔️', 'nav_classes'], ['stats', '📊', 'nav_stats'], ['levels', '📈', 'nav_levels'], ['ach', '🏆', 'nav_ach']]],
+    ['sec_reference', [['asc', '👑', 'nav_asc'], ['races', '🧬', 'nav_races'], ['classes', '⚔️', 'nav_classes'], ['stats', '📊', 'nav_stats'], ['levels', '📈', 'nav_levels'], ['quests', '📜', 'nav_quests'], ['ach', '🏆', 'nav_ach']]],
     ['sec_world', [['maps', '🗺️', 'nav_maps'], ['runes', '💠', 'nav_runes'], ['items', '🎒', 'nav_items'], ['pets', '🐾', 'nav_pets']]],
   ];
   function renderNav(active) {
@@ -177,7 +177,26 @@
     },
     async levels(main) { const d = await load('levels'); if (!d) return coming(main, t('nav_levels')); main.innerHTML = `<h1>📈 ${t('nav_levels')}</h1><div class="table-wrap"><table><thead><tr><th>${t('level')}</th><th>EXP</th></tr></thead><tbody>${d.levels.map((l) => `<tr><td>${l.level}</td><td>${l.exp.toLocaleString()}</td></tr>`).join('')}</tbody></table></div>`; },
     async runes(main) { const d = await load('runes'); if (!d) return coming(main, t('nav_runes')); main.innerHTML = `<h1>💠 ${t('nav_runes')}</h1><p class="lead">${esc(d.note || '')}</p><div class="grid">${d.groups.map((g) => `<div class="card"><h3>${esc(g.name)}</h3><div class="sub">${esc(g.desc || '')}</div></div>`).join('')}</div>`; },
-    async items(main) { const d = await load('items'); if (!d) return coming(main, t('nav_items')); main.innerHTML = `<h1>🎒 ${t('nav_items')}</h1>`; },
+    async items(main) {
+      const d = await load('items'); if (!d) return coming(main, t('nav_items'));
+      const rm = d.royal_market;
+      main.innerHTML = `<h1>🎒 ${t('nav_items')}</h1><p class="lead">${esc(d.note)}</p>
+        <h2>🛍️ Royal Market</h2><p class="muted">${esc(rm.desc)}</p>
+        <div class="table-wrap"><table><thead><tr><th>Type</th><th>Item</th><th>Effect</th><th>Price</th></tr></thead><tbody>
+        ${rm.products.map((p) => `<tr><td><span class="chip">${esc(p.type)}</span></td><td><b>${esc(p.name)}</b>${p.qty ? `<div class="muted">${esc(p.qty)}</div>` : ''}</td><td>${esc(p.effect)}${p.duration ? ` · ${esc(p.duration)}` : ''}</td>
+          <td>${p.diamonds ? `💎 ${p.diamonds}<br>` : ''}${p.robux ? `R$ ${p.robux}` : ''}</td></tr>`).join('')}</tbody></table></div>
+        <h2>💎 Diamond packs</h2><div class="kpis">${rm.diamond_packs.map((p) => `<div class="kpi"><b>💎 ${p.diamonds.toLocaleString()}</b><span>R$ ${p.robux.toLocaleString()}${p.bonus ? ' · ' + esc(p.bonus) : ''}</span></div>`).join('')}</div>
+        <h2>🧪 Consumables</h2><div class="grid">${d.consumables.map((c) => `<div class="card"><h3>${c.key ? `[${c.key}] ` : ''}${esc(c.name)}</h3><div class="sub">${esc(c.effect)}</div>${c.tiers ? `<div class="chips">${c.tiers.map((x) => `<span class="chip">${esc(x)}</span>`).join('')}</div>` : ''}${c.note ? `<div class="muted" style="font-size:12px">${esc(c.note)}</div>` : ''}</div>`).join('')}</div>`;
+    },
+    async quests(main) {
+      const d = await load('quests'); if (!d) return coming(main, 'Quests');
+      main.innerHTML = `<h1>📜 ${LANG === 'th' ? 'เควสต์' : 'Quests'}</h1><p class="lead">${esc(d.note)}</p>
+        <div class="grid">${d.quests.map((q) => `<article class="card"><h3>${esc(q.name)} <span class="chip">${esc(q.tab)}</span> <span class="chip">Lv ${q.level}</span></h3>
+          <div class="sub">${esc(q.desc)}</div><div style="margin-top:6px"><b>${t('requirement')}:</b> ${esc(q.objective)}</div>
+          ${q.giver ? `<div class="muted">NPC: ${esc(q.giver)}</div>` : ''}
+          ${q.rewards ? `<div class="chips">${q.rewards.map((r) => `<span class="chip stat">${esc(r)}</span>`).join('')}</div>` : ''}
+          ${q.items_needed ? `<div class="muted">${q.items_needed.map(esc).join('<br>')}</div>` : ''}</article>`).join('')}</div>`;
+    },
     async pets(main) { const d = await load('pets'); if (!d) return coming(main, t('nav_pets')); main.innerHTML = `<h1>🐾 ${t('nav_pets')}</h1>`; },
     async about(main) {
       main.innerHTML = `<h1>ℹ️ ${t('nav_about')}</h1>

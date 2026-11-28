@@ -1,10 +1,10 @@
-/* UI strings. Game data keeps its English names; Thai names are added in data files as *_th when known. */
+﻿/* UI strings. Game data keeps its English names; Thai names are added in data files as *_th when known. */
 window.I18N = {
   th: {
     search_ph: 'ค้นหา โหนด เผ่า สกิล…  ( / )',
     nav_home: 'หน้าแรก', nav_tree: 'Passive Tree', nav_asc: 'Ascendancy', nav_races: 'เผ่า', nav_classes: 'อาชีพ',
     nav_stats: 'สเตตัส & สูตร', nav_sim: 'ตัวจำลอง Build', nav_ach: 'ความสำเร็จ', nav_maps: 'แผนที่ & มอนสเตอร์',
-    nav_runes: 'รูน', nav_items: 'ไอเทม & ร้านค้า', nav_pets: 'สัตว์เลี้ยง', nav_levels: 'เลเวล & EXP', nav_about: 'เกี่ยวกับโปรเจกต์',
+    nav_runes: 'รูน', nav_items: 'ไอเทม & ร้านค้า', nav_pets: 'สัตว์เลี้ยง', nav_levels: 'เลเวล & EXP', nav_quests: 'เควสต์', nav_about: 'เกี่ยวกับโปรเจกต์',
     sec_reference: 'ข้อมูลเกม', sec_tools: 'เครื่องมือ', sec_world: 'โลก',
     hero_title: 'วิกิ & เครื่องมือวางแผน Build', hero_sub: 'ข้อมูลทุกอย่างของ Pixel Empire ในที่เดียว — Passive Tree แบบโต้ตอบได้, Ascendancy, เผ่า, ตัวจำลองสเตตัส และอีกมาก',
     open_tree: 'เปิด Passive Tree', open_sim: 'ลองจำลอง Build',
@@ -21,7 +21,7 @@ window.I18N = {
     search_ph: 'Search nodes, races, skills…  ( / )',
     nav_home: 'Home', nav_tree: 'Passive Tree', nav_asc: 'Ascendancy', nav_races: 'Races', nav_classes: 'Classes',
     nav_stats: 'Stats & Formulas', nav_sim: 'Build Simulator', nav_ach: 'Achievements', nav_maps: 'Maps & Monsters',
-    nav_runes: 'Runes', nav_items: 'Items & Shops', nav_pets: 'Pets', nav_levels: 'Levels & EXP', nav_about: 'About',
+    nav_runes: 'Runes', nav_items: 'Items & Shops', nav_pets: 'Pets', nav_levels: 'Levels & EXP', nav_quests: 'Quests', nav_about: 'About',
     sec_reference: 'Reference', sec_tools: 'Tools', sec_world: 'World',
     hero_title: 'Wiki & Build Planner', hero_sub: 'Everything about Pixel Empire in one place — interactive Passive Tree, Ascendancy, races, a stat simulator and more.',
     open_tree: 'Open Passive Tree', open_sim: 'Try the Build Simulator',
@@ -36,3 +36,4 @@ window.I18N = {
   },
 };
 window.t = (k) => (window.I18N[window.LANG] || window.I18N.en)[k] || window.I18N.en[k] || k;
+

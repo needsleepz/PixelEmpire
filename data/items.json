@@ -1,0 +1,34 @@
+{
+ "note": "Shop listings captured in-game. NPC shops, crafting and gear drops are added as they are found.",
+ "royal_market": {
+  "desc": "Royal Market (Shop button, left side of the HUD): special perks and items for Robux or diamonds.",
+  "products": [
+   {"type": "Pass", "name": "VIP Pass", "effect": "EXP +50%, Gold +50%. Stacks with Gold & EXP Pass.", "duration": "Forever", "robux": 299},
+   {"type": "Pass", "name": "Gold Pass", "effect": "Gold +50% (with VIP: gold +100%).", "duration": "Forever", "robux": 199},
+   {"type": "Pass", "name": "EXP Pass", "effect": "EXP +50% (with VIP: EXP +100%).", "duration": "Forever", "robux": 249},
+   {"type": "Inventory", "name": "Bag +100 slots", "effect": "+100 bag slots", "duration": "Forever", "robux": 109},
+   {"type": "Inventory", "name": "Bag +200 slots", "effect": "+200 bag slots", "duration": "Forever", "robux": 149},
+   {"type": "Inventory", "name": "Bag +300 slots", "effect": "+300 bag slots", "duration": "Forever", "robux": 249},
+   {"type": "Inventory", "name": "Portable Storage Pass", "effect": "Open your warehouse anywhere. Secured loot only.", "duration": "Forever", "robux": 299},
+   {"type": "Potion", "name": "Double Drop Potion", "qty": "5 bottles", "effect": "Drop rate x2, 15 min / bottle", "robux": 89},
+   {"type": "Potion", "name": "Swiftstep Potion +100%", "qty": "5 bottles", "effect": "Move speed +100%, 15 min / bottle", "robux": 39},
+   {"type": "Potion", "name": "Phoenix Revival Potion", "qty": "10 bottles", "effect": "Revives you once / bottle", "robux": 49},
+   {"type": "Stone", "name": "Upgrade Stone", "qty": "10 stones", "effect": "Enhances gear at the Blacksmith", "diamonds": 129, "robux": 39},
+   {"type": "Stone", "name": "Stat Lock Stone", "qty": "10 stones", "effect": "Keeps one bonus stat through a reforge", "diamonds": 129, "robux": 39},
+   {"type": "Stone", "name": "Reforge Stone", "qty": "10 stones", "effect": "Rerolls gear bonus stats at the Enchanter", "diamonds": 129, "robux": 39},
+   {"type": "Stone", "name": "Golden Temper Stone", "qty": "10 stones", "effect": "Mends gear broken by enhancing", "diamonds": 159, "robux": 59},
+   {"type": "Stone", "name": "Ancient Lineage Lockstone", "qty": "1 stone", "effect": "Seals one race out of your next race roll", "diamonds": 399, "robux": 99}
+  ],
+  "diamond_packs": [
+   {"diamonds": 100, "bonus": 0, "robux": 99},
+   {"diamonds": 550, "bonus": "500 + 50 (+10%)", "robux": 449},
+   {"diamonds": 1200, "bonus": "1,000 + 200 (+20%)", "robux": 899},
+   {"diamonds": 2500, "bonus": "2,000 + 500 (+25%)", "robux": 1699}
+  ]
+ },
+ "consumables": [
+  {"name": "Small HP Potion", "key": "H", "effect": "Restores 114 HP (25%) for a level-4 character", "note": "Right-click (or drop on AUTO) to auto-use."},
+  {"name": "Soul Crystal", "key": "T", "tiers": ["Lesser", "Greater", "Grand", "Mythic"], "effect": "Capture: aim, then click a monster below 30% HP to throw a Soul Crystal and make it your pet."},
+  {"name": "Town Portal Scroll", "key": "X", "effect": "Warp back to town and secure your loot."}
+ ]
+}
