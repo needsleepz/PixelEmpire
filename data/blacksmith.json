@@ -1,61 +1,537 @@
 {
-  "_source": "raw/shops/blacksmith_en/026-043.png (EN client, read by eye). Frames 001-025 are the walk to the NPC (no panel info). 'name' null = icon only, no label in the capture.",
-  "zone_gear": [
-    {"zone": "Whisperwood", "lv_range": "1-10", "item_lv": 10,
-     "materials": [{"name": "Slime Gel", "qty": 40}, {"name": "Glowcap Spore", "qty": 25}],
-     "gold": 25000, "result": "Magic+ item", "slots": 8, "src": "030"},
-    {"zone": "Emberfall Caldera", "lv_range": "31-40", "item_lv": 40,
-     "materials": [{"name": "Obsidian Shard", "qty": 43}, {"name": "Magma Core", "qty": 26}],
-     "gold": 75000, "result": "Magic+ item", "slots": 8, "src": "031"},
-    {"zone": "Abyssal Rift", "lv_range": "52-62", "item_lv": 62,
-     "materials": [{"name": "Void Dust", "qty": 44}, {"name": "Eldritch Eye", "qty": 27}],
-     "gold": 125000, "result": "Magic+ item", "slots": 8, "src": "032", "zone_inferred": true},
-    {"zone": "Glacier Pass", "lv_range": "56-63", "item_lv": 63,
-     "materials": [{"name": "Glacial Shard", "qty": 44}, {"name": "Wyvern Scale", "qty": 27}],
-     "gold": 125000, "result": "Magic+ item", "slots": 8, "src": "036"},
-    {"zone": "Glimmerfen Hollows", "lv_range": "118-126", "item_lv": 126,
-     "materials": [{"name": "Glimmer Spore", "qty": 50}, {"name": "Mothercap Heart", "qty": 30}],
-     "gold": 200000, "result": "Magic+ item", "slots": 8, "src": "033"},
-    {"zone": "Candlewax Abbey", "lv_range": "180-220", "item_lv": 220,
-     "materials": [{"name": null, "qty": 30}, {"name": null, "qty": 30}, {"name": null, "qty": 30}, {"name": null, "qty": 1}, {"name": null, "qty": 7}, {"name": null, "qty": 1}],
-     "materials_note": "Shards from this zone's monsters",
-     "gold": 250000, "result": "Magic+ item", "slots": 8, "src": "034"},
-    {"zone": "Gilded Glass Palace", "lv_range": "280-360", "item_lv": 360,
-     "materials": [{"name": null, "qty": 40}, {"name": null, "qty": 40}, {"name": null, "qty": 40}, {"name": null, "qty": 2}, {"name": null, "qty": 11}, {"name": null, "qty": 1}],
-     "materials_note": "Shards from this zone's monsters",
-     "gold": 250000, "result": "Magic+ item", "slots": 8, "src": "035", "zone_inferred": true}
-  ],
-  "zones": [
-    ["Whisperwood", "1-10"], ["Elderwood Deep", "10-18"], ["Mirewood Bog", "18-27"], ["Sunscar Oasis", "15-23"],
-    ["Dunes of Khar", "23-31"], ["Emberfall Caldera", "31-40"], ["Fallen Outskirts", "28-36"], ["Ashen Ruins", "36-44"],
-    ["Varn Necropolis", "44-52"], ["Abyssal Rift", "52-62"], ["Frostvale Hills", "48-56"], ["Glacier Pass", "56-63"],
-    ["Crown of Winter", "63-70"], ["Skyreach Spires", "66-70"], ["Blightwood Wastes", "70-78"], ["Bonebleach Barrens", "76-84"],
-    ["Shardglow Caverns", "82-90"], ["Starfall Isles", "88-96"], ["Coralhollow Reef", "94-102"], ["Ashveil Badlands", "100-108"],
-    ["The Crimson Deep", "106-114"], ["Rimeveil Abyss", "112-120"], ["Glimmerfen Hollows", "118-126"], ["The Sunforge", "124-130"],
-    ["Drumfield Carnival", "130-180"], ["Candlewax Abbey", "180-220"], ["Toppled Gameboard", "220-280"], ["Gilded Glass Palace", "280-360"]
-  ],
-  "zone_gear_slots": ["Weapon", "Shield/Offhand", "Helm", "Armor", "Gloves", "Boots", "Necklace", "Ring"],
-  "craft": [
-    {"result": "Upgrade Stone", "qty": 1, "materials": [{"name": "Scrap Iron", "qty": 50, "name_inferred": true}], "gold": 5000},
-    {"result": "Upgrade Stone", "qty": 1, "materials": [{"name": null, "qty": 15, "icon": "orange ore chunk"}], "gold": 5000},
-    {"result": "Blessed Stone", "qty": 1, "materials": [{"name": null, "qty": 50, "icon": "dark pouch"}, {"name": "Upgrade Stone", "qty": 10}], "gold": 25000},
-    {"result": "Stat Lock Stone", "qty": 1, "materials": [{"name": null, "qty": 1, "icon": "green orb"}, {"name": null, "qty": 1, "icon": "dark key"}, {"name": null, "qty": 1, "icon": "gold key"}], "gold": 30000},
-    {"result": "Upgrade Stone", "qty": 1, "materials": [{"name": null, "qty": 8, "icon": "white crystal"}, {"name": null, "qty": 4, "icon": "grey shard"}], "gold": 5000},
-    {"result": "Blessed Stone", "qty": 1, "materials": [{"name": null, "qty": 1, "icon": "white star burst"}, {"name": "Upgrade Stone", "qty": 3}], "gold": 3000}
-  ],
-  "craft_notes": [
-    "Every recipe has x1 and x5 buttons.",
-    "Crafted Upgrade Stone shows as Rare in the 'You got' popup."
-  ],
-  "enhance": {
-    "example": "Rusty Blade +0->+1 costs 2 Upgrade Stones (6 owned) + 80 gold, success 100%, Failstack 0 (+0%); Weapon Damage 17 -> 18",
-    "notes": [
-      "Pick an item from your bag on the left; the panel shows +N -> +N+1, the stat change, success chance, failstack and cost.",
-      "Failstack is shown as a count with a bonus % to success chance.",
-      "Items marked E in the list are currently equipped."
-    ]
+ "_source": "raw/shops/blacksmith_en/026-043.png (EN client, read by eye). Frames 001-025 are the walk to the NPC (no panel info). 'name' null = icon only, no label in the capture.",
+ "zone_gear": [
+  {
+   "zone": "Whisperwood",
+   "lv_range": "1-10",
+   "item_lv": 10,
+   "materials": [
+    {
+     "name": "Slime Gel",
+     "qty": 40
+    },
+    {
+     "name": "Glowcap Spore",
+     "qty": 25
+    }
+   ],
+   "gold": 25000,
+   "result": "Magic+ item",
+   "slots": 8,
+   "src": "030"
   },
-  "tabs": ["Enhance", "Salvage", "Craft", "Zone gear", "Repair"],
-  "npc_lines": ["Careful past +10... the steel has a temper."],
-  "options": ["Enhance & repair", "Quests", "Rebuild old gear (free)"]
+  {
+   "zone": "Elderwood Deep",
+   "lv_range": "10-18",
+   "item_lv": 18,
+   "materials": [
+    {
+     "name": "Wolf Pelt",
+     "qty": 41
+    },
+    {
+     "name": "Ancient Bark",
+     "qty": 25
+    }
+   ],
+   "gold": 50000,
+   "result": "Magic+ item",
+   "slots": 8,
+   "src": "in-game 2026-11-28"
+  },
+  {
+   "zone": "Sunscar Oasis",
+   "lv_range": "15-23",
+   "item_lv": 23,
+   "materials": [
+    {
+     "name": "Scarab Shell",
+     "qty": 41
+    },
+    {
+     "name": "Oasis Pearl",
+     "qty": 26
+    }
+   ],
+   "gold": 50000,
+   "result": "Magic+ item",
+   "slots": 8,
+   "src": "in-game 2026-11-28"
+  },
+  {
+   "zone": "Mirewood Bog",
+   "lv_range": "18-27",
+   "item_lv": 27,
+   "materials": [
+    {
+     "name": "Bog Moss",
+     "qty": 41
+    },
+    {
+     "name": "Mirewood Heart",
+     "qty": 26
+    }
+   ],
+   "gold": 50000,
+   "result": "Magic+ item",
+   "slots": 8,
+   "src": "in-game 2026-11-28"
+  },
+  {
+   "zone": "Dunes of Khar",
+   "lv_range": "23-31",
+   "item_lv": 31,
+   "materials": [
+    {
+     "name": "Mummy Linen",
+     "qty": 42
+    },
+    {
+     "name": "Sunstone",
+     "qty": 26
+    }
+   ],
+   "gold": 75000,
+   "result": "Magic+ item",
+   "slots": 8,
+   "src": "in-game 2026-11-28"
+  },
+  {
+   "zone": "Emberfall Caldera",
+   "lv_range": "31-40",
+   "item_lv": 40,
+   "materials": [
+    {
+     "name": "Obsidian Shard",
+     "qty": 43
+    },
+    {
+     "name": "Magma Core",
+     "qty": 26
+    }
+   ],
+   "gold": 75000,
+   "result": "Magic+ item",
+   "slots": 8,
+   "src": "031"
+  },
+  {
+   "zone": "Abyssal Rift",
+   "lv_range": "52-62",
+   "item_lv": 62,
+   "materials": [
+    {
+     "name": "Void Dust",
+     "qty": 44
+    },
+    {
+     "name": "Eldritch Eye",
+     "qty": 27
+    }
+   ],
+   "gold": 125000,
+   "result": "Magic+ item",
+   "slots": 8,
+   "src": "032",
+   "zone_inferred": true
+  },
+  {
+   "zone": "Glacier Pass",
+   "lv_range": "56-63",
+   "item_lv": 63,
+   "materials": [
+    {
+     "name": "Glacial Shard",
+     "qty": 44
+    },
+    {
+     "name": "Wyvern Scale",
+     "qty": 27
+    }
+   ],
+   "gold": 125000,
+   "result": "Magic+ item",
+   "slots": 8,
+   "src": "036"
+  },
+  {
+   "zone": "Glimmerfen Hollows",
+   "lv_range": "118-126",
+   "item_lv": 126,
+   "materials": [
+    {
+     "name": "Glimmer Spore",
+     "qty": 50
+    },
+    {
+     "name": "Mothercap Heart",
+     "qty": 30
+    }
+   ],
+   "gold": 200000,
+   "result": "Magic+ item",
+   "slots": 8,
+   "src": "033"
+  },
+  {
+   "zone": "Candlewax Abbey",
+   "lv_range": "180-220",
+   "item_lv": 220,
+   "materials": [
+    {
+     "name": null,
+     "qty": 30
+    },
+    {
+     "name": null,
+     "qty": 30
+    },
+    {
+     "name": null,
+     "qty": 30
+    },
+    {
+     "name": null,
+     "qty": 1
+    },
+    {
+     "name": null,
+     "qty": 7
+    },
+    {
+     "name": null,
+     "qty": 1
+    }
+   ],
+   "materials_note": "Shards from this zone's monsters",
+   "gold": 250000,
+   "result": "Magic+ item",
+   "slots": 8,
+   "src": "034"
+  },
+  {
+   "zone": "Gilded Glass Palace",
+   "lv_range": "280-360",
+   "item_lv": 360,
+   "materials": [
+    {
+     "name": null,
+     "qty": 40
+    },
+    {
+     "name": null,
+     "qty": 40
+    },
+    {
+     "name": null,
+     "qty": 40
+    },
+    {
+     "name": null,
+     "qty": 2
+    },
+    {
+     "name": null,
+     "qty": 11
+    },
+    {
+     "name": null,
+     "qty": 1
+    }
+   ],
+   "materials_note": "Shards from this zone's monsters",
+   "gold": 250000,
+   "result": "Magic+ item",
+   "slots": 8,
+   "src": "035",
+   "zone_inferred": true
+  }
+ ],
+ "zones": [
+  [
+   "Whisperwood",
+   "1-10"
+  ],
+  [
+   "Elderwood Deep",
+   "10-18"
+  ],
+  [
+   "Mirewood Bog",
+   "18-27"
+  ],
+  [
+   "Sunscar Oasis",
+   "15-23"
+  ],
+  [
+   "Dunes of Khar",
+   "23-31"
+  ],
+  [
+   "Emberfall Caldera",
+   "31-40"
+  ],
+  [
+   "Fallen Outskirts",
+   "28-36"
+  ],
+  [
+   "Ashen Ruins",
+   "36-44"
+  ],
+  [
+   "Varn Necropolis",
+   "44-52"
+  ],
+  [
+   "Abyssal Rift",
+   "52-62"
+  ],
+  [
+   "Frostvale Hills",
+   "48-56"
+  ],
+  [
+   "Glacier Pass",
+   "56-63"
+  ],
+  [
+   "Crown of Winter",
+   "63-70"
+  ],
+  [
+   "Skyreach Spires",
+   "66-70"
+  ],
+  [
+   "Blightwood Wastes",
+   "70-78"
+  ],
+  [
+   "Bonebleach Barrens",
+   "76-84"
+  ],
+  [
+   "Shardglow Caverns",
+   "82-90"
+  ],
+  [
+   "Starfall Isles",
+   "88-96"
+  ],
+  [
+   "Coralhollow Reef",
+   "94-102"
+  ],
+  [
+   "Ashveil Badlands",
+   "100-108"
+  ],
+  [
+   "The Crimson Deep",
+   "106-114"
+  ],
+  [
+   "Rimeveil Abyss",
+   "112-120"
+  ],
+  [
+   "Glimmerfen Hollows",
+   "118-126"
+  ],
+  [
+   "The Sunforge",
+   "124-130"
+  ],
+  [
+   "Drumfield Carnival",
+   "130-180"
+  ],
+  [
+   "Candlewax Abbey",
+   "180-220"
+  ],
+  [
+   "Toppled Gameboard",
+   "220-280"
+  ],
+  [
+   "Gilded Glass Palace",
+   "280-360"
+  ]
+ ],
+ "zone_gear_slots": [
+  "Weapon",
+  "Shield/Offhand",
+  "Helm",
+  "Armor",
+  "Gloves",
+  "Boots",
+  "Necklace",
+  "Ring"
+ ],
+ "craft": [
+  {
+   "result": "Upgrade Stone",
+   "qty": 1,
+   "materials": [
+    {
+     "name": "Scrap Iron",
+     "qty": 50,
+     "name_inferred": true
+    }
+   ],
+   "gold": 5000
+  },
+  {
+   "result": "Upgrade Stone",
+   "qty": 1,
+   "materials": [
+    {
+     "name": null,
+     "qty": 15,
+     "icon": "orange ore chunk"
+    }
+   ],
+   "gold": 5000
+  },
+  {
+   "result": "Blessed Stone",
+   "qty": 1,
+   "materials": [
+    {
+     "name": null,
+     "qty": 50,
+     "icon": "dark pouch"
+    },
+    {
+     "name": "Upgrade Stone",
+     "qty": 10
+    }
+   ],
+   "gold": 25000
+  },
+  {
+   "result": "Stat Lock Stone",
+   "qty": 1,
+   "materials": [
+    {
+     "name": null,
+     "qty": 1,
+     "icon": "green orb"
+    },
+    {
+     "name": null,
+     "qty": 1,
+     "icon": "dark key"
+    },
+    {
+     "name": null,
+     "qty": 1,
+     "icon": "gold key"
+    }
+   ],
+   "gold": 30000
+  },
+  {
+   "result": "Upgrade Stone",
+   "qty": 1,
+   "materials": [
+    {
+     "name": null,
+     "qty": 8,
+     "icon": "white crystal"
+    },
+    {
+     "name": null,
+     "qty": 4,
+     "icon": "grey shard"
+    }
+   ],
+   "gold": 5000
+  },
+  {
+   "result": "Blessed Stone",
+   "qty": 1,
+   "materials": [
+    {
+     "name": null,
+     "qty": 1,
+     "icon": "white star burst"
+    },
+    {
+     "name": "Upgrade Stone",
+     "qty": 3
+    }
+   ],
+   "gold": 3000
+  }
+ ],
+ "craft_notes": [
+  "Every recipe has x1 and x5 buttons.",
+  "Crafted Upgrade Stone shows as Rare in the 'You got' popup."
+ ],
+ "enhance": {
+  "example": "Rusty Blade +0->+1 costs 2 Upgrade Stones (6 owned) + 80 gold, success 100%, Failstack 0 (+0%); Weapon Damage 17 -> 18",
+  "notes": [
+   "Pick an item from your bag on the left; the panel shows +N -> +N+1, the stat change, success chance, failstack and cost.",
+   "Failstack is shown as a count with a bonus % to success chance.",
+   "Items marked E in the list are currently equipped."
+  ]
+ },
+ "tabs": [
+  "Enhance",
+  "Salvage",
+  "Craft",
+  "Zone gear",
+  "Repair"
+ ],
+ "npc_lines": [
+  "Careful past +10... the steel has a temper."
+ ],
+ "options": [
+  "Enhance & repair",
+  "Quests",
+  "Rebuild old gear (free)"
+ ],
+ "zone_gear_example": {
+  "name": "Ironwolf Vanguard Armor",
+  "zone": "Whisperwood",
+  "slot": "Chest",
+  "tier": "T1",
+  "item_lv": 10,
+  "requires_lv": 6,
+  "set_piece": "every class can wear it",
+  "base": [
+   "+11-16 Armor",
+   "+11-16 Evasion",
+   "+5-8 Max MP",
+   "+1-2 All Attributes"
+  ],
+  "base_roll": "within ±20%",
+  "rarity_odds": {
+   "Magic": "72%",
+   "Rare": "25%",
+   "Epic": "3%"
+  },
+  "bonus_stats": {
+   "Magic": "2-3",
+   "Rare": "4-5",
+   "Epic": "5-6"
+  },
+  "set_bonus": "one more stat, each about 75%",
+  "random_pool": [
+   "+2-3% Crit Chance",
+   "+11-44 Max HP",
+   "+8-26 Max MP",
+   "+6-25 Armor",
+   "+6-25 Evasion",
+   "+2-8 STR",
+   "+2-8 DEX",
+   "+2-8 INT",
+   "+2-8 FAI",
+   "+2-8 VIT"
+  ]
+ }
 }
