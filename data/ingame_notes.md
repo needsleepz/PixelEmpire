@@ -1,0 +1,52 @@
+# In-game facts verified on 2026-11-28 (Thai + English clients)
+
+## General Store merchant (พ่อค้า / Merchant, Eldoria "ร้านค้าทั่วไป" General Store)
+| Item (TH official) | EN gloss | Price (gold) | Effect |
+|---|---|---|---|
+| ยาฟื้นพลังชีวิต (เล็ก) | HP Potion (S) | 50 | |
+| ยาฟื้นพลังชีวิต (กลาง) | HP Potion (M) | 300 | |
+| ยาฟื้นพลังชีวิต (ใหญ่) | HP Potion (L) | 1,500 | |
+| ยาฟื้นมานา (เล็ก) | MP Potion (S) | 40 | |
+| ยาฟื้นมานา (กลาง) | MP Potion (M) | 250 | |
+| ยาฟื้นมานา (ใหญ่) | MP Potion (L) | 1,200 | |
+| คริสตัลผนึกขั้นต้น | Basic Seal Crystal | 400 (limit 5/day) | Capture weakened monsters (monster Lv ≤ 25); material for Mid Seal Crystal |
+| สมุนไพรฟื้นใจ | Revival Herb | 2,500 | Revive 1 fainted pet |
+| ม้วนกระดาษวาร์ปกลับเมือง | Town Warp Scroll | 150 | Warp to town and make picked-up loot safe (secured) |
+| คัมภีร์ศรีวิญญาณ (?) | Spirit Tome | 3,000 | For a while, your projectiles … (pierce) every target |
+| ม้วนรีเซ็ตสเตตัส | Stat Reset Scroll | 5,500 | Refund all attribute points |
+| ม้วนแห่งการลืมเลือน | Scroll of Oblivion | 1,000,000 | Forget all passive nodes and refund all points |
+| คัมภีร์เกิดใหม่ | Rebirth Tome | 1,500,000 | Reset class line and refund all points (= change class) |
+| บัตร VIP (ถาวร) | VIP Pass (permanent, Robux) | — | Hunt gold & EXP +50%, 15 eggs/day(?), tower drop +25% |
+Sell: click items to select (multi-select), "Sell", or "Sell all common/magic". Wooden Sword (common, T1, weapon Lv1, +6 weapon damage) sells for 5 gold.
+
+## Materials (tooltips)
+- หินพร Blessing Stone: enhance from +7 — on failure the level does not drop; enchant element to max level.
+- ลูกแก้วแห่งความเสียใจ Orb of Regret: remove 1 passive node for free.
+- หินอัปเกรด Upgrade Stone: enhance gear +1 to +15; crafts Blessing Stone.
+- ผลึกขนนก Feather Crystal(?): enchant an element onto weapon/armor.
+- สปอร์เห็ดเรืองแสง Glowcap Spore: crafts HP Potion (L); crafts Whisperwood set gear; quest "Glowcap Harvest".
+- เศษรูน Rune Shard: socket runes into gear; crafts Rune.
+- ผงเวท Arcane Dust: crafts Blessing Stone.
+- เศษเหล็ก Scrap Iron: crafts Upgrade Stone; quest "Scrap Collector".
+- เมือกสไลม์ Slime Gel: crafts HP Potion (M); crafts Whisperwood set gear; quest "Slime Wrangler".
+
+## Storage Keeper (ผู้ดูแลคลังสินค้า)
+100 storage slots; first slot 350 gold, each new slot +25% price. Quick deposit buttons: materials / equipment / enhancement stones. Rarity tiers (filter): ธรรมดา Common, เวทมนตร์ Magic, หายาก Rare, มหากาพย์ Epic, ตำนาน Legendary, เทพนิยาย Mythic, GOD.
+
+## Eldoria NPCs & places
+Elder Rowan (ผู้เฒ่าโรวัน, by the central fountain) gives main/side story quests. Arin (อาริน) Adventurer Guide gives tips. Guild Hall (กิลด์นักผจญภัย) Job Masters: Warrior (อาจารย์นักรบ), Ranger (อาจารย์นักล่า), Mage (อาจารย์จอมเวท), High Priest/Acolyte (มหาปุโรหิต). Class Info board (ข้อมูลสายอาชีพ). Updates board (อัปเดต). Inn & Storage (โรงเตี๊ยม & คลัง), Community board (คอมมูนิตี้), General Store (ร้านค้าทั่วไป), Alchemist & Rune Forge, Blacksmith, Enchanter, Stable Master. Leaderboard (อันดับล่ามอนสเตอร์) near the Guild Hall: top players ~Lv1600–2040.
+Central fountain: no interaction (decorative) — tested by walking into it and clicking.
+NPC interaction key: E when the "[E] Talk" prompt shows (E is also the 2nd skill key after class change; near an NPC it talks).
+
+## Classes
+Novice → base class at Lv10 after "The Job Trial" (30 kills in Whisperwood/Elderwood Deep), turn in at any Job Master, then "Change class" → confirm twice.
+Warrior: [Q] Whirling Cleave, [E] Shield Bash, [R] War Cry. Advanced (Lv35 + Trial of Ascension + Ascension Sigil + main stat 40+): Paladin ([R] Consecration Lv65, [F] Divine Bulwark Lv80), Berserker ([R] Blood Whirlwind Lv65, [F] Undying Rage Lv80), Warlord ([R] Battle Standard Lv65, [F] Call to Arms Lv80).
+Ranger: [Q] Multishot, [E] Evasive Roll, [R] Snare Trap.
+Mage (จอมเวท): [Q] Fireball (ลูกไฟ), [E] Frost Nova (ระเบิดน้ำแข็ง), [R] Chain Lightning (สายฟ้าลูกโซ่).
+
+## EXP needed (measured)
+Lv4→5 2,111; Lv5→6 3,449; Lv8→9 9,700; Lv9→10 12,569.
+
+## Other
+Night: monsters +25% stronger, item drops +25%. Hunt: loot "Unsecured" until back in town. Warp pillar of each map = respawn point. AFK mode: soldier at the campfire in front of the fort. R slot Lv65, F slot Lv80 (advanced skills). Like-goal reward popup ("1,000 likes → item x6").
+Quest log max 10. Abandon needs a second click.
