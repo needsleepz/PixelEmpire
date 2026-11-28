@@ -91,3 +91,8 @@ Town Portal Scroll (X) did not start while being hit; walk to a pillar instead.
 
 World alert seen: BOSS DEFEATED "Frostmaw, Kraken of Mirror Lake" (Lv129, killed by another player) - TH client: "ฟรอสต์มอว์ คราเคนแห่งทะเลสาบกระจก" (read from small HUD text, verify).
 Party Warrior+Mage Lv29-33 in south Mirewood (Rotwood Hollow): +1,000 to +4,300 EXP per pull, about 1 level per 3-4 minutes each. Rune cards ("Choose a rune card") pop up mid-fight and auto-pick after a few seconds (e.g. Bulwark, Thunder Strike).
+
+## Class ascension quest (verified 2026-11-28, Warrior Master)
+Trial of Ascension (Main Story, requires Lv33): defeat 150 monsters of Lv28+, then bring an Ascension Sigil and 40 in your main stat to your Job Master. Ascension Sigil: dropped by bosses of Lv25+, about 50% per boss kill; keep it in your bag.
+Job Master side quests: Seeds of Power (Lv10, learn 3 passive nodes), Seasoned Adventurer (Lv15, reach Lv20; 3,000 gold + item + 5 potions), Veteran of Eldoria (Lv25, reach Lv30), Hero of the Realm (Lv40). Passive points: 6 by Lv35, next point at Lv40.
+Passive tree first Warrior-side nodes (bottom-left of Origin): +10 Max HP -> STR Gate (+10 STR) -> +5 STR -> +2% Max HP; branch +12 Max HP -> +4% Damage. Re-skill costs 50,000 gold per node (or an Orb of Regret).
