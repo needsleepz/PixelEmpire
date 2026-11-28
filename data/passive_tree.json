@@ -1,0 +1,7642 @@
+{
+ "nodes": [
+  {
+   "id": 0,
+   "x": -6.015,
+   "y": -17.374,
+   "kind": "keystone",
+   "name": "Mana Aegis",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "When your own magic hit crits a monster (Spellshot hits count), 10%",
+    "chance to gain a barrier equal to that hit's damager up to 60% of",
+    "max HP. Pet and summon hits don't count."
+   ],
+   "src": "tB/00001.png",
+   "check": [
+    "Mana Aegis",
+    "• Mechanic",
+    "When your own magic hit crits a monster (Spellshot hits count), 70%",
+    "chance to gain a barrier equal to that hit's damage, up to 60% of",
+    "max HP. Pet and summon hits dont count.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 1,
+   "x": -4.935,
+   "y": -17.158,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Critical Damage"
+   ],
+   "desc": [],
+   "src": "tB/00002.png"
+  },
+  {
+   "id": 2,
+   "x": -2.039,
+   "y": -16.552,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "tB/00010.png"
+  },
+  {
+   "id": 3,
+   "x": -0.008,
+   "y": -15.471,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "tB/00012.png"
+  },
+  {
+   "id": 4,
+   "x": -0.008,
+   "y": -14.174,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "tB/00017.png"
+  },
+  {
+   "id": 5,
+   "x": -2.559,
+   "y": -13.094,
+   "kind": "master",
+   "name": "Master Archer",
+   "stats": [
+    "+18% Critical Damage",
+    "+2% Crit Chance",
+    "+3% Attack Speed"
+   ],
+   "desc": [],
+   "src": "tB/00022.png"
+  },
+  {
+   "id": 6,
+   "x": -0.009,
+   "y": -12.791,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "tB/00020.png"
+  },
+  {
+   "id": 7,
+   "x": -2.602,
+   "y": -12.316,
+   "kind": "notable",
+   "name": "Eagle Eye",
+   "stats": [
+    "+2% Crit Chance",
+    "+5% Critical Damage"
+   ],
+   "desc": [],
+   "src": "tB/00024.png"
+  },
+  {
+   "id": 8,
+   "x": -0.009,
+   "y": -12.056,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "tB/00026.png"
+  },
+  {
+   "id": 9,
+   "x": -1.003,
+   "y": -11.754,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+2% Critical Damage"
+   ],
+   "desc": [],
+   "src": "tB/00035.png"
+  },
+  {
+   "id": 10,
+   "x": 0.985,
+   "y": -11.753,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Fire Damage"
+   ],
+   "desc": [],
+   "src": "tB/00034.png"
+  },
+  {
+   "id": 11,
+   "x": -4.72,
+   "y": -11.712,
+   "kind": "notable",
+   "name": "Volley Fire",
+   "stats": [
+    "+1 Projectiles"
+   ],
+   "desc": [],
+   "src": "tB/00038.png"
+  },
+  {
+   "id": 12,
+   "x": -2.689,
+   "y": -11.711,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "tB/00037.png"
+  },
+  {
+   "id": 13,
+   "x": -4.314,
+   "y": -11.216,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+2% Critical Damage"
+   ],
+   "desc": [],
+   "src": "tA/00002.png"
+  },
+  {
+   "id": 14,
+   "x": 0.008,
+   "y": -11.215,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "(4 +4% Lightning Damagc"
+   ],
+   "desc": [],
+   "src": "tA/00009.png",
+   "check": [
+    "Passive",
+    "+4% Lightning Damage",
+    "Must connect to a learned I"
+   ]
+  },
+  {
+   "id": 15,
+   "x": -1.159,
+   "y": -11.085,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "tA/00007.png"
+  },
+  {
+   "id": 16,
+   "x": 1.175,
+   "y": -11.085,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Lightning Damage"
+   ],
+   "desc": [],
+   "src": "tA/00010.png"
+  },
+  {
+   "id": 17,
+   "x": -2.715,
+   "y": -11.043,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Attack Speed"
+   ],
+   "desc": [],
+   "src": "tA/00006.png"
+  },
+  {
+   "id": 18,
+   "x": 2.731,
+   "y": -11.041,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Fire Damage"
+   ],
+   "desc": [],
+   "src": "tA/00011.png"
+  },
+  {
+   "id": 19,
+   "x": -3.925,
+   "y": -10.697,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "tA/00004.png"
+  },
+  {
+   "id": 20,
+   "x": 3.898,
+   "y": -10.695,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Lightning Damage"
+   ],
+   "desc": [],
+   "src": "tA/00013.png"
+  },
+  {
+   "id": 21,
+   "x": -1.461,
+   "y": -10.394,
+   "kind": "notable",
+   "name": "Quick Nock",
+   "stats": [
+    "+5% Attack Speed"
+   ],
+   "desc": [],
+   "src": "tA/00017.png"
+  },
+  {
+   "id": 22,
+   "x": 1.434,
+   "y": -10.393,
+   "kind": "notable",
+   "name": "Frozen Heart",
+   "stats": [
+    "+15% Ice Damage",
+    "+3% All Resistances"
+   ],
+   "desc": [],
+   "src": "tA/00015.png"
+  },
+  {
+   "id": 23,
+   "x": -8.438,
+   "y": -10.33,
+   "kind": "master",
+   "name": "Lord of Beasts",
+   "stats": [
+    "+10% Capture Chance",
+    "+20% Pet HP",
+    "+25% Pet Damage"
+   ],
+   "desc": [],
+   "src": "tB/00042.png"
+  },
+  {
+   "id": 24,
+   "x": -5.697,
+   "y": -10.309,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "tA/00021.png"
+  },
+  {
+   "id": 25,
+   "x": 0.008,
+   "y": -10.35,
+   "kind": "notable",
+   "name": "Charged Arrows",
+   "stats": [],
+   "desc": [],
+   "src": "tA/00016.png"
+  },
+  {
+   "id": 26,
+   "x": -3.104,
+   "y": -10.221,
+   "kind": "notable",
+   "name": "Lethal Precision",
+   "stats": [
+    "+12% Critical Damage"
+   ],
+   "desc": [],
+   "src": "tA/00019.png"
+  },
+  {
+   "id": 27,
+   "x": 3.163,
+   "y": -10.22,
+   "kind": "notable",
+   "name": "Storm Caller",
+   "stats": [
+    "+18% Lightning Damage"
+   ],
+   "desc": [],
+   "src": "tA/00014.png"
+  },
+  {
+   "id": 28,
+   "x": -6.432,
+   "y": -9.877,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "Pet HP"
+   ],
+   "desc": [],
+   "src": "tA/00025.png"
+  },
+  {
+   "id": 29,
+   "x": -5.265,
+   "y": -9.833,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Attack Speed"
+   ],
+   "desc": [],
+   "src": "tA/00028.png"
+  },
+  {
+   "id": 30,
+   "x": -8.161,
+   "y": -9.661,
+   "kind": "notable",
+   "name": "Call of the Wild",
+   "stats": [
+    "+10% Pet Damage",
+    "+6% Move Speed"
+   ],
+   "desc": [],
+   "src": "tA/00023.png"
+  },
+  {
+   "id": 31,
+   "x": -1.678,
+   "y": -9.746,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Attack Speed"
+   ],
+   "desc": [],
+   "src": "tA/00033.png"
+  },
+  {
+   "id": 32,
+   "x": 1.694,
+   "y": -9.745,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Ice Damage"
+   ],
+   "desc": [],
+   "src": "tA/00035.png"
+  },
+  {
+   "id": 33,
+   "x": -2.931,
+   "y": -9.573,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Attack Speed"
+   ],
+   "desc": [],
+   "src": "tA/00031.png"
+  },
+  {
+   "id": 34,
+   "x": 0.008,
+   "y": -9.572,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "tA/00034.png"
+  },
+  {
+   "id": 35,
+   "x": 2.904,
+   "y": -9.571,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Lightning Damage"
+   ],
+   "desc": [],
+   "src": "tA/00037.png"
+  },
+  {
+   "id": 36,
+   "x": -4.574,
+   "y": -9.444,
+   "kind": "notable",
+   "name": "Piercing Shots",
+   "stats": [
+    "+1 Pierce",
+    "+6% Damage"
+   ],
+   "desc": [],
+   "src": "tA/00030.png"
+  },
+  {
+   "id": 37,
+   "x": -6.259,
+   "y": -9.228,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Pet Damage"
+   ],
+   "desc": [],
+   "src": "tA/00027.png"
+  },
+  {
+   "id": 38,
+   "x": -7.902,
+   "y": -9.013,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Pet Damage"
+   ],
+   "desc": [],
+   "src": "tA/00061.png"
+  },
+  {
+   "id": 39,
+   "x": -4.055,
+   "y": -9.011,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+2% Critical Damage"
+   ],
+   "desc": [],
+   "src": "tA/00058.png"
+  },
+  {
+   "id": 40,
+   "x": -2.067,
+   "y": -9.011,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+2% Critical Damage"
+   ],
+   "desc": [],
+   "src": "tA/00054.png"
+  },
+  {
+   "id": 41,
+   "x": 2.082,
+   "y": -9.01,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Fire Damage"
+   ],
+   "desc": [],
+   "src": "tA/00049.png"
+  },
+  {
+   "id": 42,
+   "x": 4.027,
+   "y": -9.009,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Lightning Damage"
+   ],
+   "desc": [],
+   "src": "tA/00045.png"
+  },
+  {
+   "id": 43,
+   "x": -2.715,
+   "y": -8.881,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+2% Critical Damage"
+   ],
+   "desc": [],
+   "src": "tA/00055.png"
+  },
+  {
+   "id": 44,
+   "x": 2.731,
+   "y": -8.88,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Ice Damage"
+   ],
+   "desc": [],
+   "src": "tA/00047.png"
+  },
+  {
+   "id": 45,
+   "x": 1.218,
+   "y": -8.794,
+   "kind": "notable",
+   "name": "Kindling",
+   "stats": [
+    "+12% Fire Damage"
+   ],
+   "desc": [],
+   "src": "tA/00051.png"
+  },
+  {
+   "id": 46,
+   "x": 0.008,
+   "y": -8.708,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "tA/00053.png"
+  },
+  {
+   "id": 47,
+   "x": -3.321,
+   "y": -8.622,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "tA/00057.png"
+  },
+  {
+   "id": 48,
+   "x": 3.336,
+   "y": -8.62,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Ice Damage"
+   ],
+   "desc": [],
+   "src": "tA/00046.png"
+  },
+  {
+   "id": 49,
+   "x": -7.667,
+   "y": -8.47,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1.5% Move Speed"
+   ],
+   "desc": [],
+   "src": "t0/00002.png"
+  },
+  {
+   "id": 50,
+   "x": -6.173,
+   "y": -8.493,
+   "kind": "notable",
+   "name": "Hunter's Bond",
+   "stats": [
+    "+1% Crit Chance",
+    "+8% Damage",
+    "+8% Pet Damage"
+   ],
+   "desc": [],
+   "src": "tA/00060.png"
+  },
+  {
+   "id": 51,
+   "x": -10.403,
+   "y": -8.371,
+   "kind": "keystone",
+   "name": "Hunter's Mark",
+   "stats": [],
+   "desc": [
+    "Every 5th hit marks the target: it takes 15% more damage from",
+    "everyone for 4s."
+   ],
+   "src": "t0/00003.png",
+   "check": [
+    "Hunter's Mark",
+    "Every 5th hit marks the target: it takes 75% more damage from",
+    "everyone for 4s.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 52,
+   "x": -2.493,
+   "y": -8.221,
+   "kind": "notable",
+   "name": "Sharpshooter",
+   "stats": [
+    "+2% Crit Chance",
+    "+8% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00010.png"
+  },
+  {
+   "id": 53,
+   "x": 1.736,
+   "y": -8.172,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Lightning Damage"
+   ],
+   "desc": [],
+   "src": "t0/00012.png"
+  },
+  {
+   "id": 54,
+   "x": 2.483,
+   "y": -8.221,
+   "kind": "notable",
+   "name": "Elemental Mind",
+   "stats": [
+    "+10% Damage",
+    "Skill Area"
+   ],
+   "desc": [],
+   "src": "t0/00244.png"
+  },
+  {
+   "id": 55,
+   "x": -9.706,
+   "y": -8.122,
+   "kind": "notable",
+   "name": "Thick Fur",
+   "stats": [
+    "+25% Pet HP"
+   ],
+   "desc": [],
+   "src": "t0/00004.png"
+  },
+  {
+   "id": 56,
+   "x": -3.886,
+   "y": -7.973,
+   "kind": "notable",
+   "name": "Steady Aim",
+   "stats": [
+    "+2% Crit Chance"
+   ],
+   "desc": [],
+   "src": "t0/00008.png"
+  },
+  {
+   "id": 57,
+   "x": -0.005,
+   "y": -7.923,
+   "kind": "notable",
+   "name": "Arcane Arch er",
+   "stats": [
+    "+10% Lightning Damage",
+    "+2% Crit Chance"
+   ],
+   "desc": [],
+   "src": "t0/00011.png"
+  },
+  {
+   "id": 58,
+   "x": -9.109,
+   "y": -7.823,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "Pet HP"
+   ],
+   "desc": [],
+   "src": "t0/00242.png"
+  },
+  {
+   "id": 59,
+   "x": -6.124,
+   "y": -7.774,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1.5% Move Speed"
+   ],
+   "desc": [],
+   "src": "t0/00007.png"
+  },
+  {
+   "id": 60,
+   "x": 6.114,
+   "y": -7.774,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Armor"
+   ],
+   "desc": [],
+   "src": "t0/00013.png"
+  },
+  {
+   "id": 61,
+   "x": -3.09,
+   "y": -7.724,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00009.png"
+  },
+  {
+   "id": 62,
+   "x": -8.512,
+   "y": -7.575,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Pet Damage"
+   ],
+   "desc": [],
+   "src": "t0/00005.png"
+  },
+  {
+   "id": 63,
+   "x": -2.294,
+   "y": -7.575,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+2% Critical Damage"
+   ],
+   "desc": [],
+   "src": "t0/00243.png"
+  },
+  {
+   "id": 64,
+   "x": 7.557,
+   "y": -7.575,
+   "kind": "notable",
+   "name": "Arcane Edge",
+   "stats": [
+    "+10% Lightning Damage",
+    "+9% Critical Damage"
+   ],
+   "desc": [],
+   "src": "t0/00014.png"
+  },
+  {
+   "id": 65,
+   "x": -7.617,
+   "y": -7.525,
+   "kind": "notable",
+   "name": "Alpha",
+   "stats": [
+    "+18% Pet Damage"
+   ],
+   "desc": [],
+   "src": "t0/00006.png"
+  },
+  {
+   "id": 66,
+   "x": 2.298,
+   "y": -7.54,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Ice Damage"
+   ],
+   "desc": [],
+   "src": "tA/00065.png"
+  },
+  {
+   "id": 67,
+   "x": 5.219,
+   "y": -7.177,
+   "kind": "notable",
+   "name": "Runed Steel",
+   "stats": [
+    "+12% Arm or"
+   ],
+   "desc": [],
+   "src": "t0/00017.png"
+  },
+  {
+   "id": 68,
+   "x": -7.119,
+   "y": -7.077,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1.5% Move Speed"
+   ],
+   "desc": [],
+   "src": "t0/00023.png"
+  },
+  {
+   "id": 69,
+   "x": -0.005,
+   "y": -7.127,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00019.png"
+  },
+  {
+   "id": 70,
+   "x": 7.109,
+   "y": -7.077,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Lightning Damage"
+   ],
+   "desc": [],
+   "src": "t0/00246.png"
+  },
+  {
+   "id": 71,
+   "x": -6.075,
+   "y": -6.978,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "Pet HP"
+   ],
+   "desc": [],
+   "src": "t0/00021.png"
+  },
+  {
+   "id": 72,
+   "x": -2.144,
+   "y": -6.978,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "t0/00020.png"
+  },
+  {
+   "id": 73,
+   "x": 2.134,
+   "y": -6.978,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Fire Damage"
+   ],
+   "desc": [],
+   "src": "t0/00018.png"
+  },
+  {
+   "id": 74,
+   "x": 6.114,
+   "y": -6.978,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00016.png"
+  },
+  {
+   "id": 75,
+   "x": -10.502,
+   "y": -6.779,
+   "kind": "keystone",
+   "name": "Pack Leader",
+   "stats": [
+    "+1 Active Pets",
+    "+10% Pet Damage"
+   ],
+   "desc": [
+    "+1 active pet. Pets deal 10% more damage."
+   ],
+   "src": "t0/00024.png",
+   "check": [
+    "Pack Leader",
+    "+1 Active Pets",
+    "+10% Pet Damage",
+    "+7 active pet. Pets deal 70% more damage.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 76,
+   "x": -6.622,
+   "y": -6.58,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "Pet HP"
+   ],
+   "desc": [],
+   "src": "t0/00022.png"
+  },
+  {
+   "id": 77,
+   "x": 6.612,
+   "y": -6.58,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Armor"
+   ],
+   "desc": [],
+   "src": "t0/00015.png"
+  },
+  {
+   "id": 78,
+   "x": -9.905,
+   "y": -6.381,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Pet Damage"
+   ],
+   "desc": [],
+   "src": "t0/00248.png"
+  },
+  {
+   "id": 79,
+   "x": -0.005,
+   "y": -6.381,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "t0/00031.png"
+  },
+  {
+   "id": 80,
+   "x": 5.368,
+   "y": -6.381,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Lightning Damage"
+   ],
+   "desc": [],
+   "src": "t0/00033.png"
+  },
+  {
+   "id": 81,
+   "x": 9.91,
+   "y": -6.388,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Armor"
+   ],
+   "desc": [],
+   "src": "tG/00002.png"
+  },
+  {
+   "id": 82,
+   "x": -9.259,
+   "y": -6.231,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1.5% Move Speed"
+   ],
+   "desc": [],
+   "src": "t0/00026.png"
+  },
+  {
+   "id": 83,
+   "x": -0.9,
+   "y": -6.231,
+   "kind": "keystone",
+   "name": "Glass Cannon",
+   "stats": [
+    "+50% Damage",
+    "-30% Max HP (more)"
+   ],
+   "desc": [
+    "+50% damage. 30% less max HP."
+   ],
+   "src": "t0/00249.png"
+  },
+  {
+   "id": 84,
+   "x": 0.841,
+   "y": -6.182,
+   "kind": "keystone",
+   "name": "Elemental Overload",
+   "stats": [],
+   "desc": [
+    "crits grant +40% elemental damage for 45. crit damage fixed at",
+    "150%."
+   ],
+   "src": "t0/00032.png",
+   "check": [
+    "Elemental Overload",
+    "crits grant +40% elemental damage for 4s. crit damage fixed at",
+    "750%.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 85,
+   "x": 8.565,
+   "y": -6.155,
+   "kind": "notable",
+   "name": "Battle Mage",
+   "stats": [
+    "+10% Armor",
+    "+10% Damage"
+   ],
+   "desc": [],
+   "src": "rG/00059.png"
+  },
+  {
+   "id": 86,
+   "x": 9.256,
+   "y": -6.241,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "rG/00060.png"
+  },
+  {
+   "id": 87,
+   "x": -8.562,
+   "y": -6.132,
+   "kind": "notable",
+   "name": "Feral Instinct",
+   "stats": [
+    "+3% Attack Speed",
+    "+8% Pet Damage"
+   ],
+   "desc": [],
+   "src": "t0/00027.png"
+  },
+  {
+   "id": 88,
+   "x": -7.816,
+   "y": -6.082,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "Pet HP"
+   ],
+   "desc": [],
+   "src": "t0/00028.png"
+  },
+  {
+   "id": 89,
+   "x": -6.124,
+   "y": -6.082,
+   "kind": "notable",
+   "name": "Packmate",
+   "stats": [
+    "+10% Pet HP",
+    "+15% Pet Damage"
+   ],
+   "desc": [],
+   "src": "t0/00030.png"
+  },
+  {
+   "id": 90,
+   "x": 6.114,
+   "y": -6.082,
+   "kind": "notable",
+   "name": "Blade Arcanist",
+   "stats": [
+    "+10% Damage",
+    "Max HP"
+   ],
+   "desc": [],
+   "src": "t0/00034.png"
+  },
+  {
+   "id": 91,
+   "x": 7.83,
+   "y": -6.069,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Lightning Damage"
+   ],
+   "desc": [],
+   "src": "rG/00058.png"
+  },
+  {
+   "id": 92,
+   "x": -7.02,
+   "y": -6.032,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Pet Damage"
+   ],
+   "desc": [],
+   "src": "t0/00029.png"
+  },
+  {
+   "id": 93,
+   "x": 6.96,
+   "y": -6.032,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Armor"
+   ],
+   "desc": [],
+   "src": "t0/00035.png"
+  },
+  {
+   "id": 94,
+   "x": -10.353,
+   "y": -5.684,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Evasion"
+   ],
+   "desc": [],
+   "src": "t0/00025.png"
+  },
+  {
+   "id": 95,
+   "x": 10.386,
+   "y": -5.653,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% CD Reduction"
+   ],
+   "desc": [],
+   "src": "tG/00003.png"
+  },
+  {
+   "id": 96,
+   "x": -5.627,
+   "y": -5.585,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "Pet HP"
+   ],
+   "desc": [],
+   "src": "t0/00043.png"
+  },
+  {
+   "id": 97,
+   "x": 0.045,
+   "y": -5.585,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00040.png"
+  },
+  {
+   "id": 98,
+   "x": 5.617,
+   "y": -5.585,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Armor"
+   ],
+   "desc": [],
+   "src": "t0/00253.png"
+  },
+  {
+   "id": 99,
+   "x": -1.697,
+   "y": -5.535,
+   "kind": "keystone",
+   "name": "Battle Trance",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Each skill cast grants +15% attack speed for3s (up to 3 stacks)."
+   ],
+   "src": "t0/00254.png",
+   "check": [
+    "Battle Trance",
+    "• Mechanic",
+    "Each skill cast grants +75% attack speed for 3s (up to 3 stacks).",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 100,
+   "x": 1.687,
+   "y": -5.535,
+   "kind": "keystone",
+   "name": "Mana Surge",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Every 100 MP you spend fires a homing arcane bolt for 150%",
+    "damage."
+   ],
+   "src": "t0/00038.png",
+   "check": [
+    "Mana Surge",
+    "• Mechanic",
+    "Every 700 MP you spend fires a homing arcane bolt for 750%",
+    "damage.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 101,
+   "x": -6.423,
+   "y": -5.336,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1.5% Move Speed"
+   ],
+   "desc": [],
+   "src": "t0/00044.png"
+  },
+  {
+   "id": 102,
+   "x": -12.294,
+   "y": -5.187,
+   "kind": "master",
+   "name": "Master Assassin",
+   "stats": [
+    "+10% Shadow Damage",
+    "+15% Critical Damage",
+    "+3% Crit Chance"
+   ],
+   "desc": [],
+   "src": "t0/00047.png"
+  },
+  {
+   "id": 103,
+   "x": -9.905,
+   "y": -5.187,
+   "kind": "master",
+   "name": "Assassin",
+   "stats": [
+    "adow Damage",
+    "ical Damage",
+    "Chance"
+   ],
+   "desc": [
+    "ect to a learned node"
+   ],
+   "src": "t0/00046.png"
+  },
+  {
+   "id": 104,
+   "x": -7.269,
+   "y": -5.187,
+   "kind": "notable",
+   "name": "Tamer's Eye",
+   "stats": [
+    "+15% Capture Chance"
+   ],
+   "desc": [],
+   "src": "t0/00255.png"
+  },
+  {
+   "id": 105,
+   "x": 9.896,
+   "y": -5.187,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Max MP"
+   ],
+   "desc": [],
+   "src": "rG/00002.png"
+  },
+  {
+   "id": 106,
+   "x": 12.284,
+   "y": -5.187,
+   "kind": "keystone",
+   "name": "Haste Field",
+   "stats": [],
+   "desc": [
+    "Each skill cast gives you an",
+    "move speed for 3s."
+   ],
+   "src": "rG/00041.png"
+  },
+  {
+   "id": 107,
+   "x": -5.179,
+   "y": -5.137,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Pet Damage"
+   ],
+   "desc": [],
+   "src": "t0/00042.png"
+  },
+  {
+   "id": 108,
+   "x": 5.15,
+   "y": -5.119,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "rG/00061.png"
+  },
+  {
+   "id": 109,
+   "x": -1.597,
+   "y": -4.988,
+   "kind": "keystone",
+   "name": "Crit Ward",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Every 5 crits grant a barrier worth 5% of max HP (stacks to 20%,",
+    "lasts Bs)."
+   ],
+   "src": "t0/00041.png",
+   "check": [
+    "Crit Ward",
+    "• Mechanic",
+    "Every 5 crits grant a barrier worth 5% of max HP (stacks to 20%,",
+    "lasts 8s).",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 110,
+   "x": 1.537,
+   "y": -5.037,
+   "kind": "keystone",
+   "name": "Arcane Echo",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "15% chance for a skill to cast a second time at 50% damage."
+   ],
+   "src": "t0/00039.png",
+   "check": [
+    "Arcane Echo",
+    "• Mechanic",
+    "75% chance for a skill to cast a second time at 50% damage.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 111,
+   "x": 3.229,
+   "y": -4.888,
+   "kind": "socket",
+   "name": "Rune Socket",
+   "stats": [],
+   "desc": [
+    "Socket a rune"
+   ],
+   "src": "t0/00037.png"
+  },
+  {
+   "id": 112,
+   "x": -16.776,
+   "y": -4.749,
+   "kind": "keystone",
+   "name": "Shadow Legion",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "crits have a 20% chance to call a shadow clone of you with 35% of",
+    "your power and HP for IOS (up to 25 clones)."
+   ],
+   "src": "tD/00001.png",
+   "check": [
+    "Shadow Legion",
+    "• Mechanic",
+    "Crits have a 20% chance to call a shadow clone of you with 35% of",
+    "your power and HP for 70s (up to 25 clones).",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 113,
+   "x": -11.746,
+   "y": -4.689,
+   "kind": "notable",
+   "name": "Smoke Step",
+   "stats": [
+    "+12% Evasion",
+    "+6% Move Speed"
+   ],
+   "desc": [],
+   "src": "t0/00048.png"
+  },
+  {
+   "id": 114,
+   "x": 11.736,
+   "y": -4.689,
+   "kind": "notable",
+   "name": "Paradox Engine",
+   "stats": [
+    "+10% Max MP",
+    "CD Reduction"
+   ],
+   "desc": [],
+   "src": "rG/00043.png",
+   "check": [
+    "Paradox Engine",
+    "+10% Max MP",
+    "+2% CD Reduction",
+    "Must connect to a learned nod"
+   ]
+  },
+  {
+   "id": 115,
+   "x": -9.458,
+   "y": -4.59,
+   "kind": "notable",
+   "name": "Cheap Shot",
+   "stats": [
+    "+1% Crit Chance"
+   ],
+   "desc": [],
+   "src": "t0/00051.png"
+  },
+  {
+   "id": 116,
+   "x": -1.377,
+   "y": -4.559,
+   "kind": "notable",
+   "name": "Quick Draw",
+   "stats": [
+    "+8% Attack Speed"
+   ],
+   "desc": [],
+   "src": "tA/00071.png"
+  },
+  {
+   "id": 117,
+   "x": 9.498,
+   "y": -4.59,
+   "kind": "notable",
+   "name": "Slow Decay",
+   "stats": [
+    "+15% Debuff Duration"
+   ],
+   "desc": [],
+   "src": "rG/00004.png"
+  },
+  {
+   "id": 118,
+   "x": -4.532,
+   "y": -4.49,
+   "kind": "master",
+   "name": "Hunter's Instinct",
+   "stats": [
+    "+10% Damage",
+    "+10% Debuff Duration",
+    "+2% Crit Chance",
+    "+4% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00257.png"
+  },
+  {
+   "id": 119,
+   "x": 1.338,
+   "y": -4.54,
+   "kind": "notable",
+   "name": "Arcane Mastery",
+   "stats": [
+    "+18% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00259.png"
+  },
+  {
+   "id": 120,
+   "x": 4.522,
+   "y": -4.44,
+   "kind": "master",
+   "name": "Archmage's Insight",
+   "stats": [
+    "+10% Skill Area",
+    "+12% Damage",
+    "CD Reduction"
+   ],
+   "desc": [],
+   "src": "t0/00057.png"
+  },
+  {
+   "id": 121,
+   "x": -11.249,
+   "y": -4.291,
+   "kind": "notable",
+   "name": "Cheap Shot",
+   "stats": [
+    "+1% Crit Chance"
+   ],
+   "desc": [],
+   "src": "t0/00050.png"
+  },
+  {
+   "id": 122,
+   "x": 11.239,
+   "y": -4.291,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1.5% Move Speed"
+   ],
+   "desc": [],
+   "src": "rG/00005.png"
+  },
+  {
+   "id": 123,
+   "x": -16.072,
+   "y": -4.217,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Critical Damage"
+   ],
+   "desc": [],
+   "src": "tA/00081.png"
+  },
+  {
+   "id": 124,
+   "x": -0.005,
+   "y": -4.241,
+   "kind": "keystone",
+   "name": "Ricochet",
+   "stats": [
+    "+2% Crit Chance"
+   ],
+   "desc": [
+    "• Mechanic",
+    "A projectile that kills its target flies on to the next enemy."
+   ],
+   "src": "t0/00054.png"
+  },
+  {
+   "id": 125,
+   "x": 3.826,
+   "y": -4.241,
+   "kind": "keystone",
+   "name": "Time Slip",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Every hit has a 1% chance to cut your skill cooldowns by Is."
+   ],
+   "src": "rG/00003.png",
+   "check": [
+    "Time Slip",
+    "• Mechanic",
+    "Every hit has a 7% chance to cut your skill cooldowns by Is.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 126,
+   "x": -4.184,
+   "y": -4.142,
+   "kind": "keystone",
+   "name": "Venom Fang",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Hits have a 5% chance to poison: 10% of the hit's damage every",
+    "second for 5st stacking up to 5 times."
+   ],
+   "src": "t0/00053.png",
+   "check": [
+    "Venom Fang",
+    "• Mechanic",
+    "Hits have a 5% chance to poison: 70% of the hit's damage every",
+    "second for 5s, stacking up to 5 times.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 127,
+   "x": 0.611,
+   "y": -4.126,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Damage"
+   ],
+   "desc": [],
+   "src": "tA/00076.png"
+  },
+  {
+   "id": 128,
+   "x": -9.06,
+   "y": -3.993,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "t0/00052.png"
+  },
+  {
+   "id": 129,
+   "x": 9.05,
+   "y": -3.993,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1.5% Move Speed"
+   ],
+   "desc": [],
+   "src": "rG/00042.png"
+  },
+  {
+   "id": 130,
+   "x": -1.204,
+   "y": -3.91,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Crit Chance"
+   ],
+   "desc": [],
+   "src": "tA/00078.png"
+  },
+  {
+   "id": 131,
+   "x": 1.189,
+   "y": -3.943,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Skill Area"
+   ],
+   "desc": [],
+   "src": "t0/00055.png"
+  },
+  {
+   "id": 132,
+   "x": -15.511,
+   "y": -3.828,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "tA/00080.png"
+  },
+  {
+   "id": 133,
+   "x": -10.701,
+   "y": -3.843,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "t0/00070.png"
+  },
+  {
+   "id": 134,
+   "x": 3.81,
+   "y": -3.779,
+   "kind": "keystone",
+   "name": "Static Overflow",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "crits release lightning that arcs to 2 nearby enemies for 40%",
+    "damage."
+   ],
+   "src": "rG/00063.png"
+  },
+  {
+   "id": 135,
+   "x": 8.055,
+   "y": -3.843,
+   "kind": "notable",
+   "name": "Hourglass",
+   "stats": [
+    "+1.5% CD Reduction"
+   ],
+   "desc": [],
+   "src": "t0/00062.png"
+  },
+  {
+   "id": 136,
+   "x": 10.692,
+   "y": -3.843,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% CD Reduction"
+   ],
+   "desc": [],
+   "src": "rG/00006.png"
+  },
+  {
+   "id": 137,
+   "x": -3.797,
+   "y": -3.738,
+   "kind": "keystone",
+   "name": "Venom Fang",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Hits have a 5% chance to poison: 10% of the hit's damage every",
+    "second for 5st stacking up to 5 times."
+   ],
+   "src": "rG/00065.png",
+   "check": [
+    "Venom Fang",
+    "• Mechanic",
+    "Hits have a 5% chance to poison: 70% of the hit's damage every",
+    "second for 5s, stacking up to 5 times.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 138,
+   "x": -14.992,
+   "y": -3.396,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "tA/00082.png"
+  },
+  {
+   "id": 139,
+   "x": -1.05,
+   "y": -3.445,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00065.png"
+  },
+  {
+   "id": 140,
+   "x": 0.99,
+   "y": -3.396,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1.5% CD Reduction"
+   ],
+   "desc": [],
+   "src": "t0/00064.png"
+  },
+  {
+   "id": 141,
+   "x": -8.662,
+   "y": -3.296,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Evasion"
+   ],
+   "desc": [],
+   "src": "t0/00068.png"
+  },
+  {
+   "id": 142,
+   "x": -3.388,
+   "y": -3.296,
+   "kind": "notable",
+   "name": "Fleet Foot",
+   "stats": [
+    "+20% Evasion",
+    "+8% Move Speed"
+   ],
+   "desc": [],
+   "src": "t0/00265.png"
+  },
+  {
+   "id": 143,
+   "x": 8.65,
+   "y": -3.302,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% CD Reduction"
+   ],
+   "desc": [],
+   "src": "rG/00066.png"
+  },
+  {
+   "id": 144,
+   "x": -4.93,
+   "y": -3.197,
+   "kind": "socket",
+   "name": "Rune Socket",
+   "stats": [],
+   "desc": [
+    "Socket a rune"
+   ],
+   "src": "t0/00067.png"
+  },
+  {
+   "id": 145,
+   "x": 3.378,
+   "y": -3.246,
+   "kind": "notable",
+   "name": "Mana Font",
+   "stats": [
+    "CD Reduction",
+    "+20% Max MP"
+   ],
+   "desc": [],
+   "src": "t0/00263.png"
+  },
+  {
+   "id": 146,
+   "x": -10.353,
+   "y": -3.097,
+   "kind": "notable",
+   "name": "Assassinate",
+   "stats": [
+    "+12% Critical Damage"
+   ],
+   "desc": [],
+   "src": "t0/00069.png"
+  },
+  {
+   "id": 147,
+   "x": 10.343,
+   "y": -3.097,
+   "kind": "notable",
+   "name": "Accel erate",
+   "stats": [
+    "+5% Move Speed",
+    "+6% Attack Speed"
+   ],
+   "desc": [],
+   "src": "rG/00007.png"
+  },
+  {
+   "id": 148,
+   "x": -14.387,
+   "y": -3.007,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Evasion"
+   ],
+   "desc": [],
+   "src": "tA/00084.png"
+  },
+  {
+   "id": 149,
+   "x": -1.995,
+   "y": -2.998,
+   "kind": "socket",
+   "name": "Rune Socket",
+   "stats": [],
+   "desc": [
+    "Socket a rune"
+   ],
+   "src": "t0/00066.png"
+  },
+  {
+   "id": 150,
+   "x": 7.756,
+   "y": -3.047,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Max MP"
+   ],
+   "desc": [],
+   "src": "t0/00063.png"
+  },
+  {
+   "id": 151,
+   "x": -9.607,
+   "y": -2.898,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "t0/00268.png"
+  },
+  {
+   "id": 152,
+   "x": -0.9,
+   "y": -2.898,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5 DEX"
+   ],
+   "desc": [],
+   "src": "t0/00270.png"
+  },
+  {
+   "id": 153,
+   "x": 2.93,
+   "y": -2.898,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1.5% CD Reduction"
+   ],
+   "desc": [],
+   "src": "t0/00083.png"
+  },
+  {
+   "id": 154,
+   "x": 8.699,
+   "y": -2.886,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1.5% Move Speed"
+   ],
+   "desc": [],
+   "src": "rG/00008.png"
+  },
+  {
+   "id": 155,
+   "x": 9.597,
+   "y": -2.898,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Max MP"
+   ],
+   "desc": [],
+   "src": "rG/00009.png"
+  },
+  {
+   "id": 156,
+   "x": 0.891,
+   "y": -2.848,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Max MP"
+   ],
+   "desc": [],
+   "src": "t0/00271.png"
+  },
+  {
+   "id": 157,
+   "x": -11.1,
+   "y": -2.699,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "t0/00074.png"
+  },
+  {
+   "id": 158,
+   "x": -8.96,
+   "y": -2.699,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Evasion"
+   ],
+   "desc": [],
+   "src": "t0/00075.png"
+  },
+  {
+   "id": 159,
+   "x": 11.04,
+   "y": -2.699,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Max MP"
+   ],
+   "desc": [],
+   "src": "rG/00045.png"
+  },
+  {
+   "id": 160,
+   "x": -13.836,
+   "y": -2.649,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "t0/00266.png"
+  },
+  {
+   "id": 161,
+   "x": -12.443,
+   "y": -2.6,
+   "kind": "notable",
+   "name": "Umbral Edge",
+   "stats": [
+    "+20% Shadow Damage",
+    "+6% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00073.png"
+  },
+  {
+   "id": 162,
+   "x": -11.746,
+   "y": -2.649,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Evasion"
+   ],
+   "desc": [],
+   "src": "t0/00267.png"
+  },
+  {
+   "id": 163,
+   "x": 11.736,
+   "y": -2.649,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% CD Reduction"
+   ],
+   "desc": [],
+   "src": "rG/00010.png"
+  },
+  {
+   "id": 164,
+   "x": -13.139,
+   "y": -2.5,
+   "kind": "keystone",
+   "name": "Shadow Veil",
+   "stats": [],
+   "desc": [
+    "Each kill cuts every skill cooldown by Is and grants +30% move",
+    "speed for 25."
+   ],
+   "src": "t0/00071.png",
+   "check": [
+    "Shadow Veil",
+    "Each kill cuts every skill cooldown by 7s and grants +30% move",
+    "speed for 2s.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 165,
+   "x": -8.264,
+   "y": -2.45,
+   "kind": "notable",
+   "name": "Silent Killer",
+   "stats": [
+    "+2% Crit Chance",
+    "+6% Critical Damage"
+   ],
+   "desc": [],
+   "src": "t0/00076.png"
+  },
+  {
+   "id": 166,
+   "x": -2.542,
+   "y": -2.5,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Crit Chance"
+   ],
+   "desc": [],
+   "src": "t0/00079.png"
+  },
+  {
+   "id": 167,
+   "x": 2.532,
+   "y": -2.5,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Max MP"
+   ],
+   "desc": [],
+   "src": "t0/00082.png"
+  },
+  {
+   "id": 168,
+   "x": 8.254,
+   "y": -2.45,
+   "kind": "notable",
+   "name": "Time Weaver",
+   "stats": [
+    "+1.5% CD Reduction",
+    "+6% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00085.png"
+  },
+  {
+   "id": 169,
+   "x": 12.433,
+   "y": -2.55,
+   "kind": "notable",
+   "name": "Temporal Shield",
+   "stats": [
+    "+3% All Resistances",
+    "Max HP"
+   ],
+   "desc": [],
+   "src": "rG/00011.png"
+  },
+  {
+   "id": 170,
+   "x": 13.179,
+   "y": -2.5,
+   "kind": "master",
+   "name": "Master of Time",
+   "stats": [
+    "+10% Damage",
+    "CD Reduction",
+    "+6% Move Speed"
+   ],
+   "desc": [],
+   "src": "rG/00046.png"
+  },
+  {
+   "id": 171,
+   "x": -7.617,
+   "y": -2.251,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Evasion"
+   ],
+   "desc": [],
+   "src": "t0/00078.png"
+  },
+  {
+   "id": 172,
+   "x": -0.701,
+   "y": -2.301,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+2% Move Speed"
+   ],
+   "desc": [],
+   "src": "t0/00081.png"
+  },
+  {
+   "id": 173,
+   "x": 0.697,
+   "y": -2.311,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Damage"
+   ],
+   "desc": [],
+   "src": "tA/00087.png"
+  },
+  {
+   "id": 174,
+   "x": 7.607,
+   "y": -2.251,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1.5% Move Speed"
+   ],
+   "desc": [],
+   "src": "t0/00273.png"
+  },
+  {
+   "id": 175,
+   "x": -9.06,
+   "y": -2.052,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "t0/00279.png"
+  },
+  {
+   "id": 176,
+   "x": -7.02,
+   "y": -2.102,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "t0/00269.png"
+  },
+  {
+   "id": 177,
+   "x": -2.194,
+   "y": -2.102,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00080.png"
+  },
+  {
+   "id": 178,
+   "x": 2.167,
+   "y": -2.094,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Damage"
+   ],
+   "desc": [],
+   "src": "tA/00090.png"
+  },
+  {
+   "id": 179,
+   "x": 7.01,
+   "y": -2.102,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% CD Reduction"
+   ],
+   "desc": [],
+   "src": "t0/00084.png"
+  },
+  {
+   "id": 180,
+   "x": 9.05,
+   "y": -2.052,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1.5% Move Speed"
+   ],
+   "desc": [],
+   "src": "rG/00047.png"
+  },
+  {
+   "id": 181,
+   "x": 3.08,
+   "y": -1.953,
+   "kind": "socket",
+   "name": "Rune Socket",
+   "stats": [],
+   "desc": [
+    "Socket a rune"
+   ],
+   "src": "t0/00094.png"
+  },
+  {
+   "id": 182,
+   "x": -9.756,
+   "y": -1.654,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Evasion"
+   ],
+   "desc": [],
+   "src": "t0/00101.png"
+  },
+  {
+   "id": 183,
+   "x": -8.214,
+   "y": -1.704,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "t0/00099.png"
+  },
+  {
+   "id": 184,
+   "x": -1.68,
+   "y": -1.706,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5 DEX"
+   ],
+   "desc": [],
+   "src": "tA/00089.png"
+  },
+  {
+   "id": 185,
+   "x": 1.736,
+   "y": -1.704,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5 INT"
+   ],
+   "desc": [],
+   "src": "t0/00096.png"
+  },
+  {
+   "id": 186,
+   "x": 5.617,
+   "y": -1.654,
+   "kind": "keystone",
+   "name": "Twin Spell",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Every 4th skill you cast is cast again at 60% damage."
+   ],
+   "src": "rG/00014.png"
+  },
+  {
+   "id": 187,
+   "x": 9.746,
+   "y": -1.654,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Max MP"
+   ],
+   "desc": [],
+   "src": "rG/00013.png"
+  },
+  {
+   "id": 188,
+   "x": -5.527,
+   "y": -1.604,
+   "kind": "keystone",
+   "name": "Afterimage",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Dodging leaves an afterimage that explodes after 0.5s for 80%",
+    "damage."
+   ],
+   "src": "t0/00278.png"
+  },
+  {
+   "id": 189,
+   "x": 4.85,
+   "y": -1.589,
+   "kind": "keystone",
+   "name": "Mana Shield",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "20% of the damage you take is paid from MP instead of HP."
+   ],
+   "src": "tG/00004.png"
+  },
+  {
+   "id": 190,
+   "x": -14.284,
+   "y": -1.455,
+   "kind": "keystone",
+   "name": "Sweeping Edge",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Cleave deals 15% more of the damage (50% in total) and reaches",
+    "wider."
+   ],
+   "src": "t0/00104.png",
+   "check": [
+    "Sweeping Edge",
+    "• Mechanic",
+    "Cleave deals 75% more of the damage (50% in total) and reaches",
+    "50% wider.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 191,
+   "x": -5.051,
+   "y": -1.534,
+   "kind": "keystone",
+   "name": "Chain Shot",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Projectiles chain to 1 more enemy for 70% damage."
+   ],
+   "src": "tA/00088.png",
+   "check": [
+    "Chain Shot",
+    "• Mechanic",
+    "Projectiles chain to 7 more enemy for 70% damage.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 192,
+   "x": -10.453,
+   "y": -1.405,
+   "kind": "notable",
+   "name": "Night Cloak",
+   "stats": [
+    "+15% Evasion",
+    "+4% Move Speed"
+   ],
+   "desc": [],
+   "src": "t0/00102.png"
+  },
+  {
+   "id": 193,
+   "x": 10.443,
+   "y": -1.405,
+   "kind": "notable",
+   "name": "Borrowed Time",
+   "stats": [],
+   "desc": [],
+   "src": "rG/00012.png"
+  },
+  {
+   "id": 194,
+   "x": -4.619,
+   "y": -1.318,
+   "kind": "notable",
+   "name": "Hawk's Eye",
+   "stats": [
+    "+12% Critical Damage",
+    "+4% Crit Chance"
+   ],
+   "desc": [],
+   "src": "tA/00097.png"
+  },
+  {
+   "id": 195,
+   "x": -1.334,
+   "y": -1.274,
+   "kind": "gate",
+   "name": "DEX Gate",
+   "stats": [
+    "+10 DEX"
+   ],
+   "desc": [],
+   "src": "tA/00095.png"
+  },
+  {
+   "id": 196,
+   "x": 1.289,
+   "y": -1.256,
+   "kind": "gate",
+   "name": "INT Gate",
+   "stats": [
+    "+10 INT"
+   ],
+   "desc": [],
+   "src": "t0/00097.png"
+  },
+  {
+   "id": 197,
+   "x": 4.473,
+   "y": -1.256,
+   "kind": "notable",
+   "name": "Elemental Attunement",
+   "stats": [
+    "+10% Fire Damage",
+    "+10% Ice Damage",
+    "+10% Lightning Damage",
+    "+15% Debuff Duration"
+   ],
+   "desc": [],
+   "src": "t0/00093.png"
+  },
+  {
+   "id": 198,
+   "x": -13.438,
+   "y": -1.206,
+   "kind": "keystone",
+   "name": "Cleaving Strikes",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Melee slashes (sweeping, leaping and dashing strikes, Thousand",
+    "Cuts) also hit enemies around the target for 35% of the damage.",
+    "spinst projectiles and spells don't count."
+   ],
+   "src": "t0/00103.png"
+  },
+  {
+   "id": 199,
+   "x": -11.149,
+   "y": -1.157,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "t0/00280.png"
+  },
+  {
+   "id": 200,
+   "x": -8.861,
+   "y": -1.206,
+   "kind": "notable",
+   "name": "Toxic Edge",
+   "stats": [],
+   "desc": [],
+   "src": "t0/00100.png"
+  },
+  {
+   "id": 201,
+   "x": -3.985,
+   "y": -1.206,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+2% Move Speed"
+   ],
+   "desc": [],
+   "src": "t0/00098.png"
+  },
+  {
+   "id": 202,
+   "x": 3.975,
+   "y": -1.157,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Max MP"
+   ],
+   "desc": [],
+   "src": "t0/00111.png"
+  },
+  {
+   "id": 203,
+   "x": 11.139,
+   "y": -1.157,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% CD Reduction"
+   ],
+   "desc": [],
+   "src": "rG/00016.png"
+  },
+  {
+   "id": 204,
+   "x": -12.493,
+   "y": -1.057,
+   "kind": "keystone",
+   "name": "Death Mark",
+   "stats": [],
+   "desc": [
+    "Your hits instantly kill non-boss enemies below 20% HP."
+   ],
+   "src": "t0/00105.png"
+  },
+  {
+   "id": 205,
+   "x": -11.796,
+   "y": -1.007,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.5% Crit Chance"
+   ],
+   "desc": [],
+   "src": "t0/00106.png"
+  },
+  {
+   "id": 206,
+   "x": -3.438,
+   "y": -0.958,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Evasion"
+   ],
+   "desc": [],
+   "src": "t0/00108.png"
+  },
+  {
+   "id": 207,
+   "x": -0.005,
+   "y": -0.958,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5 VIT"
+   ],
+   "desc": [],
+   "src": "t0/00110.png"
+  },
+  {
+   "id": 208,
+   "x": 3.42,
+   "y": -1.013,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Damage"
+   ],
+   "desc": [],
+   "src": "tA/00093.png"
+  },
+  {
+   "id": 209,
+   "x": 11.786,
+   "y": -1.007,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1.5% Move Speed"
+   ],
+   "desc": [],
+   "src": "rG/00017.png"
+  },
+  {
+   "id": 210,
+   "x": -2.94,
+   "y": -0.858,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Crit Chance"
+   ],
+   "desc": [],
+   "src": "t0/00109.png"
+  },
+  {
+   "id": 211,
+   "x": 2.881,
+   "y": -0.858,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5 INT"
+   ],
+   "desc": [],
+   "src": "t0/00282.png"
+  },
+  {
+   "id": 212,
+   "x": 6.214,
+   "y": -0.808,
+   "kind": "keystone",
+   "name": "Chrono Lock",
+   "stats": [
+    "+10% Cooldown Cap",
+    "+20% CD Reduction",
+    "+50% Mana Cost"
+   ],
+   "desc": [
+    "Cooldowns 20% shorter (cap +10%). skills cost 50% more MI"
+   ],
+   "src": "rG/00015.png",
+   "check": [
+    "Chrono Lock",
+    "+10% Cooldown Cap",
+    "+20% CD Reduction",
+    "+50% Mana Cost",
+    "Cooldowns 20% shorter (cap +70%). Skills cost 50% more MI",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 213,
+   "x": -2.393,
+   "y": -0.659,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00281.png"
+  },
+  {
+   "id": 214,
+   "x": -4.184,
+   "y": -0.56,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00107.png"
+  },
+  {
+   "id": 215,
+   "x": 4.174,
+   "y": -0.56,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00283.png"
+  },
+  {
+   "id": 216,
+   "x": -13.637,
+   "y": 0.037,
+   "kind": "keystone",
+   "name": "Blade Storm",
+   "stats": [],
+   "desc": [
+    "Every 6th hit spins a storm of blades around you for 80% damage."
+   ],
+   "src": "t0/00136.png"
+  },
+  {
+   "id": 217,
+   "x": -12.841,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00135.png"
+  },
+  {
+   "id": 218,
+   "x": -12.144,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00134.png"
+  },
+  {
+   "id": 219,
+   "x": -11.299,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00291.png"
+  },
+  {
+   "id": 220,
+   "x": -10.453,
+   "y": 0.037,
+   "kind": "notable",
+   "name": "Riposte",
+   "stats": [
+    "+8% Evasion"
+   ],
+   "desc": [],
+   "src": "t0/00133.png"
+  },
+  {
+   "id": 221,
+   "x": -9.607,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00132.png"
+  },
+  {
+   "id": 222,
+   "x": -8.761,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00131.png"
+  },
+  {
+   "id": 223,
+   "x": -7.169,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00129.png"
+  },
+  {
+   "id": 224,
+   "x": -6.423,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00128.png"
+  },
+  {
+   "id": 225,
+   "x": -5.627,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00290.png"
+  },
+  {
+   "id": 226,
+   "x": -4.333,
+   "y": 0.037,
+   "kind": "keystone",
+   "name": "Hemorrhage",
+   "stats": [
+    "+4% Damage"
+   ],
+   "desc": [
+    "• Mechanic",
+    "crits make the enemy bleed for 30% of the hit over3s."
+   ],
+   "src": "t0/00127.png"
+  },
+  {
+   "id": 227,
+   "x": -1.0,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5 VIT"
+   ],
+   "desc": [],
+   "src": "t0/00126.png"
+  },
+  {
+   "id": 228,
+   "x": 0.99,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5 VIT"
+   ],
+   "desc": [],
+   "src": "t0/00124.png"
+  },
+  {
+   "id": 229,
+   "x": 4.274,
+   "y": 0.037,
+   "kind": "keystone",
+   "name": "Soul Siphon",
+   "stats": [
+    "+50/0 Max MP"
+   ],
+   "desc": [
+    "• Mechanic",
+    "Every kill restores 2% of max MP and 1!"
+   ],
+   "src": "rG/00023.png",
+   "check": [
+    "Soul Siphon",
+    "• Mechanic",
+    "Max MP",
+    "Every kill restores 2% of max MP and 7S",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 230,
+   "x": 5.617,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Max MP"
+   ],
+   "desc": [],
+   "src": "t0/00289.png"
+  },
+  {
+   "id": 231,
+   "x": 6.413,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "t0/00122.png"
+  },
+  {
+   "id": 232,
+   "x": 7.159,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Max MP"
+   ],
+   "desc": [],
+   "src": "t0/00287.png"
+  },
+  {
+   "id": 233,
+   "x": 7.955,
+   "y": 0.037,
+   "kind": "notable",
+   "name": "Occultist",
+   "stats": [
+    "+10% Max MP",
+    "+10% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "t0/00121.png"
+  },
+  {
+   "id": 234,
+   "x": 8.751,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Max MP"
+   ],
+   "desc": [],
+   "src": "rG/00022.png"
+  },
+  {
+   "id": 235,
+   "x": 9.597,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "rG/00021.png"
+  },
+  {
+   "id": 236,
+   "x": 10.393,
+   "y": 0.037,
+   "kind": "notable",
+   "name": "Forbidden Rite",
+   "stats": [],
+   "desc": [],
+   "src": "rG/00049.png"
+  },
+  {
+   "id": 237,
+   "x": 11.289,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "rG/00020.png"
+  },
+  {
+   "id": 238,
+   "x": 12.134,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+10 Max MP"
+   ],
+   "desc": [],
+   "src": "rG/00019.png"
+  },
+  {
+   "id": 239,
+   "x": 12.831,
+   "y": 0.037,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Shadow Damag"
+   ],
+   "desc": [],
+   "src": "rG/00048.png"
+  },
+  {
+   "id": 240,
+   "x": 13.627,
+   "y": 0.037,
+   "kind": "keystone",
+   "name": "Void Feast",
+   "stats": [
+    "+10% Shadow Dal"
+   ],
+   "desc": [
+    "• Mechanic",
+    "Every kill restores 4"
+   ],
+   "src": "rG/00018.png"
+  },
+  {
+   "id": 241,
+   "x": -7.965,
+   "y": 0.087,
+   "kind": "notable",
+   "name": "Duelist",
+   "stats": [
+    "+2% Crit Chance",
+    "+8% Arm or"
+   ],
+   "desc": [],
+   "src": "t0/00130.png"
+  },
+  {
+   "id": 242,
+   "x": -0.055,
+   "y": 0.087,
+   "kind": "origin",
+   "name": "Origin",
+   "stats": [],
+   "desc": [],
+   "src": "t0/00001.png"
+  },
+  {
+   "id": 243,
+   "x": -4.184,
+   "y": 0.634,
+   "kind": "keystone",
+   "name": "Spellstrike",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "After a skill, your next 3 basic attacks deal +30% damage."
+   ],
+   "src": "t0/00140.png"
+  },
+  {
+   "id": 244,
+   "x": 4.174,
+   "y": 0.634,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5% Healing"
+   ],
+   "desc": [],
+   "src": "t0/00146.png"
+  },
+  {
+   "id": 245,
+   "x": -2.393,
+   "y": 0.734,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5 STR"
+   ],
+   "desc": [],
+   "src": "t0/00143.png"
+  },
+  {
+   "id": 246,
+   "x": 2.327,
+   "y": 0.702,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5% Healing"
+   ],
+   "desc": [],
+   "src": "tD/00002.png"
+  },
+  {
+   "id": 247,
+   "x": -2.94,
+   "y": 0.933,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "Max HP"
+   ],
+   "desc": [],
+   "src": "t0/00142.png"
+  },
+  {
+   "id": 248,
+   "x": 6.264,
+   "y": 0.883,
+   "kind": "keystone",
+   "name": "Martyr's Covenant",
+   "stats": [
+    "+50% Healing on Allies",
+    "-50% Healing on Self"
+   ],
+   "desc": [
+    "Heals on allies +50%. Heals on yourself -50%."
+   ],
+   "src": "rG/00024.png"
+  },
+  {
+   "id": 249,
+   "x": -6.224,
+   "y": 0.983,
+   "kind": "keystone",
+   "name": "Blood Pact",
+   "stats": [
+    "+15% Damage",
+    "-30% Potion Effect"
+   ],
+   "desc": [
+    "skills cost HP instead of MP. +15% damage. Potions heal 30% less."
+   ],
+   "src": "t0/00138.png",
+   "check": [
+    "Blood Pact",
+    "+15% Damage",
+    "-30% Potion Effect",
+    "Skills cost HP instead of MP. +75% damage. Potions heal 30% less.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 250,
+   "x": -0.005,
+   "y": 1.032,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5 VIT"
+   ],
+   "desc": [],
+   "src": "t0/00295.png"
+  },
+  {
+   "id": 251,
+   "x": -11.796,
+   "y": 1.082,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00292.png"
+  },
+  {
+   "id": 252,
+   "x": -3.438,
+   "y": 1.082,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Max HP"
+   ],
+   "desc": [],
+   "src": "t0/00293.png"
+  },
+  {
+   "id": 253,
+   "x": 3.428,
+   "y": 1.082,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+2% All Resistances"
+   ],
+   "desc": [],
+   "src": "t0/00145.png"
+  },
+  {
+   "id": 254,
+   "x": 11.786,
+   "y": 1.082,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "rG/00026.png"
+  },
+  {
+   "id": 255,
+   "x": 12.483,
+   "y": 1.132,
+   "kind": "keystone",
+   "name": "Soul Drain",
+   "stats": [],
+   "desc": [
+    "Hits on Cursed enemies dt",
+    "of the damage."
+   ],
+   "src": "rG/00053.png"
+  },
+  {
+   "id": 256,
+   "x": -11.149,
+   "y": 1.231,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.3% Lifesteal"
+   ],
+   "desc": [],
+   "src": "t0/00137.png"
+  },
+  {
+   "id": 257,
+   "x": -3.985,
+   "y": 1.231,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00141.png"
+  },
+  {
+   "id": 258,
+   "x": 11.139,
+   "y": 1.231,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "rG/00052.png"
+  },
+  {
+   "id": 259,
+   "x": -1.249,
+   "y": 1.331,
+   "kind": "gate",
+   "name": "STR Gate",
+   "stats": [
+    "+10 STR"
+   ],
+   "desc": [],
+   "src": "t0/00144.png"
+  },
+  {
+   "id": 260,
+   "x": 8.851,
+   "y": 1.281,
+   "kind": "notable",
+   "name": "Hex Mark",
+   "stats": [
+    "+12% Debuff Duration"
+   ],
+   "desc": [],
+   "src": "rG/00025.png"
+  },
+  {
+   "id": 261,
+   "x": -4.582,
+   "y": 1.43,
+   "kind": "notable",
+   "name": "Titan's Grip",
+   "stats": [
+    "+15 STR",
+    "+40 Max HP"
+   ],
+   "desc": [],
+   "src": "t0/00139.png"
+  },
+  {
+   "id": 262,
+   "x": 1.246,
+   "y": 1.393,
+   "kind": "gate",
+   "name": "FAI Gate",
+   "stats": [
+    "+10 FAI"
+   ],
+   "desc": [],
+   "src": "tD/00005.png"
+  },
+  {
+   "id": 263,
+   "x": 4.572,
+   "y": 1.43,
+   "kind": "notable",
+   "name": "Divine Grace",
+   "stats": [
+    "+20% Healing",
+    "+5% All Resistances",
+    "+8% Tenacity (shorter CC)"
+   ],
+   "desc": [],
+   "src": "t0/00147.png"
+  },
+  {
+   "id": 264,
+   "x": -10.453,
+   "y": 1.53,
+   "kind": "notable",
+   "name": "Reckless",
+   "stats": [
+    "+18% Damage",
+    "-10% Armor"
+   ],
+   "desc": [],
+   "src": "t0/00168.png"
+  },
+  {
+   "id": 265,
+   "x": 10.443,
+   "y": 1.53,
+   "kind": "notable",
+   "name": "Malediction",
+   "stats": [
+    "+10% Damage",
+    "+10% Debuff Duration"
+   ],
+   "desc": [],
+   "src": "rG/00027.png"
+  },
+  {
+   "id": 266,
+   "x": -5.08,
+   "y": 1.629,
+   "kind": "keystone",
+   "name": "Retaliation",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "When hitt 25% chance to counter-strike nearby enemies for 80%",
+    "damage (Is cooldown)."
+   ],
+   "src": "t0/00162.png",
+   "check": [
+    "Retaliation",
+    "• Mechanic",
+    "When hit, 25% chance to counter-strike nearby enemies for 80%",
+    "damage (7s cooldown).",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 267,
+   "x": 5.07,
+   "y": 1.629,
+   "kind": "keystone",
+   "name": "Sanctified Strikes",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Every 6th hit heals you and nearby allies for 3% of max HP."
+   ],
+   "src": "rG/00030.png"
+  },
+  {
+   "id": 268,
+   "x": -9.756,
+   "y": 1.729,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00166.png"
+  },
+  {
+   "id": 269,
+   "x": -5.627,
+   "y": 1.729,
+   "kind": "keystone",
+   "name": "Repel",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Hits have a 5% chance to knock the enemy back 3 units."
+   ],
+   "src": "t0/00163.png"
+  },
+  {
+   "id": 270,
+   "x": 1.721,
+   "y": 1.739,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5 FAI"
+   ],
+   "desc": [],
+   "src": "tD/00004.png"
+  },
+  {
+   "id": 271,
+   "x": 5.568,
+   "y": 1.74,
+   "kind": "keystone",
+   "name": "Overflow",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "A skill that hits 3 or more enemies refunds 25% of its MP."
+   ],
+   "src": "rG/00070.png"
+  },
+  {
+   "id": 272,
+   "x": 9.746,
+   "y": 1.729,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.3% Lifesteal"
+   ],
+   "desc": [],
+   "src": "rG/00028.png"
+  },
+  {
+   "id": 273,
+   "x": -1.746,
+   "y": 1.779,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "Max HP"
+   ],
+   "desc": [],
+   "src": "t0/00158.png"
+  },
+  {
+   "id": 274,
+   "x": 8.204,
+   "y": 1.779,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00300.png"
+  },
+  {
+   "id": 275,
+   "x": -9.06,
+   "y": 2.127,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00165.png"
+  },
+  {
+   "id": 276,
+   "x": -7.02,
+   "y": 2.127,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.3% Lifesteal"
+   ],
+   "desc": [],
+   "src": "t0/00164.png"
+  },
+  {
+   "id": 277,
+   "x": -3.09,
+   "y": 2.077,
+   "kind": "socket",
+   "name": "Rune Socket",
+   "stats": [],
+   "desc": [
+    "Socket a rune"
+   ],
+   "src": "t0/00161.png"
+  },
+  {
+   "id": 278,
+   "x": 9.05,
+   "y": 2.127,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "rG/00029.png"
+  },
+  {
+   "id": 279,
+   "x": -2.545,
+   "y": 2.214,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Max HP"
+   ],
+   "desc": [],
+   "src": "rG/00031.png"
+  },
+  {
+   "id": 280,
+   "x": 2.134,
+   "y": 2.226,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5% Healing"
+   ],
+   "desc": [],
+   "src": "t0/00157.png"
+  },
+  {
+   "id": 281,
+   "x": 7.01,
+   "y": 2.177,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "t0/00155.png"
+  },
+  {
+   "id": 282,
+   "x": -7.617,
+   "y": 2.326,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00301.png"
+  },
+  {
+   "id": 283,
+   "x": 7.607,
+   "y": 2.326,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.3% Lifesteal"
+   ],
+   "desc": [],
+   "src": "t0/00154.png"
+  },
+  {
+   "id": 284,
+   "x": 15.4,
+   "y": 2.304,
+   "kind": "keystone",
+   "name": "Avengin",
+   "stats": [],
+   "desc": [
+    "• Mechani",
+    "When one",
+    "rushes at",
+    "Must conn"
+   ],
+   "src": "rG/00075.png"
+  },
+  {
+   "id": 285,
+   "x": -0.701,
+   "y": 2.425,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Max HP"
+   ],
+   "desc": [],
+   "src": "t0/00178.png"
+  },
+  {
+   "id": 286,
+   "x": 0.692,
+   "y": 2.425,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.6 HP Regen/s"
+   ],
+   "desc": [],
+   "src": "t0/00179.png"
+  },
+  {
+   "id": 287,
+   "x": 14.535,
+   "y": 2.477,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "Pet HP"
+   ],
+   "desc": [],
+   "src": "rG/00074.png"
+  },
+  {
+   "id": 288,
+   "x": -13.139,
+   "y": 2.575,
+   "kind": "master",
+   "name": "Berserker's Fury",
+   "stats": [
+    "+1.5% Lifesteal",
+    "+15% Damage",
+    "+5% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00170.png"
+  },
+  {
+   "id": 289,
+   "x": -8.264,
+   "y": 2.575,
+   "kind": "notable",
+   "name": "Rage",
+   "stats": [
+    "+12% Damage",
+    "+3% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00305.png"
+  },
+  {
+   "id": 290,
+   "x": -2.542,
+   "y": 2.575,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00176.png"
+  },
+  {
+   "id": 291,
+   "x": 2.532,
+   "y": 2.575,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5% Pet Damage"
+   ],
+   "desc": [],
+   "src": "t0/00181.png"
+  },
+  {
+   "id": 292,
+   "x": 8.254,
+   "y": 2.575,
+   "kind": "notable",
+   "name": "Dark Pact",
+   "stats": [
+    "+1% Lifesteal",
+    "+12% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "t0/00183.png"
+  },
+  {
+   "id": 293,
+   "x": 13.179,
+   "y": 2.575,
+   "kind": "keystone",
+   "name": "Demonic Rebirth",
+   "stats": [],
+   "desc": [
+    "When you die you rise",
+    "minutes."
+   ],
+   "src": "rG/00056.png"
+  },
+  {
+   "id": 294,
+   "x": 13.776,
+   "y": 2.575,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Pet Damagc"
+   ],
+   "desc": [],
+   "src": "rG/00037.png"
+  },
+  {
+   "id": 295,
+   "x": -12.443,
+   "y": 2.674,
+   "kind": "notable",
+   "name": "Thick Hide",
+   "stats": [
+    "+10% Max HP",
+    "+2 HP Regen/s"
+   ],
+   "desc": [],
+   "src": "t0/00303.png"
+  },
+  {
+   "id": 296,
+   "x": -11.746,
+   "y": 2.724,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.3% Lifesteal"
+   ],
+   "desc": [],
+   "src": "t0/00171.png"
+  },
+  {
+   "id": 297,
+   "x": 11.736,
+   "y": 2.724,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.3% Lifesteal"
+   ],
+   "desc": [],
+   "src": "rG/00035.png"
+  },
+  {
+   "id": 298,
+   "x": 12.383,
+   "y": 2.674,
+   "kind": "notable",
+   "name": "Abyssal Flame",
+   "stats": [
+    "+18% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "rG/00036.png"
+  },
+  {
+   "id": 299,
+   "x": -11.1,
+   "y": 2.774,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00172.png"
+  },
+  {
+   "id": 300,
+   "x": -8.96,
+   "y": 2.774,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00174.png"
+  },
+  {
+   "id": 301,
+   "x": 8.95,
+   "y": 2.774,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.3% Lifesteal"
+   ],
+   "desc": [],
+   "src": "rG/00032.png"
+  },
+  {
+   "id": 302,
+   "x": 11.04,
+   "y": 2.774,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "rG/00034.png"
+  },
+  {
+   "id": 303,
+   "x": -0.9,
+   "y": 2.923,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00177.png"
+  },
+  {
+   "id": 304,
+   "x": 0.857,
+   "y": 2.949,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5 FAI"
+   ],
+   "desc": [],
+   "src": "tD/00007.png"
+  },
+  {
+   "id": 305,
+   "x": -9.607,
+   "y": 2.973,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00304.png"
+  },
+  {
+   "id": 306,
+   "x": -2.904,
+   "y": 3.001,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+6% Arm or"
+   ],
+   "desc": [],
+   "src": "tE/00001.png"
+  },
+  {
+   "id": 307,
+   "x": 9.597,
+   "y": 2.973,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "rG/00055.png"
+  },
+  {
+   "id": 308,
+   "x": 1.985,
+   "y": 3.122,
+   "kind": "socket",
+   "name": "Rune Socket",
+   "stats": [],
+   "desc": [
+    "Socket a rune"
+   ],
+   "src": "t0/00180.png"
+  },
+  {
+   "id": 309,
+   "x": -10.353,
+   "y": 3.221,
+   "kind": "notable",
+   "name": "Bloodlust",
+   "stats": [
+    "+1.5% Lifesteal",
+    "Max HP"
+   ],
+   "desc": [],
+   "src": "t0/00173.png"
+  },
+  {
+   "id": 310,
+   "x": -7.766,
+   "y": 3.172,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00175.png"
+  },
+  {
+   "id": 311,
+   "x": 10.343,
+   "y": 3.221,
+   "kind": "notable",
+   "name": "Soul Eater",
+   "stats": [
+    "+1% Lifesteal",
+    "+6 HP on Kill"
+   ],
+   "desc": [],
+   "src": "rG/00033.png"
+  },
+  {
+   "id": 312,
+   "x": 4.97,
+   "y": 3.271,
+   "kind": "socket",
+   "name": "Rune Socket",
+   "stats": [],
+   "desc": [
+    "Socket a rune"
+   ],
+   "src": "t0/00182.png"
+  },
+  {
+   "id": 313,
+   "x": -8.662,
+   "y": 3.371,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.3% Lifesteal"
+   ],
+   "desc": [],
+   "src": "t0/00202.png"
+  },
+  {
+   "id": 314,
+   "x": -3.388,
+   "y": 3.371,
+   "kind": "notable",
+   "name": "Brutal Force",
+   "stats": [
+    "+16% Damage",
+    "+8% Critical Damage"
+   ],
+   "desc": [],
+   "src": "t0/00199.png"
+  },
+  {
+   "id": 315,
+   "x": 8.652,
+   "y": 3.371,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.3% Lifesteal"
+   ],
+   "desc": [],
+   "src": "t0/00311.png"
+  },
+  {
+   "id": 316,
+   "x": -1.05,
+   "y": 3.47,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+6% Arm or"
+   ],
+   "desc": [],
+   "src": "t0/00197.png"
+  },
+  {
+   "id": 317,
+   "x": 1.04,
+   "y": 3.47,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5% Healing"
+   ],
+   "desc": [],
+   "src": "t0/00196.png"
+  },
+  {
+   "id": 318,
+   "x": 3.279,
+   "y": 3.47,
+   "kind": "notable",
+   "name": "Beast Bond",
+   "stats": [
+    "+20% Pet Damage",
+    "+20% Pet HP"
+   ],
+   "desc": [],
+   "src": "t0/00195.png"
+  },
+  {
+   "id": 319,
+   "x": -10.751,
+   "y": 3.918,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.3% Lifesteal"
+   ],
+   "desc": [],
+   "src": "t0/00315.png"
+  },
+  {
+   "id": 320,
+   "x": -3.836,
+   "y": 3.868,
+   "kind": "keystone",
+   "name": "Seismic Echo",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Every 4th hit sends a shockwave around the target for 60%",
+    "damage."
+   ],
+   "src": "t0/00314.png"
+  },
+  {
+   "id": 321,
+   "x": 3.776,
+   "y": 3.868,
+   "kind": "keystone",
+   "name": "Vengeful Spirits",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Each kill frees a spirit that hunts the nearest enemy for 100% Holy",
+    "damage."
+   ],
+   "src": "t0/00313.png",
+   "check": [
+    "Vengeful Spirits",
+    "• Mechanic",
+    "Each kill frees a spirit that hunts the nearest enemy for 700% Holy",
+    "damage.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 322,
+   "x": 10.692,
+   "y": 3.918,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00192.png"
+  },
+  {
+   "id": 323,
+   "x": -8.015,
+   "y": 3.968,
+   "kind": "notable",
+   "name": "Thirst",
+   "stats": [
+    "+1% Lifesteal"
+   ],
+   "desc": [],
+   "src": "t0/00201.png"
+  },
+  {
+   "id": 324,
+   "x": -1.199,
+   "y": 4.017,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5 STR"
+   ],
+   "desc": [],
+   "src": "t0/00198.png"
+  },
+  {
+   "id": 325,
+   "x": 1.202,
+   "y": 3.952,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5% Pet Damage"
+   ],
+   "desc": [],
+   "src": "tE/00002.png"
+  },
+  {
+   "id": 326,
+   "x": -9.06,
+   "y": 4.067,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00203.png"
+  },
+  {
+   "id": 327,
+   "x": -4.114,
+   "y": 4.124,
+   "kind": "keystone",
+   "name": "Executioner's Rhythm",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Killing an enemy with a skill cuts that skill's cooldown by 25."
+   ],
+   "src": "tE/00005.png",
+   "check": [
+    "Executioner's Rhythm",
+    "• Mechanic",
+    "Killing an enemy with a skill cuts that skill's cooldown by 2s.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 328,
+   "x": 4.224,
+   "y": 4.067,
+   "kind": "keystone",
+   "name": "Combo Chain",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Casting a different skill within 4s of the last adds +10% damage (up",
+    "to 3 stacks)."
+   ],
+   "src": "t0/00194.png",
+   "check": [
+    "Combo Chain",
+    "• Mechanic",
+    "Casting a different skill within 4s of the last adds +70% damage (up",
+    "to 3 stacks).",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 329,
+   "x": 9.05,
+   "y": 4.067,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00193.png"
+  },
+  {
+   "id": 330,
+   "x": -0.602,
+   "y": 4.216,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Max HP"
+   ],
+   "desc": [],
+   "src": "t0/00316.png"
+  },
+  {
+   "id": 331,
+   "x": 0.592,
+   "y": 4.216,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5% Healing"
+   ],
+   "desc": [],
+   "src": "t0/00317.png"
+  },
+  {
+   "id": 332,
+   "x": -0.005,
+   "y": 4.316,
+   "kind": "keystone",
+   "name": "Smiting Light",
+   "stats": [
+    "Max HP"
+   ],
+   "desc": [
+    "• Mechanic",
+    "Hits have a 10% chance to call down a pillar of light for 120% Holy",
+    "damage."
+   ],
+   "src": "t0/00208.png",
+   "check": [
+    "Smiting Light",
+    "• Mechanic",
+    "Max HP",
+    "Hits have a 70% chance to call down a pillar of light for 720% Holy",
+    "damage.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 333,
+   "x": -11.249,
+   "y": 4.366,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00205.png"
+  },
+  {
+   "id": 334,
+   "x": 11.239,
+   "y": 4.366,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "t0/00212.png"
+  },
+  {
+   "id": 335,
+   "x": 4.572,
+   "y": 4.515,
+   "kind": "master",
+   "name": "Saint's Devotion",
+   "stats": [
+    "+15% Healing",
+    "+15% Pet Damage",
+    "Max HP"
+   ],
+   "desc": [],
+   "src": "t0/00210.png"
+  },
+  {
+   "id": 336,
+   "x": -4.46,
+   "y": 4.556,
+   "kind": "master",
+   "name": "Warlord's Might",
+   "stats": [
+    "+10% Armor",
+    "+10% Tenacity (shorter CC)",
+    "+12% Damage",
+    "Max HP"
+   ],
+   "desc": [],
+   "src": "tE/00006.png"
+  },
+  {
+   "id": 337,
+   "x": -1.391,
+   "y": 4.6,
+   "kind": "notable",
+   "name": "Iron Skin",
+   "stats": [
+    "+10% Tenacity (shorter CC)",
+    "+25% Arm or",
+    "Max HP"
+   ],
+   "desc": [],
+   "src": "tE/00004.png"
+  },
+  {
+   "id": 338,
+   "x": 1.418,
+   "y": 4.6,
+   "kind": "notable",
+   "name": "Zealot",
+   "stats": [
+    "+10 FAI",
+    "+12% Damage"
+   ],
+   "desc": [],
+   "src": "tE/00003.png"
+  },
+  {
+   "id": 339,
+   "x": -9.458,
+   "y": 4.664,
+   "kind": "notable",
+   "name": "Savage Blows",
+   "stats": [
+    "+12% Critical Damage",
+    "+6% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00206.png"
+  },
+  {
+   "id": 340,
+   "x": 9.518,
+   "y": 4.687,
+   "kind": "notable",
+   "name": "Siphon Life",
+   "stats": [
+    "+1.5 HP Regen/s",
+    "+1.5% Lifesteal"
+   ],
+   "desc": [],
+   "src": "tF/00001.png"
+  },
+  {
+   "id": 341,
+   "x": -11.746,
+   "y": 4.764,
+   "kind": "notable",
+   "name": "Frenzied Assault",
+   "stats": [
+    "+7% Attack Speed"
+   ],
+   "desc": [],
+   "src": "t0/00204.png"
+  },
+  {
+   "id": 342,
+   "x": 11.736,
+   "y": 4.813,
+   "kind": "notable",
+   "name": "Fiend Hide",
+   "stats": [
+    "+3% All Resistances",
+    "Max HP"
+   ],
+   "desc": [],
+   "src": "t0/00213.png"
+  },
+  {
+   "id": 343,
+   "x": 1.537,
+   "y": 4.963,
+   "kind": "keystone",
+   "name": "Last Light",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Falling below 35% HP wraps you in a barrier worth 15% of max HP.",
+    "Once every 30s."
+   ],
+   "src": "t0/00209.png",
+   "check": [
+    "Last Light",
+    "• Mechanic",
+    "Falling below 35% HP wraps you in a barrier worth 75% of max HP.",
+    "Once every 30s.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 344,
+   "x": -3.239,
+   "y": 5.062,
+   "kind": "socket",
+   "name": "Rune Socket",
+   "stats": [],
+   "desc": [
+    "Socket a rune"
+   ],
+   "src": "t0/00207.png"
+  },
+  {
+   "id": 345,
+   "x": -1.547,
+   "y": 5.112,
+   "kind": "keystone",
+   "name": "Blood Frenzy",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Every hit leeches 5% of its damage as HPt but each crit has a 10%",
+    "chance to cost you 5% of your HP."
+   ],
+   "src": "t0/00220.png",
+   "check": [
+    "Blood Frenzy",
+    "• Mechanic",
+    "Every hit leeches 5% of its damage as HP, but each crit has a 70%",
+    "chance to cost you 5% of your HP.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 346,
+   "x": -5.179,
+   "y": 5.211,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Pet Damage"
+   ],
+   "desc": [],
+   "src": "t0/00221.png"
+  },
+  {
+   "id": 347,
+   "x": 5.135,
+   "y": 5.206,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Pet Damage"
+   ],
+   "desc": [],
+   "src": "rG/00072.png"
+  },
+  {
+   "id": 348,
+   "x": -12.294,
+   "y": 5.261,
+   "kind": "keystone",
+   "name": "Blood Feast",
+   "stats": [],
+   "desc": [
+    "Below 50% HP: your hits heal 4% of the damage dealt and deal 20%",
+    "more damage."
+   ],
+   "src": "t0/00225.png"
+  },
+  {
+   "id": 349,
+   "x": -9.906,
+   "y": 5.29,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "tE/00007.png"
+  },
+  {
+   "id": 350,
+   "x": 7.259,
+   "y": 5.261,
+   "kind": "notable",
+   "name": "Grave Dust",
+   "stats": [
+    "+1 Max Summons"
+   ],
+   "desc": [],
+   "src": "t0/00216.png"
+  },
+  {
+   "id": 351,
+   "x": 9.896,
+   "y": 5.261,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "t0/00215.png"
+  },
+  {
+   "id": 352,
+   "x": 12.329,
+   "y": 5.287,
+   "kind": "master",
+   "name": "Archfiend",
+   "stats": [
+    "+10% Damage",
+    "+2% Lifesteal",
+    "+20% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "tG/00007.png"
+  },
+  {
+   "id": 353,
+   "x": 6.388,
+   "y": 5.422,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "Pet HP"
+   ],
+   "desc": [],
+   "src": "rG/00073.png"
+  },
+  {
+   "id": 354,
+   "x": -1.651,
+   "y": 5.637,
+   "kind": "keystone",
+   "name": "Concu ssion",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Hits have a 5% chance to stun the enemy for Is."
+   ],
+   "src": "tE/00014.png"
+  },
+  {
+   "id": 355,
+   "x": 1.687,
+   "y": 5.609,
+   "kind": "keystone",
+   "name": "Thorn Burst",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Every 5 hits you taket your shield bursts outward for 20% of the",
+    "damage those 5 hits dealt."
+   ],
+   "src": "t0/00218.png"
+  },
+  {
+   "id": 356,
+   "x": -5.627,
+   "y": 5.659,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00222.png"
+  },
+  {
+   "id": 357,
+   "x": -0.005,
+   "y": 5.659,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Arm or"
+   ],
+   "desc": [],
+   "src": "t0/00219.png"
+  },
+  {
+   "id": 358,
+   "x": 5.617,
+   "y": 5.659,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "t0/00217.png"
+  },
+  {
+   "id": 359,
+   "x": -10.403,
+   "y": 5.759,
+   "kind": "notable",
+   "name": "HP: your hits heal 4% of the damage dealt and deal 20%",
+   "stats": [],
+   "desc": [
+    "am age.",
+    "»nnect to a learned node",
+    "Orb"
+   ],
+   "src": "t0/00224.png"
+  },
+  {
+   "id": 360,
+   "x": 10.343,
+   "y": 5.759,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.3% Lifesteal"
+   ],
+   "desc": [],
+   "src": "t0/00214.png"
+  },
+  {
+   "id": 361,
+   "x": -7.02,
+   "y": 6.107,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00232.png"
+  },
+  {
+   "id": 362,
+   "x": 6.993,
+   "y": 6.114,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "Pet DC"
+   ],
+   "desc": [
+    "Must connec"
+   ],
+   "src": "rE/00005.png"
+  },
+  {
+   "id": 363,
+   "x": -7.816,
+   "y": 6.157,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Max HP"
+   ],
+   "desc": [],
+   "src": "t0/00231.png"
+  },
+  {
+   "id": 364,
+   "x": -6.124,
+   "y": 6.157,
+   "kind": "notable",
+   "name": "Commander",
+   "stats": [
+    "+15% Pet Damage",
+    "+6% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00233.png"
+  },
+  {
+   "id": 365,
+   "x": 6.114,
+   "y": 6.157,
+   "kind": "notable",
+   "name": "Bon e Weaver",
+   "stats": [
+    "+15% Pet Damage",
+    "+6% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "t0/00237.png"
+  },
+  {
+   "id": 366,
+   "x": 7.806,
+   "y": 6.157,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "t0/00239.png"
+  },
+  {
+   "id": 367,
+   "x": -9.259,
+   "y": 6.306,
+   "kind": "notable",
+   "name": "Spoils of War",
+   "stats": [
+    "+12% Item Rarity",
+    "+5% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00228.png"
+  },
+  {
+   "id": 368,
+   "x": -8.562,
+   "y": 6.256,
+   "kind": "notable",
+   "name": "Spoils of War",
+   "stats": [
+    "+12% Item Rarity",
+    "+5% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00229.png"
+  },
+  {
+   "id": 369,
+   "x": -0.9,
+   "y": 6.256,
+   "kind": "keystone",
+   "name": "Unbreakable",
+   "stats": [
+    "-10% Move Speed"
+   ],
+   "desc": [
+    "Immune to stunt slow and knockback. -10% move speed"
+   ],
+   "src": "t0/00235.png",
+   "check": [
+    "Unbreakable",
+    "-10% Move Speed",
+    "Immune to stun, slow and knockback. -70% move speed.",
+    "Must connect to a learned node"
+   ]
+  },
+  {
+   "id": 370,
+   "x": 8.552,
+   "y": 6.256,
+   "kind": "notable",
+   "name": "Unholy Vigor",
+   "stats": [
+    "+20% Pet HP"
+   ],
+   "desc": [],
+   "src": "t0/00240.png"
+  },
+  {
+   "id": 371,
+   "x": 9.249,
+   "y": 6.306,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "Pet HP"
+   ],
+   "desc": [],
+   "src": "t0/00241.png"
+  },
+  {
+   "id": 372,
+   "x": -9.905,
+   "y": 6.455,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "t0/00226.png"
+  },
+  {
+   "id": 373,
+   "x": -5.378,
+   "y": 6.455,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Max HP"
+   ],
+   "desc": [],
+   "src": "t0/00234.png"
+  },
+  {
+   "id": 374,
+   "x": -0.005,
+   "y": 6.455,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Healing"
+   ],
+   "desc": [],
+   "src": "t0/00236.png"
+  },
+  {
+   "id": 375,
+   "x": 9.907,
+   "y": 6.459,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Pet Damage"
+   ],
+   "desc": [],
+   "src": "tF/00002.png"
+  },
+  {
+   "id": 376,
+   "x": -6.621,
+   "y": 6.631,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "tE/00017.png"
+  },
+  {
+   "id": 377,
+   "x": 6.612,
+   "y": 6.654,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "t0/00238.png"
+  },
+  {
+   "id": 378,
+   "x": 2.066,
+   "y": 7.021,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Healing"
+   ],
+   "desc": [],
+   "src": "tE/00020.png"
+  },
+  {
+   "id": 379,
+   "x": -7.14,
+   "y": 7.149,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Max HP"
+   ],
+   "desc": [],
+   "src": "tE/00015.png"
+  },
+  {
+   "id": 380,
+   "x": -6.103,
+   "y": 7.063,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Pet Damage"
+   ],
+   "desc": [],
+   "src": "tE/00018.png"
+  },
+  {
+   "id": 381,
+   "x": -2.126,
+   "y": 7.063,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5% Arm or"
+   ],
+   "desc": [],
+   "src": "tE/00019.png"
+  },
+  {
+   "id": 382,
+   "x": 6.085,
+   "y": 7.065,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "Shadow D."
+   ],
+   "desc": [],
+   "src": "rE/00007.png",
+   "check": [
+    "Passive",
+    "+4% Shadow D",
+    "Must connect to"
+   ]
+  },
+  {
+   "id": 383,
+   "x": -0.009,
+   "y": 7.237,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Arm or"
+   ],
+   "desc": [],
+   "src": "tE/00029.png"
+  },
+  {
+   "id": 384,
+   "x": 7.123,
+   "y": 7.151,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+40/0 Pet H"
+   ],
+   "desc": [
+    "Must conne"
+   ],
+   "src": "rE/00008.png",
+   "check": [
+    "Passive",
+    "Pet H",
+    "Must conne"
+   ]
+  },
+  {
+   "id": 385,
+   "x": -5.282,
+   "y": 7.279,
+   "kind": "notable",
+   "name": "Drill Sergeant",
+   "stats": [
+    "+15% Pet HP"
+   ],
+   "desc": [],
+   "src": "tE/00033.png"
+  },
+  {
+   "id": 386,
+   "x": -2.299,
+   "y": 7.625,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% All Resistances"
+   ],
+   "desc": [],
+   "src": "tE/00031.png"
+  },
+  {
+   "id": 387,
+   "x": 2.325,
+   "y": 7.626,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% All Resistances"
+   ],
+   "desc": [],
+   "src": "tE/00027.png"
+  },
+  {
+   "id": 388,
+   "x": -8.48,
+   "y": 7.668,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Max HP"
+   ],
+   "desc": [],
+   "src": "tE/00038.png"
+  },
+  {
+   "id": 389,
+   "x": -7.615,
+   "y": 7.668,
+   "kind": "notable",
+   "name": "Legion",
+   "stats": [
+    "+1 Max Summons",
+    "+8% Pet Damage"
+   ],
+   "desc": [],
+   "src": "tE/00036.png"
+  },
+  {
+   "id": 390,
+   "x": 7.598,
+   "y": 7.67,
+   "kind": "notable",
+   "name": "Deathl",
+   "stats": [
+    "+18% Pe"
+   ],
+   "desc": [
+    "Must con"
+   ],
+   "src": "rE/00009.png",
+   "check": [
+    "Death's",
+    "Must con"
+   ]
+  },
+  {
+   "id": 391,
+   "x": 8.48,
+   "y": 7.67,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Pet Damage"
+   ],
+   "desc": [],
+   "src": "tF/00004.png"
+  },
+  {
+   "id": 392,
+   "x": 3.146,
+   "y": 7.799,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.6 HP Regen/s"
+   ],
+   "desc": [],
+   "src": "tE/00026.png"
+  },
+  {
+   "id": 393,
+   "x": -9.085,
+   "y": 7.927,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Pet Damage"
+   ],
+   "desc": [],
+   "src": "tE/00039.png"
+  },
+  {
+   "id": 394,
+   "x": -6.146,
+   "y": 7.884,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "tE/00035.png"
+  },
+  {
+   "id": 395,
+   "x": 6.129,
+   "y": 7.886,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "Pet HP"
+   ],
+   "desc": [],
+   "src": "rE/00010.png"
+  },
+  {
+   "id": 396,
+   "x": 9.042,
+   "y": 7.929,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow Damage"
+   ],
+   "desc": [],
+   "src": "tF/00003.png"
+  },
+  {
+   "id": 397,
+   "x": -0.009,
+   "y": 8.015,
+   "kind": "notable",
+   "name": "Crusader",
+   "stats": [
+    "+10% Armor",
+    "+12% Holy Damage"
+   ],
+   "desc": [],
+   "src": "tE/00051.png"
+  },
+  {
+   "id": 398,
+   "x": 3.881,
+   "y": 8.102,
+   "kind": "notable",
+   "name": "Blessed Water",
+   "stats": [
+    "+15% Potion Effect"
+   ],
+   "desc": [],
+   "src": "rE/00020.png"
+  },
+  {
+   "id": 399,
+   "x": -9.733,
+   "y": 8.186,
+   "kind": "notable",
+   "name": "Iron Ranks",
+   "stats": [
+    "+10% Armor",
+    "+20% Pet HP"
+   ],
+   "desc": [],
+   "src": "tE/00043.png"
+  },
+  {
+   "id": 400,
+   "x": -1.738,
+   "y": 8.23,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Max HP"
+   ],
+   "desc": [],
+   "src": "tE/00050.png"
+  },
+  {
+   "id": 401,
+   "x": 9.734,
+   "y": 8.189,
+   "kind": "notable",
+   "name": "Ossuary",
+   "stats": [
+    "+1 Max Summons",
+    "+10% Pet HP"
+   ],
+   "desc": [],
+   "src": "tF/00005.png"
+  },
+  {
+   "id": 402,
+   "x": -2.516,
+   "y": 8.317,
+   "kind": "notable",
+   "name": "Oathkeeper",
+   "stats": [
+    "+15% Arm or",
+    "Max HP",
+    "+8% Healing"
+   ],
+   "desc": [],
+   "src": "tE/00049.png"
+  },
+  {
+   "id": 403,
+   "x": 2.541,
+   "y": 8.318,
+   "kind": "notable",
+   "name": "Healer's Grace",
+   "stats": [
+    "+15% Healing",
+    "+2% All Resistances"
+   ],
+   "desc": [],
+   "src": "tE/00052.png"
+  },
+  {
+   "id": 404,
+   "x": -10.382,
+   "y": 8.445,
+   "kind": "master",
+   "name": "Warlord's Command",
+   "stats": [
+    "+10% Damage",
+    "+15% Pet HP",
+    "+20% Pet Damage"
+   ],
+   "desc": [],
+   "src": "tE/00041.png"
+  },
+  {
+   "id": 405,
+   "x": -7.616,
+   "y": 8.532,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Pet Damage"
+   ],
+   "desc": [],
+   "src": "tE/00044.png"
+  },
+  {
+   "id": 406,
+   "x": 7.598,
+   "y": 8.535,
+   "kind": "master",
+   "name": "Passiv",
+   "stats": [],
+   "desc": [
+    "Must con"
+   ],
+   "src": "rE/00022.png",
+   "check": [
+    "Passiv",
+    "+40/0 pet",
+    "Must con"
+   ]
+  },
+  {
+   "id": 407,
+   "x": -6.189,
+   "y": 8.619,
+   "kind": "notable",
+   "name": "Vanguard",
+   "stats": [
+    "+10% Pet HP",
+    "+15% Arm or"
+   ],
+   "desc": [],
+   "src": "tE/00046.png"
+  },
+  {
+   "id": 408,
+   "x": 6.215,
+   "y": 8.621,
+   "kind": "notable",
+   "name": "Corpse Feast",
+   "stats": [
+    "+8 HP on Kill",
+    "Pet Dama"
+   ],
+   "desc": [],
+   "src": "rE/00021.png"
+  },
+  {
+   "id": 409,
+   "x": -3.337,
+   "y": 8.706,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% All Resistances"
+   ],
+   "desc": [],
+   "src": "tE/00047.png"
+  },
+  {
+   "id": 410,
+   "x": -0.009,
+   "y": 8.749,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Arm or"
+   ],
+   "desc": [],
+   "src": "tE/00068.png"
+  },
+  {
+   "id": 411,
+   "x": 3.319,
+   "y": 8.707,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Healing"
+   ],
+   "desc": [],
+   "src": "rE/00019.png"
+  },
+  {
+   "id": 412,
+   "x": -1.219,
+   "y": 8.879,
+   "kind": "notable",
+   "name": "Shield Wall",
+   "stats": [
+    "+20 Armor",
+    "+5% Block Chance"
+   ],
+   "desc": [],
+   "src": "tE/00069.png"
+  },
+  {
+   "id": 413,
+   "x": -2.732,
+   "y": 8.965,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% All Resistances"
+   ],
+   "desc": [],
+   "src": "tE/00072.png"
+  },
+  {
+   "id": 414,
+   "x": 2.714,
+   "y": 8.966,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% All Resistances"
+   ],
+   "desc": [],
+   "src": "tE/00065.png"
+  },
+  {
+   "id": 415,
+   "x": -7.918,
+   "y": 9.094,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Damage"
+   ],
+   "desc": [],
+   "src": "tE/00076.png"
+  },
+  {
+   "id": 416,
+   "x": -4.028,
+   "y": 9.095,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Max HP"
+   ],
+   "desc": [],
+   "src": "tE/00073.png"
+  },
+  {
+   "id": 417,
+   "x": -2.084,
+   "y": 9.095,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5% Arm or"
+   ],
+   "desc": [],
+   "src": "tE/00071.png"
+  },
+  {
+   "id": 418,
+   "x": 2.066,
+   "y": 9.095,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% All Resistances"
+   ],
+   "desc": [],
+   "src": "tE/00066.png"
+  },
+  {
+   "id": 419,
+   "x": 4.011,
+   "y": 9.096,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% All Resistances"
+   ],
+   "desc": [],
+   "src": "rE/00025.png"
+  },
+  {
+   "id": 420,
+   "x": 7.9,
+   "y": 9.096,
+   "kind": "master",
+   "name": "Passi",
+   "stats": [
+    "*40/0 p"
+   ],
+   "desc": [
+    "Must cc"
+   ],
+   "src": "rE/00023.png",
+   "check": [
+    "Passi",
+    "Must cc"
+   ]
+  },
+  {
+   "id": 421,
+   "x": -6.276,
+   "y": 9.31,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Max HP"
+   ],
+   "desc": [],
+   "src": "tE/00074.png"
+  },
+  {
+   "id": 422,
+   "x": 6.258,
+   "y": 9.312,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "Pet Dame"
+   ],
+   "desc": [],
+   "src": "rE/00024.png",
+   "check": [
+    "Passive",
+    "+4% Pet Dame",
+    "Must connect to"
+   ]
+  },
+  {
+   "id": 423,
+   "x": -4.634,
+   "y": 9.527,
+   "kind": "notable",
+   "name": "Light's Rebuke",
+   "stats": [
+    "+15% Holy Damage",
+    "+8% Damage"
+   ],
+   "desc": [],
+   "src": "tE/00082.png"
+  },
+  {
+   "id": 424,
+   "x": 4.616,
+   "y": 9.528,
+   "kind": "notable",
+   "name": "Halo",
+   "stats": [
+    "+15% Holy Damage",
+    "+5% Healing"
+   ],
+   "desc": [],
+   "src": "rE/00029.png"
+  },
+  {
+   "id": 425,
+   "x": -0.009,
+   "y": 9.614,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Healing"
+   ],
+   "desc": [],
+   "src": "tE/00087.png"
+  },
+  {
+   "id": 426,
+   "x": -8.134,
+   "y": 9.742,
+   "kind": "notable",
+   "name": "War Drums",
+   "stats": [
+    "+10% Pet Damage",
+    "+5% Attack Speed"
+   ],
+   "desc": [],
+   "src": "tE/00077.png"
+  },
+  {
+   "id": 427,
+   "x": -2.948,
+   "y": 9.657,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Max HP"
+   ],
+   "desc": [],
+   "src": "tE/00084.png"
+  },
+  {
+   "id": 428,
+   "x": 2.93,
+   "y": 9.657,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.6 HP Regen/s"
+   ],
+   "desc": [],
+   "src": "tE/00090.png"
+  },
+  {
+   "id": 429,
+   "x": 8.134,
+   "y": 9.745,
+   "kind": "notable",
+   "name": "Lich Ward",
+   "stats": [
+    "+3% All Resistances",
+    "Max HP"
+   ],
+   "desc": [],
+   "src": "tF/00006.png"
+  },
+  {
+   "id": 430,
+   "x": -1.695,
+   "y": 9.83,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% All Resistances"
+   ],
+   "desc": [],
+   "src": "tE/00085.png"
+  },
+  {
+   "id": 431,
+   "x": 1.677,
+   "y": 9.83,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.6 HP Regen/s"
+   ],
+   "desc": [],
+   "src": "tE/00089.png"
+  },
+  {
+   "id": 432,
+   "x": -5.282,
+   "y": 9.915,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5% Arm or"
+   ],
+   "desc": [],
+   "src": "tE/00081.png"
+  },
+  {
+   "id": 433,
+   "x": 5.264,
+   "y": 9.917,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.6 HP Regen/s"
+   ],
+   "desc": [],
+   "src": "rE/00030.png"
+  },
+  {
+   "id": 434,
+   "x": -6.406,
+   "y": 9.959,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Pet Damage"
+   ],
+   "desc": [],
+   "src": "tE/00079.png"
+  },
+  {
+   "id": 435,
+   "x": 6.388,
+   "y": 9.961,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Shadow i"
+   ],
+   "desc": [],
+   "src": "rE/00031.png"
+  },
+  {
+   "id": 436,
+   "x": -3.121,
+   "y": 10.348,
+   "kind": "notable",
+   "name": "Templar's Resolve",
+   "stats": [
+    "+10% Tenacity (shorter CC)",
+    "Max HP"
+   ],
+   "desc": [],
+   "src": "tE/00105.png"
+  },
+  {
+   "id": 437,
+   "x": 3.146,
+   "y": 10.349,
+   "kind": "notable",
+   "name": "Shepherd",
+   "stats": [
+    "+18% Healing"
+   ],
+   "desc": [],
+   "src": "tE/00099.png"
+  },
+  {
+   "id": 438,
+   "x": -5.714,
+   "y": 10.391,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% All Resistances"
+   ],
+   "desc": [],
+   "src": "tE/00108.png"
+  },
+  {
+   "id": 439,
+   "x": 5.696,
+   "y": 10.393,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Healing"
+   ],
+   "desc": [],
+   "src": "rE/00032.png"
+  },
+  {
+   "id": 440,
+   "x": -1.479,
+   "y": 10.478,
+   "kind": "notable",
+   "name": "Holy Bastion",
+   "stats": [
+    "+12% Holy Damage",
+    "+4% All Resistances"
+   ],
+   "desc": [],
+   "src": "tE/00103.png"
+  },
+  {
+   "id": 441,
+   "x": -0.009,
+   "y": 10.478,
+   "kind": "notable",
+   "name": "Zealous Strikes",
+   "stats": [
+    "+10% Damage",
+    "+8% Healing"
+   ],
+   "desc": [],
+   "src": "tE/00102.png"
+  },
+  {
+   "id": 442,
+   "x": 1.46,
+   "y": 10.478,
+   "kind": "notable",
+   "name": "Purifying Light",
+   "stats": [
+    "+12% Holy Damage",
+    "+8% Healing"
+   ],
+   "desc": [],
+   "src": "tE/00100.png"
+  },
+  {
+   "id": 443,
+   "x": -3.899,
+   "y": 10.737,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Max HP"
+   ],
+   "desc": [],
+   "src": "tE/00106.png"
+  },
+  {
+   "id": 444,
+   "x": 3.881,
+   "y": 10.738,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Healing"
+   ],
+   "desc": [],
+   "src": "rE/00033.png"
+  },
+  {
+   "id": 445,
+   "x": -2.732,
+   "y": 11.083,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5% Arm or"
+   ],
+   "desc": [],
+   "src": "tE/00116.png"
+  },
+  {
+   "id": 446,
+   "x": 2.714,
+   "y": 11.084,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+0.6 HP Regen/s"
+   ],
+   "desc": [],
+   "src": "tE/00125.png"
+  },
+  {
+   "id": 447,
+   "x": -1.176,
+   "y": 11.17,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+12 Max HP"
+   ],
+   "desc": [],
+   "src": "tE/00117.png"
+  },
+  {
+   "id": 448,
+   "x": 1.158,
+   "y": 11.17,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Healing"
+   ],
+   "desc": [],
+   "src": "tE/00123.png"
+  },
+  {
+   "id": 449,
+   "x": -4.288,
+   "y": 11.299,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5% Arm or"
+   ],
+   "desc": [],
+   "src": "tE/00112.png"
+  },
+  {
+   "id": 450,
+   "x": -0.009,
+   "y": 11.299,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Healing"
+   ],
+   "desc": [],
+   "src": "tE/00120.png"
+  },
+  {
+   "id": 451,
+   "x": 4.313,
+   "y": 11.3,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% All Resistances"
+   ],
+   "desc": [],
+   "src": "rE/00038.png"
+  },
+  {
+   "id": 452,
+   "x": -6.06,
+   "y": 11.385,
+   "kind": "keystone",
+   "name": "Rending Pack",
+   "stats": [],
+   "desc": [
+    "• Mechanic",
+    "Melee attacks of your pets, summons and raised skeletons also hit",
+    "enemies close to the target for 22% of the damage."
+   ],
+   "src": "tE/00109.png"
+  },
+  {
+   "id": 453,
+   "x": -4.72,
+   "y": 11.774,
+   "kind": "notable",
+   "name": "Unyielding",
+   "stats": [
+    "+12% Arm or",
+    "+6% Block Chance"
+   ],
+   "desc": [],
+   "src": "tE/00111.png"
+  },
+  {
+   "id": 454,
+   "x": -2.732,
+   "y": 11.774,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% All Resistances"
+   ],
+   "desc": [],
+   "src": "tE/00114.png"
+  },
+  {
+   "id": 455,
+   "x": -1.003,
+   "y": 11.818,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+5% Arm or"
+   ],
+   "desc": [],
+   "src": "tE/00118.png"
+  },
+  {
+   "id": 456,
+   "x": 0.985,
+   "y": 11.818,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+1% All Resistances"
+   ],
+   "desc": [],
+   "src": "tE/00122.png"
+  },
+  {
+   "id": 457,
+   "x": 2.714,
+   "y": 11.775,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Healing"
+   ],
+   "desc": [],
+   "src": "tE/00124.png"
+  },
+  {
+   "id": 458,
+   "x": 4.745,
+   "y": 11.819,
+   "kind": "notable",
+   "name": "Mercy",
+   "stats": [
+    "+3 HP Regen/s",
+    "+8% Healing"
+   ],
+   "desc": [],
+   "src": "rE/00039.png"
+  },
+  {
+   "id": 459,
+   "x": -0.009,
+   "y": 12.164,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+4% Arm or"
+   ],
+   "desc": [],
+   "src": "tE/00133.png"
+  },
+  {
+   "id": 460,
+   "x": -5.239,
+   "y": 12.379,
+   "kind": "master",
+   "name": "Bulwark of Faith",
+   "stats": [
+    "+10% Healing",
+    "+10% Max HP",
+    "+20% Arm or",
+    "+5% All Resistances"
+   ],
+   "desc": [],
+   "src": "tE/00136.png"
+  },
+  {
+   "id": 461,
+   "x": -2.603,
+   "y": 12.423,
+   "kind": "notable",
+   "name": "Consecrated Ground",
+   "stats": [
+    "+10% Skill Area",
+    "+15% Holy Damage"
+   ],
+   "desc": [],
+   "src": "tE/00134.png"
+  },
+  {
+   "id": 462,
+   "x": 2.584,
+   "y": 12.424,
+   "kind": "notable",
+   "name": "Sanctum",
+   "stats": [
+    "+3% All Resistances",
+    "Max HP"
+   ],
+   "desc": [],
+   "src": "tE/00131.png"
+  },
+  {
+   "id": 463,
+   "x": -0.01,
+   "y": 12.855,
+   "kind": "small",
+   "name": "Passive",
+   "stats": [
+    "+3% Healing"
+   ],
+   "desc": [],
+   "src": "tE/00138.png"
+  },
+  {
+   "id": 464,
+   "x": 2.54,
+   "y": 13.202,
+   "kind": "master",
+   "name": "Hand of the Divine",
+   "stats": [
+    "+25% Healing",
+    "+4% All Resistances",
+    "Max HP"
+   ],
+   "desc": [],
+   "src": "tE/00140.png"
+  }
+ ],
+ "edges": [
+  [
+   113,
+   121
+  ],
+  [
+   114,
+   122
+  ],
+  [
+   333,
+   341
+  ],
+  [
+   406,
+   420
+  ],
+  [
+   405,
+   415
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   449,
+   453
+  ],
+  [
+   24,
+   29
+  ],
+  [
+   433,
+   439
+  ],
+  [
+   432,
+   438
+  ],
+  [
+   58,
+   62
+  ],
+  [
+   157,
+   162
+  ],
+  [
+   296,
+   299
+  ],
+  [
+   13,
+   19
+  ],
+  [
+   177,
+   184
+  ],
+  [
+   297,
+   298
+  ],
+  [
+   148,
+   160
+  ],
+  [
+   388,
+   393
+  ],
+  [
+   378,
+   387
+  ],
+  [
+   98,
+   108
+  ],
+  [
+   347,
+   358
+  ],
+  [
+   454,
+   461
+  ],
+  [
+   421,
+   434
+  ],
+  [
+   457,
+   462
+  ],
+  [
+   422,
+   435
+  ],
+  [
+   367,
+   372
+  ],
+  [
+   78,
+   82
+  ],
+  [
+   343,
+   355
+  ],
+  [
+   251,
+   256
+  ],
+  [
+   254,
+   258
+  ],
+  [
+   199,
+   205
+  ],
+  [
+   203,
+   209
+  ],
+  [
+   325,
+   331
+  ],
+  [
+   55,
+   58
+  ],
+  [
+   334,
+   342
+  ],
+  [
+   12,
+   17
+  ],
+  [
+   259,
+   273
+  ],
+  [
+   314,
+   320
+  ],
+  [
+   94,
+   103
+  ],
+  [
+   351,
+   360
+  ],
+  [
+   64,
+   70
+  ],
+  [
+   65,
+   68
+  ],
+  [
+   319,
+   333
+  ],
+  [
+   81,
+   86
+  ],
+  [
+   448,
+   456
+  ],
+  [
+   26,
+   33
+  ],
+  [
+   403,
+   414
+  ],
+  [
+   447,
+   455
+  ],
+  [
+   116,
+   130
+  ],
+  [
+   28,
+   37
+  ],
+  [
+   132,
+   138
+  ],
+  [
+   451,
+   458
+  ],
+  [
+   371,
+   375
+  ],
+  [
+   36,
+   39
+  ],
+  [
+   52,
+   63
+  ],
+  [
+   201,
+   214
+  ],
+  [
+   95,
+   105
+  ],
+  [
+   300,
+   305
+  ],
+  [
+   151,
+   158
+  ],
+  [
+   165,
+   171
+  ],
+  [
+   168,
+   174
+  ],
+  [
+   301,
+   307
+  ],
+  [
+   123,
+   132
+  ],
+  [
+   325,
+   338
+  ],
+  [
+   402,
+   413
+  ],
+  [
+   430,
+   440
+  ],
+  [
+   415,
+   426
+  ],
+  [
+   349,
+   359
+  ],
+  [
+   21,
+   31
+  ],
+  [
+   431,
+   442
+  ],
+  [
+   443,
+   449
+  ],
+  [
+   134,
+   145
+  ],
+  [
+   364,
+   376
+  ],
+  [
+   9,
+   15
+  ],
+  [
+   340,
+   351
+  ],
+  [
+   420,
+   429
+  ],
+  [
+   445,
+   454
+  ],
+  [
+   446,
+   457
+  ],
+  [
+   459,
+   463
+  ],
+  [
+   408,
+   422
+  ],
+  [
+   282,
+   289
+  ],
+  [
+   283,
+   292
+  ],
+  [
+   10,
+   16
+  ],
+  [
+   85,
+   86
+  ],
+  [
+   43,
+   52
+  ],
+  [
+   407,
+   421
+  ],
+  [
+   217,
+   218
+  ],
+  [
+   238,
+   239
+  ],
+  [
+   159,
+   163
+  ],
+  [
+   297,
+   302
+  ],
+  [
+   30,
+   38
+  ],
+  [
+   393,
+   399
+  ],
+  [
+   22,
+   32
+  ],
+  [
+   161,
+   162
+  ],
+  [
+   399,
+   404
+  ],
+  [
+   27,
+   35
+  ],
+  [
+   295,
+   296
+  ],
+  [
+   204,
+   205
+  ],
+  [
+   254,
+   255
+  ],
+  [
+   367,
+   368
+  ],
+  [
+   370,
+   371
+  ],
+  [
+   68,
+   76
+  ],
+  [
+   70,
+   77
+  ],
+  [
+   89,
+   96
+  ],
+  [
+   90,
+   98
+  ],
+  [
+   288,
+   295
+  ],
+  [
+   161,
+   164
+  ],
+  [
+   384,
+   390
+  ],
+  [
+   379,
+   389
+  ],
+  [
+   356,
+   364
+  ],
+  [
+   358,
+   365
+  ],
+  [
+   365,
+   377
+  ],
+  [
+   163,
+   169
+  ],
+  [
+   82,
+   87
+  ],
+  [
+   44,
+   54
+  ],
+  [
+   76,
+   89
+  ],
+  [
+   77,
+   90
+  ],
+  [
+   54,
+   66
+  ],
+  [
+   322,
+   334
+  ],
+  [
+   122,
+   136
+  ],
+  [
+   121,
+   133
+  ],
+  [
+   444,
+   451
+  ],
+  [
+   35,
+   44
+  ],
+  [
+   427,
+   436
+  ],
+  [
+   160,
+   164
+  ],
+  [
+   377,
+   384
+  ],
+  [
+   326,
+   339
+  ],
+  [
+   115,
+   128
+  ],
+  [
+   75,
+   78
+  ],
+  [
+   105,
+   117
+  ],
+  [
+   138,
+   148
+  ],
+  [
+   50,
+   59
+  ],
+  [
+   292,
+   301
+  ],
+  [
+   120,
+   125
+  ],
+  [
+   289,
+   300
+  ],
+  [
+   414,
+   428
+  ],
+  [
+   23,
+   30
+  ],
+  [
+   264,
+   268
+  ],
+  [
+   265,
+   272
+  ],
+  [
+   387,
+   403
+  ],
+  [
+   413,
+   427
+  ],
+  [
+   428,
+   437
+  ],
+  [
+   33,
+   43
+  ],
+  [
+   386,
+   402
+  ],
+  [
+   376,
+   379
+  ],
+  [
+   397,
+   410
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   394,
+   407
+  ],
+  [
+   192,
+   199
+  ],
+  [
+   193,
+   203
+  ],
+  [
+   16,
+   22
+  ],
+  [
+   158,
+   165
+  ],
+  [
+   396,
+   401
+  ],
+  [
+   149,
+   166
+  ],
+  [
+   341,
+   348
+  ],
+  [
+   37,
+   50
+  ],
+  [
+   85,
+   91
+  ],
+  [
+   395,
+   408
+  ],
+  [
+   182,
+   192
+  ],
+  [
+   187,
+   193
+  ],
+  [
+   51,
+   55
+  ],
+  [
+   102,
+   113
+  ],
+  [
+   106,
+   114
+  ],
+  [
+   419,
+   424
+  ],
+  [
+   416,
+   423
+  ],
+  [
+   103,
+   115
+  ],
+  [
+   69,
+   79
+  ],
+  [
+   223,
+   224
+  ],
+  [
+   231,
+   232
+  ],
+  [
+   117,
+   129
+  ],
+  [
+   87,
+   88
+  ],
+  [
+   169,
+   170
+  ],
+  [
+   363,
+   368
+  ],
+  [
+   366,
+   370
+  ],
+  [
+   15,
+   21
+  ],
+  [
+   442,
+   448
+  ],
+  [
+   423,
+   432
+  ],
+  [
+   440,
+   447
+  ],
+  [
+   424,
+   433
+  ],
+  [
+   256,
+   264
+  ],
+  [
+   258,
+   265
+  ],
+  [
+   342,
+   352
+  ],
+  [
+   287,
+   294
+  ],
+  [
+   186,
+   189
+  ],
+  [
+   339,
+   349
+  ],
+  [
+   146,
+   151
+  ],
+  [
+   147,
+   155
+  ],
+  [
+   291,
+   308
+  ],
+  [
+   167,
+   181
+  ],
+  [
+   329,
+   340
+  ],
+  [
+   25,
+   34
+  ],
+  [
+   383,
+   397
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   462,
+   464
+  ],
+  [
+   311,
+   322
+  ],
+  [
+   374,
+   383
+  ],
+  [
+   46,
+   57
+  ],
+  [
+   305,
+   309
+  ],
+  [
+   307,
+   311
+  ],
+  [
+   29,
+   36
+  ],
+  [
+   409,
+   416
+  ],
+  [
+   42,
+   48
+  ],
+  [
+   411,
+   419
+  ],
+  [
+   392,
+   398
+  ],
+  [
+   233,
+   234
+  ],
+  [
+   57,
+   69
+  ],
+  [
+   60,
+   74
+  ],
+  [
+   224,
+   225
+  ],
+  [
+   230,
+   231
+  ],
+  [
+   232,
+   233
+  ],
+  [
+   357,
+   374
+  ],
+  [
+   216,
+   217
+  ],
+  [
+   235,
+   236
+  ],
+  [
+   239,
+   240
+  ],
+  [
+   453,
+   460
+  ],
+  [
+   59,
+   71
+  ],
+  [
+   222,
+   241
+  ],
+  [
+   79,
+   97
+  ],
+  [
+   88,
+   92
+  ],
+  [
+   223,
+   241
+  ],
+  [
+   361,
+   363
+  ],
+  [
+   129,
+   143
+  ],
+  [
+   268,
+   275
+  ],
+  [
+   272,
+   278
+  ],
+  [
+   175,
+   182
+  ],
+  [
+   180,
+   187
+  ],
+  [
+   313,
+   326
+  ],
+  [
+   315,
+   329
+  ],
+  [
+   293,
+   298
+  ],
+  [
+   147,
+   159
+  ],
+  [
+   128,
+   141
+  ],
+  [
+   309,
+   319
+  ],
+  [
+   353,
+   358
+  ],
+  [
+   45,
+   53
+  ],
+  [
+   171,
+   183
+  ],
+  [
+   274,
+   283
+  ],
+  [
+   67,
+   80
+  ],
+  [
+   61,
+   63
+  ],
+  [
+   150,
+   174
+  ],
+  [
+   362,
+   366
+  ],
+  [
+   434,
+   438
+  ],
+  [
+   435,
+   439
+  ],
+  [
+   183,
+   200
+  ],
+  [
+   260,
+   274
+  ],
+  [
+   441,
+   450
+  ],
+  [
+   380,
+   394
+  ],
+  [
+   382,
+   395
+  ],
+  [
+   133,
+   146
+  ],
+  [
+   136,
+   147
+  ],
+  [
+   360,
+   375
+  ],
+  [
+   386,
+   400
+  ],
+  [
+   302,
+   311
+  ],
+  [
+   78,
+   94
+  ],
+  [
+   373,
+   385
+  ],
+  [
+   39,
+   47
+  ],
+  [
+   400,
+   412
+  ],
+  [
+   32,
+   41
+  ],
+  [
+   418,
+   431
+  ],
+  [
+   436,
+   445
+  ],
+  [
+   417,
+   430
+  ],
+  [
+   437,
+   444
+  ],
+  [
+   31,
+   40
+  ],
+  [
+   310,
+   323
+  ],
+  [
+   56,
+   61
+  ],
+  [
+   80,
+   98
+  ],
+  [
+   96,
+   101
+  ],
+  [
+   356,
+   373
+  ],
+  [
+   387,
+   392
+  ],
+  [
+   8,
+   14
+  ],
+  [
+   218,
+   219
+  ],
+  [
+   237,
+   238
+  ],
+  [
+   53,
+   66
+  ],
+  [
+   219,
+   220
+  ],
+  [
+   220,
+   221
+  ],
+  [
+   221,
+   222
+  ],
+  [
+   234,
+   235
+  ],
+  [
+   146,
+   157
+  ],
+  [
+   90,
+   93
+  ],
+  [
+   135,
+   150
+  ],
+  [
+   437,
+   446
+  ],
+  [
+   24,
+   28
+  ],
+  [
+   359,
+   372
+  ],
+  [
+   101,
+   104
+  ],
+  [
+   282,
+   310
+  ],
+  [
+   34,
+   46
+  ],
+  [
+   425,
+   441
+  ],
+  [
+   389,
+   405
+  ],
+  [
+   14,
+   25
+  ],
+  [
+   388,
+   389
+  ],
+  [
+   390,
+   406
+  ],
+  [
+   410,
+   425
+  ],
+  [
+   450,
+   459
+  ],
+  [
+   436,
+   443
+  ],
+  [
+   403,
+   411
+  ],
+  [
+   299,
+   309
+  ],
+  [
+   91,
+   93
+  ],
+  [
+   20,
+   27
+  ],
+  [
+   81,
+   95
+  ],
+  [
+   362,
+   365
+  ],
+  [
+   111,
+   125
+  ],
+  [
+   190,
+   198
+  ],
+  [
+   390,
+   391
+  ],
+  [
+   284,
+   287
+  ],
+  [
+   112,
+   123
+  ],
+  [
+   41,
+   54
+  ],
+  [
+   350,
+   353
+  ],
+  [
+   402,
+   417
+  ],
+  [
+   292,
+   315
+  ],
+  [
+   289,
+   313
+  ],
+  [
+   165,
+   175
+  ],
+  [
+   168,
+   180
+  ],
+  [
+   335,
+   347
+  ],
+  [
+   236,
+   237
+  ],
+  [
+   74,
+   90
+  ],
+  [
+   62,
+   65
+  ],
+  [
+   71,
+   89
+  ],
+  [
+   89,
+   92
+  ],
+  [
+   361,
+   364
+  ],
+  [
+   40,
+   52
+  ],
+  [
+   364,
+   380
+  ],
+  [
+   280,
+   308
+  ],
+  [
+   365,
+   382
+  ],
+  [
+   402,
+   409
+  ],
+  [
+   17,
+   26
+  ],
+  [
+   403,
+   418
+  ],
+  [
+   275,
+   289
+  ],
+  [
+   278,
+   292
+  ],
+  [
+   107,
+   118
+  ],
+  [
+   149,
+   177
+  ],
+  [
+   47,
+   52
+  ],
+  [
+   108,
+   120
+  ],
+  [
+   18,
+   27
+  ],
+  [
+   141,
+   165
+  ],
+  [
+   48,
+   54
+  ],
+  [
+   49,
+   65
+  ],
+  [
+   19,
+   26
+  ],
+  [
+   249,
+   269
+  ],
+  [
+   198,
+   204
+  ],
+  [
+   120,
+   134
+  ],
+  [
+   336,
+   346
+  ],
+  [
+   354,
+   369
+  ],
+  [
+   308,
+   317
+  ],
+  [
+   186,
+   212
+  ],
+  [
+   139,
+   149
+  ],
+  [
+   83,
+   99
+  ],
+  [
+   84,
+   100
+  ],
+  [
+   312,
+   328
+  ],
+  [
+   149,
+   152
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   248,
+   271
+  ],
+  [
+   10,
+   14
+  ],
+  [
+   450,
+   455
+  ],
+  [
+   450,
+   456
+  ],
+  [
+   308,
+   325
+  ],
+  [
+   172,
+   184
+  ],
+  [
+   9,
+   14
+  ],
+  [
+   205,
+   219
+  ],
+  [
+   209,
+   237
+  ],
+  [
+   219,
+   251
+  ],
+  [
+   237,
+   254
+  ],
+  [
+   142,
+   166
+  ],
+  [
+   246,
+   253
+  ],
+  [
+   291,
+   318
+  ],
+  [
+   262,
+   286
+  ],
+  [
+   253,
+   263
+  ],
+  [
+   246,
+   270
+  ],
+  [
+   126,
+   144
+  ],
+  [
+   172,
+   195
+  ],
+  [
+   173,
+   196
+  ],
+  [
+   259,
+   285
+  ],
+  [
+   195,
+   213
+  ],
+  [
+   270,
+   286
+  ],
+  [
+   124,
+   130
+  ],
+  [
+   137,
+   144
+  ],
+  [
+   184,
+   213
+  ],
+  [
+   327,
+   344
+  ],
+  [
+   246,
+   262
+  ],
+  [
+   245,
+   259
+  ],
+  [
+   225,
+   226
+  ],
+  [
+   312,
+   321
+  ],
+  [
+   229,
+   230
+  ],
+  [
+   332,
+   357
+  ],
+  [
+   97,
+   124
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   152,
+   184
+  ],
+  [
+   269,
+   276
+  ],
+  [
+   177,
+   210
+  ],
+  [
+   280,
+   286
+  ],
+  [
+   177,
+   213
+  ],
+  [
+   355,
+   378
+  ],
+  [
+   179,
+   186
+  ],
+  [
+   280,
+   304
+  ],
+  [
+   270,
+   304
+  ],
+  [
+   354,
+   381
+  ],
+  [
+   271,
+   281
+  ],
+  [
+   73,
+   100
+  ],
+  [
+   72,
+   99
+  ],
+  [
+   246,
+   280
+  ],
+  [
+   142,
+   144
+  ],
+  [
+   176,
+   188
+  ],
+  [
+   195,
+   210
+  ],
+  [
+   152,
+   195
+  ],
+  [
+   152,
+   166
+  ],
+  [
+   166,
+   210
+  ],
+  [
+   312,
+   318
+  ],
+  [
+   291,
+   304
+  ],
+  [
+   253,
+   291
+  ],
+  [
+   242,
+   259
+  ],
+  [
+   212,
+   231
+  ],
+  [
+   273,
+   279
+  ]
+ ]
+}
