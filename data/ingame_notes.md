@@ -62,3 +62,12 @@ Two-member party: 'Duo! two lines, EXP bonus x1.20 (split by level)'. Party shar
 
 ## Bosses
 World alert 'BOSS IS COMING / BOSS HAS APPEARED: Old Grove Treant (Brookside, Whisperwood)'.
+
+## Warp pillar (verified)
+Press E next to a map's warp pillar: 'กลับเมืองไหม? / Return to town? You go back to town with all looted items (secured); this warp stone stays your respawn point.' Options: Go (E) / Stay. So the pillar is a free instant town return that also secures loot (no Town Warp Scroll needed when standing at a pillar). Touching a pillar sets it as respawn point.
+
+## Blacksmith enhance (verified)
++0->+1: 2 Upgrade Stones + 80 gold (100%), +1->+2: 2 stones + 320 gold (100%), +3->+4: 3 stones + 1,280 gold (90%). Failstack shown. Rusty Blade weapon damage 17 -> 18 -> 19 (+1 per level at low tiers).
+
+## Party leveling (verified)
+Mirewood Bog with a Warrior+Mage duo at Lv19-23: 500-5,500 EXP per kill/event, ~1 level per 2-3 minutes; Whisperwood at Lv17+ gives only +6 to +30 per kill.
