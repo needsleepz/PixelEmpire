@@ -16,6 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VER = datetime.datetime.now().strftime("%Y%m%d%H%M")
 TODAY = datetime.date.today().isoformat()
 LANGS = ["th", "en"]
+OUT = os.environ.get("PE_OUT", ROOT)  # agents build into their own folder to avoid clobbering
 
 
 def load(name):
@@ -26,6 +27,17 @@ def load(name):
 D = {n: load(n) for n in ["passive_tree", "ascendancy", "classes", "races", "achievements", "maps", "stats",
                            "items", "quests", "hunt_cards", "skills"]}
 e = html.escape
+D_EN = D
+
+
+def data_for(lang):
+    if lang != 'th':
+        return D_EN
+    out = {}
+    for n, v in D_EN.items():
+        fp = os.path.join(ROOT, 'data', 'th', n + '.json')
+        out[n] = json.load(open(fp, encoding='utf-8')) if os.path.exists(fp) else v
+    return out
 
 
 def slug(s):
@@ -201,7 +213,7 @@ def crumbs(lang, *items):
 
 
 def write(lang, key, html_, sub=""):
-    p = os.path.join(ROOT, lang, PATH[key] + sub)
+    p = os.path.join(OUT, lang, PATH[key] + sub)
     os.makedirs(p, exist_ok=True)
     with open(os.path.join(p, "index.html"), "w", encoding="utf-8") as f:
         f.write(html_)
@@ -487,12 +499,13 @@ def search_index(lang):
     for n in D["passive_tree"]["nodes"]:
         if n["kind"] not in ("small", "origin"):
             SEARCH[lang].append([n["name"], "Passive · " + ", ".join(n["stats"][:2] or n["desc"][:1])[:60], f'tree/?focus={n["id"]}', "passive-tree"])
-    with open(os.path.join(ROOT, "assets", f"search-{lang}.json"), "w", encoding="utf-8") as f:
+    os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
+    with open(os.path.join(OUT, "assets", f"search-{lang}.json"), "w", encoding="utf-8") as f:
         json.dump(SEARCH[lang], f, ensure_ascii=False, separators=(",", ":"))
 
 
 def root_files():
-    with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
+    with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
         f.write(f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pixel Empire Wiki</title><meta name="description" content="{e(T['en']['tag'])}">
 <link rel="canonical" href="{BASE}/en/"><link rel="alternate" hreflang="th" href="{BASE}/th/"><link rel="alternate" hreflang="en" href="{BASE}/en/"><link rel="alternate" hreflang="x-default" href="{BASE}/en/">
@@ -501,15 +514,15 @@ def root_files():
 var l=(navigator.language||'').toLowerCase().indexOf('th')===0?'th':'en';var p=q.split('?')[0].split('/')[0];location.replace(l+'/'+(m[p]||'')+(q.indexOf('?')>-1?q.slice(q.indexOf('?')):''));</script>
 <style>body{{background:#120d22;color:#efe8ff;font:16px system-ui;display:grid;place-items:center;height:100vh;margin:0}}a{{color:#ecbc4c;margin:0 10px}}</style></head>
 <body><p><a href="th/">ภาษาไทย</a> · <a href="en/">English</a></p></body></html>""")
-    with open(os.path.join(ROOT, "404.html"), "w", encoding="utf-8") as f:
+    with open(os.path.join(OUT, "404.html"), "w", encoding="utf-8") as f:
         f.write(f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Not found | Pixel Empire Wiki</title>
 <meta name="robots" content="noindex"><link rel="stylesheet" href="/PixelEmpire/assets/css/site.css?v={VER}"></head><body><div class="wrap" style="padding:15vh 0">
 <div class="win" style="padding:8px;max-width:560px"><h1>404</h1><p>This page doesn't exist. It may have moved when the wiki got its new layout.</p>
 <p><a class="btn" href="/PixelEmpire/th/">หน้าแรก (ไทย)</a> <a class="btn dark" href="/PixelEmpire/en/">Home (English)</a></p></div></div></body></html>""")
-    with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
+    with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                 "".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in SITEMAP) + "</urlset>\n")
-    with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as f:
+    with open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8") as f:
         f.write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 
 
@@ -550,8 +563,12 @@ if __name__ == "__main__":
     _sys.modules.setdefault("build_site", _sys.modules[__name__])
     PLUGINS = load_plugins()
     for lang in LANGS:
-        shutil.rmtree(os.path.join(ROOT, lang), ignore_errors=True)
+        shutil.rmtree(os.path.join(OUT, lang), ignore_errors=True)
+    if os.path.abspath(OUT) != os.path.abspath(ROOT):
+        for d in ("assets", "data"):
+            shutil.copytree(os.path.join(ROOT, d), os.path.join(OUT, d), dirs_exist_ok=True)
     for lang in LANGS:
+        D = data_for(lang)
         for fn in [page_home, page_tree, page_classes, page_races, page_asc, page_skills, page_maps, page_items, page_quests, page_ach, page_cards, page_stats, page_sim, page_about]:
             fn(lang)
         for m in PLUGINS:
