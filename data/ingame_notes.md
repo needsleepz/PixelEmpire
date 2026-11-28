@@ -88,3 +88,6 @@ Elderwood Deep near waystone: ~26-28k EXP/min each (109 s sample). Mirewood Bog 
 World alert 'A BOSS IS ON THIS MAP: The Mire Hydra (Drowned Grove)'. Lv29 boss; marks red ground zones (AoE) and chases. A Lv27 Warrior (2,603 HP, Magic chest) + Lv27 Mage took it only from 95% to 92% before running out of MP/HP; the Warrior died. Dying drops your unsecured gold ('Lost N unsecured gold') - bank loot with a pillar/scroll often. Respawn is the last waystone you touched (touch each map's pillar on arrival).
 Mirewood Bog normal packs at Lv26-27 party: +500-580 EXP per pull (vs +40-150 in Elderwood Deep).
 Town Portal Scroll (X) did not start while being hit; walk to a pillar instead.
+
+World alert seen: BOSS DEFEATED "Frostmaw, Kraken of Mirror Lake" (Lv129, killed by another player) - TH client: "ฟรอสต์มอว์ คราเคนแห่งทะเลสาบกระจก" (read from small HUD text, verify).
+Party Warrior+Mage Lv29-33 in south Mirewood (Rotwood Hollow): +1,000 to +4,300 EXP per pull, about 1 level per 3-4 minutes each. Rune cards ("Choose a rune card") pop up mid-fight and auto-pick after a few seconds (e.g. Bulwark, Thunder Strike).
