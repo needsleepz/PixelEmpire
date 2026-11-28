@@ -1,0 +1,18 @@
+{
+  "note": "Verified pet mechanics only (data/ingame_notes.md, data/quests.json, data/stats.json). Pet list is coming soon: capture in progress.",
+  "status": "coming_soon",
+  "official_counts": {"total": 473, "capturable": 356, "eggs": 117},
+  "items": [
+    {"id": "basic-seal-crystal", "name_en": "Basic Seal Crystal", "name_th": "คริสตัลผนึกขั้นต้น", "price_gold": 400, "limit_per_day": 5,
+     "effect_en": "Capture weakened monsters (monster Lv 25 or lower); material for the Mid Seal Crystal",
+     "effect_th": "ใช้จับมอนสเตอร์ที่อ่อนแรง (มอนสเตอร์ Lv ไม่เกิน 25) และเป็นวัตถุดิบคราฟต์คริสตัลผนึกขั้นกลาง"},
+    {"id": "revival-herb", "name_en": "Revival Herb", "name_th": "สมุนไพรฟื้นใจ", "price_gold": 2500,
+     "effect_en": "Revives 1 fainted pet", "effect_th": "ชุบชีวิตสัตว์เลี้ยงที่หมดสติ 1 ตัว"}
+  ],
+  "stats": [{"name": "Pet Slots", "base": 1}],
+  "quests": ["stable-supplies", "slime-wrangler", "a-star-is-born", "beast-tamer", "growing-together", "bug-collector"],
+  "eggs": {"seen": ["Demon Egg"],
+           "note_en": "Eggs exist: a Demon Egg was seen in the HUD, and the VIP Pass mentions daily eggs.",
+           "note_th": "มีไข่สัตว์เลี้ยงในเกม: เคยเห็นไข่ปีศาจ (Demon Egg) บน HUD และบัตร VIP ระบุว่าได้ไข่ประจำวัน"},
+  "pets": []
+}

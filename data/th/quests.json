@@ -47,7 +47,7 @@
    "sure": true
   },
   "tps": {
-   "name": "Town Portal Scroll",
+   "name": "ม้วนกระดาษวาร์ปกลับเมือง",
    "sure": false
   },
   "book": {
@@ -225,7 +225,7 @@
    "rewards": [
     "800 ทอง",
     "2,910 XP",
-    "Town Portal Scroll ×3"
+    "ม้วนกระดาษวาร์ปกลับเมือง ×3"
    ],
    "reward_items": [
     {
@@ -239,7 +239,7 @@
      "icon": "xp"
     },
     {
-     "item": "Town Portal Scroll",
+     "item": "ม้วนกระดาษวาร์ปกลับเมือง",
      "qty": 3,
      "icon": "tps"
     }
@@ -260,7 +260,7 @@
    "rewards": [
     "1,550 XP",
     "ยาฟื้นพลังชีวิต (เล็ก) ×10",
-    "Town Portal Scroll ×2"
+    "ม้วนกระดาษวาร์ปกลับเมือง ×2"
    ],
    "reward_items": [
     {
@@ -274,7 +274,7 @@
      "icon": "hp_s"
     },
     {
-     "item": "Town Portal Scroll",
+     "item": "ม้วนกระดาษวาร์ปกลับเมือง",
      "qty": 2,
      "icon": "tps"
     }
@@ -1229,7 +1229,7 @@
    "rewards": [
     "400 ทอง",
     "6,680 XP",
-    "Town Portal Scroll ×1"
+    "ม้วนกระดาษวาร์ปกลับเมือง ×1"
    ],
    "reward_items": [
     {
@@ -1243,7 +1243,7 @@
      "icon": "xp"
     },
     {
-     "item": "Town Portal Scroll",
+     "item": "ม้วนกระดาษวาร์ปกลับเมือง",
      "qty": 1,
      "icon": "tps"
     }

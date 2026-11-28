@@ -40,14 +40,14 @@
     {
       "level": 10,
       "title": "เปลี่ยนอาชีพครั้งแรก",
-      "desc": "ทำเควสต์ The Job Trial ให้จบและถึง Lv 10 แล้วเลือก Warrior, Ranger, Mage หรือ Acolyte กับครูอาชีพในเมือง",
-      "quest": "The Job Trial"
+      "desc": "ทำเควสต์ บททดสอบอาชีพ ให้จบและถึง Lv 10 แล้วเลือก Warrior, Ranger, Mage หรือ Acolyte กับครูอาชีพในเมือง",
+      "quest": "บททดสอบอาชีพ"
     },
     {
       "level": 35,
       "title": "Ascendancy",
-      "desc": "ทำเควสต์ Trial of Ascension ให้จบ นำ Ascension Sigil และแอตทริบิวต์หลัก 40+ ไปหาครูอาชีพเพื่อเลือก 1 ใน 3 Ascendancy",
-      "quest": "Trial of Ascension"
+      "desc": "ทำเควสต์ บททดสอบแห่งการตื่นรู้ ให้จบ นำ Ascension Sigil และแอตทริบิวต์หลัก 40+ ไปหาครูอาชีพเพื่อเลือก 1 ใน 3 Ascendancy",
+      "quest": "บททดสอบแห่งการตื่นรู้"
     }
   ],
   "labels": {

@@ -22,7 +22,7 @@ body::before { /* faint dithered sky so the page is never flat black */
   background:
     radial-gradient(1100px 600px at 80% -10%, rgba(160,140,210,.16), transparent 60%),
     radial-gradient(900px 500px at -10% 30%, rgba(236,188,76,.07), transparent 60%),
-    url("../ui/dither.png") repeat, var(--night);
+    url("../ui/dither.webp") repeat, var(--night);
   background-size: auto, auto, 6px 6px, auto;
 }
 img { max-width: 100%; height: auto; }
@@ -41,18 +41,18 @@ p { margin: 0 0 12px; max-width: 72ch; }
 
 /* ---------- frames ---------- */
 .win { position: relative; background: linear-gradient(180deg, var(--panel-2), var(--panel)); border: solid transparent; border-width: calc(10 * var(--px));
-  border-image: url("../ui/frame-window.png") 10 fill / calc(10 * var(--px)) / 0 round; image-rendering: pixelated; }
+  border-image: url("../ui/frame-window.webp") 10 fill / calc(10 * var(--px)) / 0 round; image-rendering: pixelated; }
 .win > .win-title { margin: calc(-6 * var(--px)) calc(-6 * var(--px)) 14px; padding: 6px 12px 10px; border-bottom: 2px solid #0007;
   box-shadow: 0 2px 0 #ffffff10; display: flex; align-items: center; gap: 10px; color: var(--gold); font-weight: 800; font-size: 20px; }
 .card { background: var(--panel); border: solid transparent; border-width: calc(4 * var(--px));
-  border-image: url("../ui/frame-card.png") 5 fill / calc(4 * var(--px)) / 0 stretch; image-rendering: pixelated; }
+  border-image: url("../ui/frame-card.webp") 5 fill / calc(4 * var(--px)) / 0 stretch; image-rendering: pixelated; }
 .card:where(a) { display: block; color: var(--text); transition: transform .12s, filter .12s; }
 .card:where(a):hover { transform: translateY(-2px); filter: brightness(1.12) drop-shadow(0 6px 0 #0006); color: var(--text); }
 .tip-frame { background: rgba(22,17,40,.97); border: solid transparent; border-width: calc(3 * var(--px));
-  border-image: url("../ui/frame-tooltip.png") 4 fill / calc(3 * var(--px)) / 0 stretch; image-rendering: pixelated; }
+  border-image: url("../ui/frame-tooltip.webp") 4 fill / calc(3 * var(--px)) / 0 stretch; image-rendering: pixelated; }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 6px 18px; cursor: pointer;
   font: 800 15px var(--ui); color: #2a1a05; background: var(--gold); border: solid transparent; border-width: calc(3 * var(--px));
-  border-image: url("../ui/frame-button.png") 5 fill / calc(3 * var(--px)) / 0 stretch; image-rendering: pixelated; }
+  border-image: url("../ui/frame-button.webp") 5 fill / calc(3 * var(--px)) / 0 stretch; image-rendering: pixelated; }
 .btn:hover { filter: brightness(1.1); color: #2a1a05; }
 .btn.dark { background: var(--panel-3); color: var(--cream); }
 .btn.dark:hover { color: var(--cream); }

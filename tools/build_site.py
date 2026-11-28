@@ -50,7 +50,10 @@ T = {
         "search": "ค้นหาโหนด สกิล เผ่า แมพ…", "tree": "Passive Tree", "sim": "จำลอง Build", "db": "ฐานข้อมูล", "world": "โลก",
         "classes": "อาชีพ", "asc": "Ascendancy", "races": "เผ่า", "skills": "สกิล", "stats": "สเตตัส & สูตร",
         "maps": "แผนที่ & มอนสเตอร์", "items": "ไอเทม & ร้านค้า", "quests": "เควสต์", "ach": "ความสำเร็จ", "cards": "การ์ดล่า",
-        "home": "หน้าแรก", "about": "เกี่ยวกับโปรเจกต์",
+        "home": "หน้าแรก", "about": "เกี่ยวกับโปรเจกต์", "new_h": "มีอะไรใหม่", "all_h": "ทุกหมวดในวิกิ",
+        "news": [("shops", "ร้านค้า NPC พร้อมราคาที่ตรวจในเกม และวัตถุดิบ"), ("classes", "สกิลอาชีพและชื่อภาษาไทยที่ยืนยันแล้ว"),
+                 ("stats", "ทูลทิปสเตตัสแบบในเกม"), ("bestiary", "สมุดมอนสเตอร์และแผนที่โลก"), ("questdb", "ฐานข้อมูลเควสต์"),
+                 ("runes", "รูนทั้งหมด"), ("guide", "คู่มือเริ่มเล่น"), ("asctree", "ต้นไม้ Ascendancy"), ("levels", "ปรับสูตร EXP ใหม่ตามข้อมูลจริง")],
         "hero_t": "คู่มือฉบับสมบูรณ์ของ Pixel Empire",
         "hero_p": "วางแผน Passive Tree แบบในเกม ดูอาชีพ เผ่า สกิล แมพ และจำลองค่าสเตตัส — ข้อมูลเก็บจากในเกมโดยตรง",
         "open_tree": "เปิด Passive Tree", "browse": "ดูฐานข้อมูล", "coverage": "ความครบของข้อมูลในวิกิ",
@@ -71,7 +74,10 @@ T = {
         "search": "Search nodes, skills, races, maps…", "tree": "Passive Tree", "sim": "Build Simulator", "db": "Database", "world": "World",
         "classes": "Classes", "asc": "Ascendancy", "races": "Races", "skills": "Skills", "stats": "Stats & Formulas",
         "maps": "Maps & Monsters", "items": "Items & Shops", "quests": "Quests", "ach": "Achievements", "cards": "Hunt Cards",
-        "home": "Home", "about": "About",
+        "home": "Home", "about": "About", "new_h": "What's new", "all_h": "Every section",
+        "news": [("shops", "NPC shops with in-game verified prices, plus materials"), ("classes", "Verified class skills and Thai names"),
+                 ("stats", "Game-style stat tooltips"), ("bestiary", "Bestiary and world map"), ("questdb", "Quest database"),
+                 ("runes", "All runes"), ("guide", "Beginner game guide"), ("asctree", "Ascendancy tree"), ("levels", "EXP curve refit to captured data")],
         "hero_t": "The complete Pixel Empire companion",
         "hero_p": "Plan your passive tree exactly as it looks in game, look up classes, races, skills and maps, and simulate your stats. Every number is read from the live game.",
         "open_tree": "Open the Passive Tree", "browse": "Browse the database", "coverage": "How complete this wiki is",
@@ -88,6 +94,7 @@ T = {
                   ("items", "art-train", "Royal Market & items", "Robux and diamond prices, consumables and stones."), ("sim", "art-duel", "Build simulator", "Race, attributes and passive tree combined with the real game formulas.")],
     },
 }
+NEWS_DATE = "2026-11-28"
 NAV_DB = [("classes", "character"), ("asc", "passive-tree"), ("races", "race"), ("skills", "inventory"), ("stats", "character")]
 NAV_WORLD = [("maps", "world-map"), ("cards", "codex"), ("items", "inventory"), ("quests", "quests"), ("ach", "achievements")]
 PATH = {"home": "", "tree": "tree/", "sim": "sim/", "classes": "classes/", "asc": "ascendancy/", "races": "races/",
@@ -260,12 +267,23 @@ def page_home(lang):
                                   ("items", "inventory"), ("quests", "quests"), ("ach", "achievements"), ("sim", "party")])
     tiles = "".join(f'<a class="card tile{" big" if i in (0, 3) else " half" if i > 3 else ""}" href="{PATH[k]}"><img src="../assets/img/{art}{"" if i in (0, 3) else "-sm"}.webp" alt="" loading="lazy" width="768" height="432">'
                     f'<span class="t"><h3>{e(h)}</h3><p>{e(p)}</p></span></a>' for i, (k, art, h, p) in enumerate(t["tiles"]))
+    news = "".join(f'<li style="display:flex;gap:10px;align-items:center;min-width:0">{icon(ICON.get(k, "codex"), 1, 28)}<span style="min-width:0;overflow-wrap:anywhere">'
+                   f'<a href="{PATH[k]}"><b>{e(t[k])}</b></a> — {e(txt)}</span></li>' for k, txt in t["news"] if k in PATH)
+    groups = [(t["tree"] + " & " + t["sim"], [("tree", "passive-tree"), ("sim", "party"), ("about", "codex")]), (t["db"], NAV_DB), (t["world"], NAV_WORLD)]
+    directory = "".join(
+        f'<h3 style="margin:18px 0 10px">{e(g)}</h3><div class="grid sm">' + "".join(
+            f'<a class="card" href="{PATH[k]}" style="display:flex;align-items:center;gap:10px;padding:10px 12px;min-width:0">{icon(ic, 1, 40)}'
+            f'<span style="min-width:0;overflow-wrap:anywhere"><b>{e(t[k])}</b><small style="display:block;color:var(--muted);font-size:12px">{e(DESC_SUB[lang].get(k, ""))}</small></span></a>'
+            for k, ic in items if k in PATH) + "</div>" for g, items in groups)
     body = f"""<section class="hero"><img class="hero-art" src="../assets/img/art-siege.webp" alt="Pixel Empire key art: heroes defend a castle gate" width="768" height="432" fetchpriority="high">
 <div class="wrap"><div class="win"><h1>{e(t['hero_t'])}</h1><p>{e(t['hero_p'])}</p>
 <div class="cta"><a class="btn" href="tree/">{icon('passive-tree', 1, 26)}{e(t['open_tree'])}</a><button class="btn dark" type="button" data-open-search>🔍 {e(t['browse'])}</button></div></div>
 <aside class="ledger win" aria-label="{e(t['coverage'])}"><h3>{e(t['coverage'])}</h3><ol>{ledger}</ol></aside></div></section>
 <div class="wrap"><nav class="strip" aria-label="Sections">{strip}</nav>
 <section class="tiles">{tiles}</section>
+<section class="section" id="whats-new" aria-labelledby="wn-h"><h2 id="wn-h">{icon('quests', 1, 32)}{e(t['new_h'])} <span class="tag gold"><time datetime="{NEWS_DATE}">{NEWS_DATE}</time></span></h2>
+<div class="win" style="padding:14px 16px"><ul style="list-style:none;margin:0;padding:0;display:grid;gap:8px">{news}</ul></div></section>
+<section class="section" id="all-sections" aria-labelledby="as-h"><h2 id="as-h">{icon('codex', 1, 32)}{e(t['all_h'])}</h2>{directory}</section>
 <section class="section" id="recent" hidden><h2>{'ดูล่าสุด' if lang == 'th' else 'Recently viewed'}</h2><div class="grid sm"></div></section></div>"""
     ld = [{"@context": "https://schema.org", "@type": "VideoGame", "name": "Pixel Empire", "gamePlatform": "Roblox", "genre": ["Action RPG", "MMO"],
            "publisher": "3014Dev", "url": "https://www.roblox.com/games/97666777883832", "image": f"{BASE}/assets/img/art-siege.webp"}]
