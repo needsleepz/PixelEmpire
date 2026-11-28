@@ -83,3 +83,8 @@ Bosses roam near map waystones: Mirewood Bog: Sszarak the Lizard King, Rotheart 
 
 ## EXP rates measured (party Warrior+Mage, Lv22-25)
 Elderwood Deep near waystone: ~26-28k EXP/min each (109 s sample). Mirewood Bog waystone: 22.8k (Warrior) / 34.3k (Mage) EXP/min (48 s sample) but frequent deaths. Whisperwood at Lv17+: +6..+30 per kill (not worth).
+
+## Mirewood Bog boss: The Mire Hydra (verified 2026-11-28)
+World alert 'A BOSS IS ON THIS MAP: The Mire Hydra (Drowned Grove)'. Lv29 boss; marks red ground zones (AoE) and chases. A Lv27 Warrior (2,603 HP, Magic chest) + Lv27 Mage took it only from 95% to 92% before running out of MP/HP; the Warrior died. Dying drops your unsecured gold ('Lost N unsecured gold') - bank loot with a pillar/scroll often. Respawn is the last waystone you touched (touch each map's pillar on arrival).
+Mirewood Bog normal packs at Lv26-27 party: +500-580 EXP per pull (vs +40-150 in Elderwood Deep).
+Town Portal Scroll (X) did not start while being hit; walk to a pillar instead.
