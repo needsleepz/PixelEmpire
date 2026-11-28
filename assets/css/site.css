@@ -276,3 +276,8 @@ tr:hover td { background: #ecbc4c12; }
 /* numbers: tabular Montserrat (the pixel face misreads digits) */
 .ledger b, .points b, .sum li b, .key, .mpcd, kbd, .badge, .tree-search output { font-family: 'Montserrat', sans-serif; font-weight: 800; font-variant-numeric: tabular-nums; }
 .tile.half { grid-column: span 6; }
+
+.wrap.page { padding-top: 22px; padding-bottom: 60px; }
+.ent .portrait img { width: 92%; }
+.skill .hd img { flex: none; image-rendering: pixelated; }
+
