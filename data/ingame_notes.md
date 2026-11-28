@@ -96,3 +96,7 @@ Party Warrior+Mage Lv29-33 in south Mirewood (Rotwood Hollow): +1,000 to +4,300 
 Trial of Ascension (Main Story, requires Lv33): defeat 150 monsters of Lv28+, then bring an Ascension Sigil and 40 in your main stat to your Job Master. Ascension Sigil: dropped by bosses of Lv25+, about 50% per boss kill; keep it in your bag.
 Job Master side quests: Seeds of Power (Lv10, learn 3 passive nodes), Seasoned Adventurer (Lv15, reach Lv20; 3,000 gold + item + 5 potions), Veteran of Eldoria (Lv25, reach Lv30), Hero of the Realm (Lv40). Passive points: 6 by Lv35, next point at Lv40.
 Passive tree first Warrior-side nodes (bottom-left of Origin): +10 Max HP -> STR Gate (+10 STR) -> +5 STR -> +2% Max HP; branch +12 Max HP -> +4% Damage. Re-skill costs 50,000 gold per node (or an Orb of Regret).
+
+Thai client names (verified): Trial of Ascension = "บททดสอบแห่งการตื่นรู้"; Seasoned Adventurer = "นักผจญภัยผู้ช่ำชอง"; Seeds of Power = "เมล็ดพันธุ์แห่งพลัง"; The Job Trial = "บททดสอบอาชีพ"; Mage Master = "อาจารย์จอมเวท"; passive tree Origin = "จุดกำเนิด"; INT Gate = "ประตู INT"; Ascendancy tab = "สายตื่นรู้"; Guild Hall = "กิลด์นักผจญภัย".
+Rune cards: "Choose a rune card" offers 3 Common cards e.g. Bulwark (Boon: +15% armor, +4% all resist), Boomerang Axe (Rune weapon: 125% damage every 2.2s), Vitality (Boon: +12% max HP). Unpicked cards auto-pick after a few seconds.
+Dunes of Khar is reached from the Eldoria east gate; Lv23-31 mobs count for the Trial of Ascension (Lv28+). Drops: Sunstone, Mummy Linen (Dunes zone gear), Iron Scrap.
