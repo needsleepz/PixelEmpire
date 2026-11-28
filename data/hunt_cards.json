@@ -1,0 +1,14 @@
+{
+ "note": "While hunting in a field map you are offered three rune cards whenever your Hunt level goes up; pick one (or turn on Auto pick). Cards and Hunt level are lost when you return to town or fall. The game lists 33 hunt cards; values shown are what each card gave at Lv 1 when it was offered.",
+ "cards": [
+  {"name": "Vitality", "type": "Boon", "effects": {"Common": "+12% max HP", "Rare": "+17% max HP"}},
+  {"name": "Expanse", "type": "Boon", "effects": {"Common": "+20% skill area"}},
+  {"name": "Magnet", "type": "Boon", "effects": {"Common": "+40% pickup radius"}},
+  {"name": "Haste", "type": "Boon", "effects": {"Common": "+12% attack speed"}},
+  {"name": "Swiftness", "type": "Boon", "effects": {"Epic": "+16% move speed"}},
+  {"name": "Vampirism", "type": "Boon", "effects": {"Rare": "+2.1% lifesteal"}},
+  {"name": "Multishot", "type": "Boon", "effects": {"Rare": "+1 projectile", "Epic": "+1 projectile"}},
+  {"name": "Fast Learner", "type": "Class card", "effects": {"Common": "+20% experience", "Epic": "+36% experience"}},
+  {"name": "Arc Ring", "type": "Rune weapon", "effects": {"Rare": "168% damage every 3.1s"}}
+ ]
+}
