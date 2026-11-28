@@ -8,20 +8,9 @@
    "name": "Mana Aegis",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "When your own magic hit crits a monster (Spellshot hits count), 10%",
-    "chance to gain a barrier equal to that hit's damager up to 60% of",
-    "max HP. Pet and summon hits don't count."
+    "Mechanic: When your own magic hit crits a monster (Spellshot hits count), 10% chance to gain a barrier equal to that hit's damage, up to 60% of max HP. Pet and summon hits don't count."
    ],
-   "src": "tB/00001.png",
-   "check": [
-    "Mana Aegis",
-    "• Mechanic",
-    "When your own magic hit crits a monster (Spellshot hits count), 70%",
-    "chance to gain a barrier equal to that hit's damage, up to 60% of",
-    "max HP. Pet and summon hits dont count.",
-    "Must connect to a learned node"
-   ]
+   "src": "tB/00001.png"
   },
   {
    "id": 1,
@@ -189,15 +178,10 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "(4 +4% Lightning Damagc"
+    "+4% Lightning Damage"
    ],
    "desc": [],
-   "src": "tA/00009.png",
-   "check": [
-    "Passive",
-    "+4% Lightning Damage",
-    "Must connect to a learned I"
-   ]
+   "src": "tA/00009.png"
   },
   {
    "id": 15,
@@ -363,7 +347,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "Pet HP"
+    "+4% Pet HP"
    ],
    "desc": [],
    "src": "tA/00025.png"
@@ -644,16 +628,9 @@
    "name": "Hunter's Mark",
    "stats": [],
    "desc": [
-    "Every 5th hit marks the target: it takes 15% more damage from",
-    "everyone for 4s."
+    "Every 5th hit marks the target: it takes 15% more damage from everyone for 4s."
    ],
-   "src": "t0/00003.png",
-   "check": [
-    "Hunter's Mark",
-    "Every 5th hit marks the target: it takes 75% more damage from",
-    "everyone for 4s.",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00003.png"
   },
   {
    "id": 52,
@@ -688,7 +665,7 @@
    "name": "Elemental Mind",
    "stats": [
     "+10% Damage",
-    "Skill Area"
+    "+5% Skill Area"
    ],
    "desc": [],
    "src": "t0/00244.png"
@@ -737,7 +714,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "Pet HP"
+    "+4% Pet HP"
    ],
    "desc": [],
    "src": "t0/00242.png"
@@ -894,7 +871,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "Pet HP"
+    "+4% Pet HP"
    ],
    "desc": [],
    "src": "t0/00021.png"
@@ -948,14 +925,7 @@
    "desc": [
     "+1 active pet. Pets deal 10% more damage."
    ],
-   "src": "t0/00024.png",
-   "check": [
-    "Pack Leader",
-    "+1 Active Pets",
-    "+10% Pet Damage",
-    "+7 active pet. Pets deal 70% more damage.",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00024.png"
   },
   {
    "id": 76,
@@ -964,7 +934,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "Pet HP"
+    "+4% Pet HP"
    ],
    "desc": [],
    "src": "t0/00022.png"
@@ -1064,16 +1034,9 @@
    "name": "Elemental Overload",
    "stats": [],
    "desc": [
-    "crits grant +40% elemental damage for 45. crit damage fixed at",
-    "150%."
+    "Crits grant +40% elemental damage for 4s. Crit damage fixed at 150%."
    ],
-   "src": "t0/00032.png",
-   "check": [
-    "Elemental Overload",
-    "crits grant +40% elemental damage for 4s. crit damage fixed at",
-    "750%.",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00032.png"
   },
   {
    "id": 85,
@@ -1120,7 +1083,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "Pet HP"
+    "+4% Pet HP"
    ],
    "desc": [],
    "src": "t0/00028.png"
@@ -1146,7 +1109,7 @@
    "name": "Blade Arcanist",
    "stats": [
     "+10% Damage",
-    "Max HP"
+    "+5% Max HP"
    ],
    "desc": [],
    "src": "t0/00034.png"
@@ -1218,7 +1181,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "Pet HP"
+    "+4% Pet HP"
    ],
    "desc": [],
    "src": "t0/00043.png"
@@ -1255,16 +1218,9 @@
    "name": "Battle Trance",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Each skill cast grants +15% attack speed for3s (up to 3 stacks)."
+    "Mechanic: Each skill cast grants +15% attack speed for 3s (up to 3 stacks)."
    ],
-   "src": "t0/00254.png",
-   "check": [
-    "Battle Trance",
-    "• Mechanic",
-    "Each skill cast grants +75% attack speed for 3s (up to 3 stacks).",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00254.png"
   },
   {
    "id": 100,
@@ -1274,18 +1230,9 @@
    "name": "Mana Surge",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Every 100 MP you spend fires a homing arcane bolt for 150%",
-    "damage."
+    "Mechanic: Every 100 MP you spend fires a homing arcane bolt for 150% damage."
    ],
-   "src": "t0/00038.png",
-   "check": [
-    "Mana Surge",
-    "• Mechanic",
-    "Every 700 MP you spend fires a homing arcane bolt for 750%",
-    "damage.",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00038.png"
   },
   {
    "id": 101,
@@ -1320,14 +1267,13 @@
    "kind": "master",
    "name": "Assassin",
    "stats": [
-    "adow Damage",
-    "ical Damage",
-    "Chance"
+    "+?% Shadow Damage",
+    "+?% Critical Damage",
+    "+?% Crit Chance"
    ],
-   "desc": [
-    "ect to a learned node"
-   ],
-   "src": "t0/00046.png"
+   "desc": [],
+   "src": "t0/00046.png",
+   "note": "partially captured"
   },
   {
    "id": 104,
@@ -1398,18 +1344,9 @@
    "name": "Crit Ward",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Every 5 crits grant a barrier worth 5% of max HP (stacks to 20%,",
-    "lasts Bs)."
+    "Mechanic: Every 5 crits grant a barrier worth 5% of max HP (stacks to 20%, lasts 8s)."
    ],
-   "src": "t0/00041.png",
-   "check": [
-    "Crit Ward",
-    "• Mechanic",
-    "Every 5 crits grant a barrier worth 5% of max HP (stacks to 20%,",
-    "lasts 8s).",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00041.png"
   },
   {
    "id": 110,
@@ -1419,16 +1356,9 @@
    "name": "Arcane Echo",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "15% chance for a skill to cast a second time at 50% damage."
+    "Mechanic: 15% chance for a skill to cast a second time at 50% damage."
    ],
-   "src": "t0/00039.png",
-   "check": [
-    "Arcane Echo",
-    "• Mechanic",
-    "75% chance for a skill to cast a second time at 50% damage.",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00039.png"
   },
   {
    "id": 111,
@@ -1450,18 +1380,9 @@
    "name": "Shadow Legion",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "crits have a 20% chance to call a shadow clone of you with 35% of",
-    "your power and HP for IOS (up to 25 clones)."
+    "Mechanic: Crits have a 20% chance to call a shadow clone of you with 35% of your power and HP for 10s (up to 25 clones)."
    ],
-   "src": "tD/00001.png",
-   "check": [
-    "Shadow Legion",
-    "• Mechanic",
-    "Crits have a 20% chance to call a shadow clone of you with 35% of",
-    "your power and HP for 70s (up to 25 clones).",
-    "Must connect to a learned node"
-   ]
+   "src": "tD/00001.png"
   },
   {
    "id": 113,
@@ -1484,16 +1405,10 @@
    "name": "Paradox Engine",
    "stats": [
     "+10% Max MP",
-    "CD Reduction"
+    "+2% CD Reduction"
    ],
    "desc": [],
-   "src": "rG/00043.png",
-   "check": [
-    "Paradox Engine",
-    "+10% Max MP",
-    "+2% CD Reduction",
-    "Must connect to a learned nod"
-   ]
+   "src": "rG/00043.png"
   },
   {
    "id": 115,
@@ -1567,7 +1482,7 @@
    "stats": [
     "+10% Skill Area",
     "+12% Damage",
-    "CD Reduction"
+    "+3% CD Reduction"
    ],
    "desc": [],
    "src": "t0/00057.png"
@@ -1631,16 +1546,9 @@
    "name": "Time Slip",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Every hit has a 1% chance to cut your skill cooldowns by Is."
+    "Mechanic: Every hit has a 1% chance to cut your skill cooldowns by 1s."
    ],
-   "src": "rG/00003.png",
-   "check": [
-    "Time Slip",
-    "• Mechanic",
-    "Every hit has a 7% chance to cut your skill cooldowns by Is.",
-    "Must connect to a learned node"
-   ]
+   "src": "rG/00003.png"
   },
   {
    "id": 126,
@@ -1650,18 +1558,9 @@
    "name": "Venom Fang",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Hits have a 5% chance to poison: 10% of the hit's damage every",
-    "second for 5st stacking up to 5 times."
+    "Mechanic: Hits have a 5% chance to poison: 10% of the hit's damage every second for 5s, stacking up to 5 times."
    ],
-   "src": "t0/00053.png",
-   "check": [
-    "Venom Fang",
-    "• Mechanic",
-    "Hits have a 5% chance to poison: 70% of the hit's damage every",
-    "second for 5s, stacking up to 5 times.",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00053.png"
   },
   {
    "id": 127,
@@ -1793,18 +1692,9 @@
    "name": "Venom Fang",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Hits have a 5% chance to poison: 10% of the hit's damage every",
-    "second for 5st stacking up to 5 times."
+    "Mechanic: Hits have a 5% chance to poison: 10% of the hit's damage every second for 5s, stacking up to 5 times."
    ],
-   "src": "rG/00065.png",
-   "check": [
-    "Venom Fang",
-    "• Mechanic",
-    "Hits have a 5% chance to poison: 70% of the hit's damage every",
-    "second for 5s, stacking up to 5 times.",
-    "Must connect to a learned node"
-   ]
+   "src": "rG/00065.png"
   },
   {
    "id": 138,
@@ -1898,7 +1788,7 @@
    "kind": "notable",
    "name": "Mana Font",
    "stats": [
-    "CD Reduction",
+    "+2% CD Reduction",
     "+20% Max MP"
    ],
    "desc": [],
@@ -2130,16 +2020,9 @@
    "name": "Shadow Veil",
    "stats": [],
    "desc": [
-    "Each kill cuts every skill cooldown by Is and grants +30% move",
-    "speed for 25."
+    "Each kill cuts every skill cooldown by 1s and grants +30% move speed for 2s."
    ],
-   "src": "t0/00071.png",
-   "check": [
-    "Shadow Veil",
-    "Each kill cuts every skill cooldown by 7s and grants +30% move",
-    "speed for 2s.",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00071.png"
   },
   {
    "id": 165,
@@ -2199,7 +2082,7 @@
    "name": "Temporal Shield",
    "stats": [
     "+3% All Resistances",
-    "Max HP"
+    "+8% Max HP"
    ],
    "desc": [],
    "src": "rG/00011.png"
@@ -2212,7 +2095,7 @@
    "name": "Master of Time",
    "stats": [
     "+10% Damage",
-    "CD Reduction",
+    "+3% CD Reduction",
     "+6% Move Speed"
    ],
    "desc": [],
@@ -2458,18 +2341,9 @@
    "name": "Sweeping Edge",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Cleave deals 15% more of the damage (50% in total) and reaches",
-    "wider."
+    "Mechanic: Cleave deals 15% more of the damage (50% in total) and reaches 50% wider."
    ],
-   "src": "t0/00104.png",
-   "check": [
-    "Sweeping Edge",
-    "• Mechanic",
-    "Cleave deals 75% more of the damage (50% in total) and reaches",
-    "50% wider.",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00104.png"
   },
   {
    "id": 191,
@@ -2479,16 +2353,9 @@
    "name": "Chain Shot",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Projectiles chain to 1 more enemy for 70% damage."
+    "Mechanic: Projectiles chain to 1 more enemy for 70% damage."
    ],
-   "src": "tA/00088.png",
-   "check": [
-    "Chain Shot",
-    "• Mechanic",
-    "Projectiles chain to 7 more enemy for 70% damage.",
-    "Must connect to a learned node"
-   ]
+   "src": "tA/00088.png"
   },
   {
    "id": 192,
@@ -2746,17 +2613,9 @@
     "+50% Mana Cost"
    ],
    "desc": [
-    "Cooldowns 20% shorter (cap +10%). skills cost 50% more MI"
+    "Cooldowns 20% shorter (cap +10%). Skills cost 50% more MP."
    ],
-   "src": "rG/00015.png",
-   "check": [
-    "Chrono Lock",
-    "+10% Cooldown Cap",
-    "+20% CD Reduction",
-    "+50% Mana Cost",
-    "Cooldowns 20% shorter (cap +70%). Skills cost 50% more MI",
-    "Must connect to a learned node"
-   ]
+   "src": "rG/00015.png"
   },
   {
    "id": 213,
@@ -2960,20 +2819,13 @@
    "kind": "keystone",
    "name": "Soul Siphon",
    "stats": [
-    "+50/0 Max MP"
+    "+5% Max MP"
    ],
    "desc": [
-    "• Mechanic",
-    "Every kill restores 2% of max MP and 1!"
+    "Mechanic: Every kill restores 2% of max MP and 1…"
    ],
    "src": "rG/00023.png",
-   "check": [
-    "Soul Siphon",
-    "• Mechanic",
-    "Max MP",
-    "Every kill restores 2% of max MP and 7S",
-    "Must connect to a learned node"
-   ]
+   "note": "text cut off"
   },
   {
    "id": 230,
@@ -3101,13 +2953,13 @@
    "kind": "keystone",
    "name": "Void Feast",
    "stats": [
-    "+10% Shadow Dal"
+    "+10% Shadow Damage"
    ],
    "desc": [
-    "• Mechanic",
-    "Every kill restores 4"
+    "Mechanic: Every kill restores 4…"
    ],
-   "src": "rG/00018.png"
+   "src": "rG/00018.png",
+   "note": "text cut off"
   },
   {
    "id": 241,
@@ -3188,7 +3040,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "Max HP"
+    "+2% Max HP"
    ],
    "desc": [],
    "src": "t0/00142.png"
@@ -3219,16 +3071,9 @@
     "-30% Potion Effect"
    ],
    "desc": [
-    "skills cost HP instead of MP. +15% damage. Potions heal 30% less."
+    "Skills cost HP instead of MP. +15% damage. Potions heal 30% less."
    ],
-   "src": "t0/00138.png",
-   "check": [
-    "Blood Pact",
-    "+15% Damage",
-    "-30% Potion Effect",
-    "Skills cost HP instead of MP. +75% damage. Potions heal 30% less.",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00138.png"
   },
   {
    "id": 250,
@@ -3436,18 +3281,9 @@
    "name": "Retaliation",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "When hitt 25% chance to counter-strike nearby enemies for 80%",
-    "damage (Is cooldown)."
+    "Mechanic: When hit, 25% chance to counter-strike nearby enemies for 80% damage (1s cooldown)."
    ],
-   "src": "t0/00162.png",
-   "check": [
-    "Retaliation",
-    "• Mechanic",
-    "When hit, 25% chance to counter-strike nearby enemies for 80%",
-    "damage (7s cooldown).",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00162.png"
   },
   {
    "id": 267,
@@ -3531,7 +3367,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "Max HP"
+    "+2% Max HP"
    ],
    "desc": [],
    "src": "t0/00158.png"
@@ -3664,12 +3500,10 @@
    "name": "Avengin",
    "stats": [],
    "desc": [
-    "• Mechani",
-    "When one",
-    "rushes at",
-    "Must conn"
+    "Mechanic: When one … rushes at … HP."
    ],
-   "src": "rG/00075.png"
+   "src": "rG/00075.png",
+   "note": "text cut off"
   },
   {
    "id": 285,
@@ -3702,7 +3536,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "Pet HP"
+    "+5% Pet HP"
    ],
    "desc": [],
    "src": "rG/00074.png"
@@ -3973,7 +3807,7 @@
    "name": "Bloodlust",
    "stats": [
     "+1.5% Lifesteal",
-    "Max HP"
+    "+5% Max HP"
    ],
    "desc": [],
    "src": "t0/00173.png"
@@ -4123,18 +3957,9 @@
    "name": "Vengeful Spirits",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Each kill frees a spirit that hunts the nearest enemy for 100% Holy",
-    "damage."
+    "Mechanic: Each kill frees a spirit that hunts the nearest enemy for 100% Holy damage."
    ],
-   "src": "t0/00313.png",
-   "check": [
-    "Vengeful Spirits",
-    "• Mechanic",
-    "Each kill frees a spirit that hunts the nearest enemy for 700% Holy",
-    "damage.",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00313.png"
   },
   {
    "id": 322,
@@ -4204,16 +4029,9 @@
    "name": "Executioner's Rhythm",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Killing an enemy with a skill cuts that skill's cooldown by 25."
+    "Mechanic: Killing an enemy with a skill cuts that skill's cooldown by 2s."
    ],
-   "src": "tE/00005.png",
-   "check": [
-    "Executioner's Rhythm",
-    "• Mechanic",
-    "Killing an enemy with a skill cuts that skill's cooldown by 2s.",
-    "Must connect to a learned node"
-   ]
+   "src": "tE/00005.png"
   },
   {
    "id": 328,
@@ -4223,18 +4041,9 @@
    "name": "Combo Chain",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Casting a different skill within 4s of the last adds +10% damage (up",
-    "to 3 stacks)."
+    "Mechanic: Casting a different skill within 4s of the last adds +10% damage (up to 3 stacks)."
    ],
-   "src": "t0/00194.png",
-   "check": [
-    "Combo Chain",
-    "• Mechanic",
-    "Casting a different skill within 4s of the last adds +70% damage (up",
-    "to 3 stacks).",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00194.png"
   },
   {
    "id": 329,
@@ -4279,22 +4088,12 @@
    "kind": "keystone",
    "name": "Smiting Light",
    "stats": [
-    "Max HP"
+    "+4% Max HP"
    ],
    "desc": [
-    "• Mechanic",
-    "Hits have a 10% chance to call down a pillar of light for 120% Holy",
-    "damage."
+    "Mechanic: Hits have a 10% chance to call down a pillar of light for 120% Holy damage."
    ],
-   "src": "t0/00208.png",
-   "check": [
-    "Smiting Light",
-    "• Mechanic",
-    "Max HP",
-    "Hits have a 70% chance to call down a pillar of light for 720% Holy",
-    "damage.",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00208.png"
   },
   {
    "id": 333,
@@ -4329,7 +4128,7 @@
    "stats": [
     "+15% Healing",
     "+15% Pet Damage",
-    "Max HP"
+    "+6% Max HP"
    ],
    "desc": [],
    "src": "t0/00210.png"
@@ -4344,7 +4143,7 @@
     "+10% Armor",
     "+10% Tenacity (shorter CC)",
     "+12% Damage",
-    "Max HP"
+    "+8% Max HP"
    ],
    "desc": [],
    "src": "tE/00006.png"
@@ -4357,8 +4156,8 @@
    "name": "Iron Skin",
    "stats": [
     "+10% Tenacity (shorter CC)",
-    "+25% Arm or",
-    "Max HP"
+    "+25% Armor",
+    "+6% Max HP"
    ],
    "desc": [],
    "src": "tE/00004.png"
@@ -4422,7 +4221,7 @@
    "name": "Fiend Hide",
    "stats": [
     "+3% All Resistances",
-    "Max HP"
+    "+8% Max HP"
    ],
    "desc": [],
    "src": "t0/00213.png"
@@ -4435,18 +4234,9 @@
    "name": "Last Light",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Falling below 35% HP wraps you in a barrier worth 15% of max HP.",
-    "Once every 30s."
+    "Mechanic: Falling below 35% HP wraps you in a barrier worth 15% of max HP. Once every 30s."
    ],
-   "src": "t0/00209.png",
-   "check": [
-    "Last Light",
-    "• Mechanic",
-    "Falling below 35% HP wraps you in a barrier worth 75% of max HP.",
-    "Once every 30s.",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00209.png"
   },
   {
    "id": 344,
@@ -4468,18 +4258,9 @@
    "name": "Blood Frenzy",
    "stats": [],
    "desc": [
-    "• Mechanic",
-    "Every hit leeches 5% of its damage as HPt but each crit has a 10%",
-    "chance to cost you 5% of your HP."
+    "Mechanic: Every hit leeches 5% of its damage as HP, but each crit has a 10% chance to cost you 5% of your HP."
    ],
-   "src": "t0/00220.png",
-   "check": [
-    "Blood Frenzy",
-    "• Mechanic",
-    "Every hit leeches 5% of its damage as HP, but each crit has a 70%",
-    "chance to cost you 5% of your HP.",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00220.png"
   },
   {
    "id": 346,
@@ -4575,7 +4356,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "Pet HP"
+    "+4% Pet HP"
    ],
    "desc": [],
    "src": "rG/00073.png"
@@ -4651,11 +4432,10 @@
    "name": "HP: your hits heal 4% of the damage dealt and deal 20%",
    "stats": [],
    "desc": [
-    "am age.",
-    "»nnect to a learned node",
-    "Orb"
+    "…0% HP: your hits heal 4% of the damage dealt and deal 20% … damage."
    ],
-   "src": "t0/00224.png"
+   "src": "t0/00224.png",
+   "note": "name and start cut off (…Feast)"
   },
   {
    "id": 360,
@@ -4688,11 +4468,9 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "Pet DC"
+    "+4% Pet Damage"
    ],
-   "desc": [
-    "Must connec"
-   ],
+   "desc": [],
    "src": "rE/00005.png"
   },
   {
@@ -4781,15 +4559,9 @@
     "-10% Move Speed"
    ],
    "desc": [
-    "Immune to stunt slow and knockback. -10% move speed"
+    "Immune to stun, slow and knockback. -10% move speed."
    ],
-   "src": "t0/00235.png",
-   "check": [
-    "Unbreakable",
-    "-10% Move Speed",
-    "Immune to stun, slow and knockback. -70% move speed.",
-    "Must connect to a learned node"
-   ]
+   "src": "t0/00235.png"
   },
   {
    "id": 370,
@@ -4810,7 +4582,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "Pet HP"
+    "+4% Pet HP"
    ],
    "desc": [],
    "src": "t0/00241.png"
@@ -4942,15 +4714,10 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "Shadow D."
+    "+4% Shadow Damage"
    ],
    "desc": [],
-   "src": "rE/00007.png",
-   "check": [
-    "Passive",
-    "+4% Shadow D",
-    "Must connect to"
-   ]
+   "src": "rE/00007.png"
   },
   {
    "id": 383,
@@ -4971,17 +4738,10 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "+40/0 Pet H"
+    "+4% Pet HP"
    ],
-   "desc": [
-    "Must conne"
-   ],
-   "src": "rE/00008.png",
-   "check": [
-    "Passive",
-    "Pet H",
-    "Must conne"
-   ]
+   "desc": [],
+   "src": "rE/00008.png"
   },
   {
    "id": 385,
@@ -5051,16 +4811,11 @@
    "kind": "notable",
    "name": "Deathl",
    "stats": [
-    "+18% Pe"
+    "+18% Pet ?"
    ],
-   "desc": [
-    "Must con"
-   ],
+   "desc": [],
    "src": "rE/00009.png",
-   "check": [
-    "Death's",
-    "Must con"
-   ]
+   "note": "name cut off (Death's …)"
   },
   {
    "id": 391,
@@ -5117,7 +4872,7 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "Pet HP"
+    "+4% Pet HP"
    ],
    "desc": [],
    "src": "rE/00010.png"
@@ -5204,8 +4959,8 @@
    "kind": "notable",
    "name": "Oathkeeper",
    "stats": [
-    "+15% Arm or",
-    "Max HP",
+    "+15% Armor",
+    "+5% Max HP",
     "+8% Healing"
    ],
    "desc": [],
@@ -5256,16 +5011,11 @@
    "y": 8.535,
    "kind": "master",
    "name": "Passiv",
-   "stats": [],
-   "desc": [
-    "Must con"
+   "stats": [
+    "+4% Pet ?"
    ],
-   "src": "rE/00022.png",
-   "check": [
-    "Passiv",
-    "+40/0 pet",
-    "Must con"
-   ]
+   "desc": [],
+   "src": "rE/00022.png"
   },
   {
    "id": 407,
@@ -5288,7 +5038,7 @@
    "name": "Corpse Feast",
    "stats": [
     "+8 HP on Kill",
-    "Pet Dama"
+    "+8% Pet Damage"
    ],
    "desc": [],
    "src": "rE/00021.png"
@@ -5433,16 +5183,10 @@
    "kind": "master",
    "name": "Passi",
    "stats": [
-    "*40/0 p"
+    "+4% Pet ?"
    ],
-   "desc": [
-    "Must cc"
-   ],
-   "src": "rE/00023.png",
-   "check": [
-    "Passi",
-    "Must cc"
-   ]
+   "desc": [],
+   "src": "rE/00023.png"
   },
   {
    "id": 421,
@@ -5463,15 +5207,10 @@
    "kind": "small",
    "name": "Passive",
    "stats": [
-    "Pet Dame"
+    "+4% Pet Damage"
    ],
    "desc": [],
-   "src": "rE/00024.png",
-   "check": [
-    "Passive",
-    "+4% Pet Dame",
-    "Must connect to"
-   ]
+   "src": "rE/00024.png"
   },
   {
    "id": 423,
@@ -5556,7 +5295,7 @@
    "name": "Lich Ward",
    "stats": [
     "+3% All Resistances",
-    "Max HP"
+    "+8% Max HP"
    ],
    "desc": [],
    "src": "tF/00006.png"
@@ -5641,7 +5380,7 @@
    "name": "Templar's Resolve",
    "stats": [
     "+10% Tenacity (shorter CC)",
-    "Max HP"
+    "+8% Max HP"
    ],
    "desc": [],
    "src": "tE/00105.png"
@@ -5965,7 +5704,7 @@
    "name": "Sanctum",
    "stats": [
     "+3% All Resistances",
-    "Max HP"
+    "+6% Max HP"
    ],
    "desc": [],
    "src": "tE/00131.png"
@@ -5991,7 +5730,7 @@
    "stats": [
     "+25% Healing",
     "+4% All Resistances",
-    "Max HP"
+    "+8% Max HP"
    ],
    "desc": [],
    "src": "tE/00140.png"

@@ -1,0 +1,530 @@
+{
+ "@-6.01,-17.37": {
+  "stats": [],
+  "desc": [
+   "Mechanic: When your own magic hit crits a monster (Spellshot hits count), 10% chance to gain a barrier equal to that hit's damage, up to 60% of max HP. Pet and summon hits don't count."
+  ],
+  "name": "Mana Aegis"
+ },
+ "@0.01,-11.21": {
+  "stats": [
+   "+4% Lightning Damage"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-6.43,-9.88": {
+  "stats": [
+   "+4% Pet HP"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-10.40,-8.37": {
+  "stats": [],
+  "desc": [
+   "Every 5th hit marks the target: it takes 15% more damage from everyone for 4s."
+  ],
+  "name": "Hunter's Mark"
+ },
+ "@2.48,-8.22": {
+  "stats": [
+   "+10% Damage",
+   "+5% Skill Area"
+  ],
+  "desc": [],
+  "name": "Elemental Mind"
+ },
+ "@-9.11,-7.82": {
+  "stats": [
+   "+4% Pet HP"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-6.08,-6.98": {
+  "stats": [
+   "+4% Pet HP"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-10.50,-6.78": {
+  "stats": [
+   "+1 Active Pets",
+   "+10% Pet Damage"
+  ],
+  "desc": [
+   "+1 active pet. Pets deal 10% more damage."
+  ],
+  "name": "Pack Leader"
+ },
+ "@-6.62,-6.58": {
+  "stats": [
+   "+4% Pet HP"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@0.84,-6.18": {
+  "stats": [],
+  "desc": [
+   "Crits grant +40% elemental damage for 4s. Crit damage fixed at 150%."
+  ],
+  "name": "Elemental Overload"
+ },
+ "@-7.82,-6.08": {
+  "stats": [
+   "+4% Pet HP"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@6.11,-6.08": {
+  "stats": [
+   "+10% Damage",
+   "+5% Max HP"
+  ],
+  "desc": [],
+  "name": "Blade Arcanist"
+ },
+ "@-5.63,-5.58": {
+  "stats": [
+   "+4% Pet HP"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-1.70,-5.54": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Each skill cast grants +15% attack speed for 3s (up to 3 stacks)."
+  ],
+  "name": "Battle Trance"
+ },
+ "@1.69,-5.54": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Every 100 MP you spend fires a homing arcane bolt for 150% damage."
+  ],
+  "name": "Mana Surge"
+ },
+ "@-9.90,-5.19": {
+  "stats": [
+   "+?% Shadow Damage",
+   "+?% Critical Damage",
+   "+?% Crit Chance"
+  ],
+  "desc": [],
+  "note": "partially captured",
+  "name": "Assassin"
+ },
+ "@-1.60,-4.99": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Every 5 crits grant a barrier worth 5% of max HP (stacks to 20%, lasts 8s)."
+  ],
+  "name": "Crit Ward"
+ },
+ "@1.54,-5.04": {
+  "stats": [],
+  "desc": [
+   "Mechanic: 15% chance for a skill to cast a second time at 50% damage."
+  ],
+  "name": "Arcane Echo"
+ },
+ "@-16.78,-4.75": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Crits have a 20% chance to call a shadow clone of you with 35% of your power and HP for 10s (up to 25 clones)."
+  ],
+  "name": "Shadow Legion"
+ },
+ "@11.74,-4.69": {
+  "stats": [
+   "+10% Max MP",
+   "+2% CD Reduction"
+  ],
+  "desc": [],
+  "name": "Paradox Engine"
+ },
+ "@4.52,-4.44": {
+  "stats": [
+   "+10% Skill Area",
+   "+12% Damage",
+   "+3% CD Reduction"
+  ],
+  "desc": [],
+  "name": "Archmage's Insight"
+ },
+ "@3.83,-4.24": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Every hit has a 1% chance to cut your skill cooldowns by 1s."
+  ],
+  "name": "Time Slip"
+ },
+ "@-4.18,-4.14": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Hits have a 5% chance to poison: 10% of the hit's damage every second for 5s, stacking up to 5 times."
+  ],
+  "name": "Venom Fang"
+ },
+ "@-3.80,-3.74": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Hits have a 5% chance to poison: 10% of the hit's damage every second for 5s, stacking up to 5 times."
+  ],
+  "name": "Venom Fang"
+ },
+ "@3.38,-3.25": {
+  "stats": [
+   "+2% CD Reduction",
+   "+20% Max MP"
+  ],
+  "desc": [],
+  "name": "Mana Font"
+ },
+ "@-13.14,-2.50": {
+  "stats": [],
+  "desc": [
+   "Each kill cuts every skill cooldown by 1s and grants +30% move speed for 2s."
+  ],
+  "name": "Shadow Veil"
+ },
+ "@12.43,-2.55": {
+  "stats": [
+   "+3% All Resistances",
+   "+8% Max HP"
+  ],
+  "desc": [],
+  "name": "Temporal Shield"
+ },
+ "@13.18,-2.50": {
+  "stats": [
+   "+10% Damage",
+   "+3% CD Reduction",
+   "+6% Move Speed"
+  ],
+  "desc": [],
+  "name": "Master of Time"
+ },
+ "@-14.28,-1.46": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Cleave deals 15% more of the damage (50% in total) and reaches 50% wider."
+  ],
+  "name": "Sweeping Edge"
+ },
+ "@-5.05,-1.53": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Projectiles chain to 1 more enemy for 70% damage."
+  ],
+  "name": "Chain Shot"
+ },
+ "@6.21,-0.81": {
+  "stats": [
+   "+10% Cooldown Cap",
+   "+20% CD Reduction",
+   "+50% Mana Cost"
+  ],
+  "desc": [
+   "Cooldowns 20% shorter (cap +10%). Skills cost 50% more MP."
+  ],
+  "name": "Chrono Lock"
+ },
+ "@4.27,0.04": {
+  "stats": [
+   "+5% Max MP"
+  ],
+  "desc": [
+   "Mechanic: Every kill restores 2% of max MP and 1…"
+  ],
+  "note": "text cut off",
+  "name": "Soul Siphon"
+ },
+ "@13.63,0.04": {
+  "stats": [
+   "+10% Shadow Damage"
+  ],
+  "desc": [
+   "Mechanic: Every kill restores 4…"
+  ],
+  "note": "text cut off",
+  "name": "Void Feast"
+ },
+ "@-2.94,0.93": {
+  "stats": [
+   "+2% Max HP"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-6.22,0.98": {
+  "stats": [
+   "+15% Damage",
+   "-30% Potion Effect"
+  ],
+  "desc": [
+   "Skills cost HP instead of MP. +15% damage. Potions heal 30% less."
+  ],
+  "name": "Blood Pact"
+ },
+ "@-5.08,1.63": {
+  "stats": [],
+  "desc": [
+   "Mechanic: When hit, 25% chance to counter-strike nearby enemies for 80% damage (1s cooldown)."
+  ],
+  "name": "Retaliation"
+ },
+ "@-1.75,1.78": {
+  "stats": [
+   "+2% Max HP"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@15.40,2.30": {
+  "stats": [],
+  "desc": [
+   "Mechanic: When one … rushes at … HP."
+  ],
+  "note": "text cut off",
+  "name": "Avengin"
+ },
+ "@14.54,2.48": {
+  "stats": [
+   "+5% Pet HP"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-10.35,3.22": {
+  "stats": [
+   "+1.5% Lifesteal",
+   "+5% Max HP"
+  ],
+  "desc": [],
+  "name": "Bloodlust"
+ },
+ "@3.78,3.87": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Each kill frees a spirit that hunts the nearest enemy for 100% Holy damage."
+  ],
+  "name": "Vengeful Spirits"
+ },
+ "@-4.11,4.12": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Killing an enemy with a skill cuts that skill's cooldown by 2s."
+  ],
+  "name": "Executioner's Rhythm"
+ },
+ "@4.22,4.07": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Casting a different skill within 4s of the last adds +10% damage (up to 3 stacks)."
+  ],
+  "name": "Combo Chain"
+ },
+ "@-0.01,4.32": {
+  "stats": [
+   "+4% Max HP"
+  ],
+  "desc": [
+   "Mechanic: Hits have a 10% chance to call down a pillar of light for 120% Holy damage."
+  ],
+  "name": "Smiting Light"
+ },
+ "@4.57,4.51": {
+  "stats": [
+   "+15% Healing",
+   "+15% Pet Damage",
+   "+6% Max HP"
+  ],
+  "desc": [],
+  "name": "Saint's Devotion"
+ },
+ "@-4.46,4.56": {
+  "stats": [
+   "+10% Armor",
+   "+10% Tenacity (shorter CC)",
+   "+12% Damage",
+   "+8% Max HP"
+  ],
+  "desc": [],
+  "name": "Warlord's Might"
+ },
+ "@-1.39,4.60": {
+  "stats": [
+   "+10% Tenacity (shorter CC)",
+   "+25% Armor",
+   "+6% Max HP"
+  ],
+  "desc": [],
+  "name": "Iron Skin"
+ },
+ "@11.74,4.81": {
+  "stats": [
+   "+3% All Resistances",
+   "+8% Max HP"
+  ],
+  "desc": [],
+  "name": "Fiend Hide"
+ },
+ "@1.54,4.96": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Falling below 35% HP wraps you in a barrier worth 15% of max HP. Once every 30s."
+  ],
+  "name": "Last Light"
+ },
+ "@-1.55,5.11": {
+  "stats": [],
+  "desc": [
+   "Mechanic: Every hit leeches 5% of its damage as HP, but each crit has a 10% chance to cost you 5% of your HP."
+  ],
+  "name": "Blood Frenzy"
+ },
+ "@6.39,5.42": {
+  "stats": [
+   "+4% Pet HP"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-10.40,5.76": {
+  "stats": [],
+  "desc": [
+   "…0% HP: your hits heal 4% of the damage dealt and deal 20% … damage."
+  ],
+  "note": "name and start cut off (…Feast)",
+  "name": "HP: your hits heal 4% of the damage dealt and deal 20%"
+ },
+ "@6.99,6.11": {
+  "stats": [
+   "+4% Pet Damage"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-0.90,6.26": {
+  "stats": [
+   "-10% Move Speed"
+  ],
+  "desc": [
+   "Immune to stun, slow and knockback. -10% move speed."
+  ],
+  "name": "Unbreakable"
+ },
+ "@9.25,6.31": {
+  "stats": [
+   "+4% Pet HP"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@6.08,7.07": {
+  "stats": [
+   "+4% Shadow Damage"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@7.12,7.15": {
+  "stats": [
+   "+4% Pet HP"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@7.60,7.67": {
+  "stats": [
+   "+18% Pet ?"
+  ],
+  "desc": [],
+  "note": "name cut off (Death's …)",
+  "name": "Deathl"
+ },
+ "@6.13,7.89": {
+  "stats": [
+   "+4% Pet HP"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@-2.52,8.32": {
+  "stats": [
+   "+15% Armor",
+   "+5% Max HP",
+   "+8% Healing"
+  ],
+  "desc": [],
+  "name": "Oathkeeper"
+ },
+ "@7.60,8.54": {
+  "stats": [
+   "+4% Pet ?"
+  ],
+  "desc": [],
+  "name": "Passiv"
+ },
+ "@6.21,8.62": {
+  "stats": [
+   "+8 HP on Kill",
+   "+8% Pet Damage"
+  ],
+  "desc": [],
+  "name": "Corpse Feast"
+ },
+ "@7.90,9.10": {
+  "stats": [
+   "+4% Pet ?"
+  ],
+  "desc": [],
+  "name": "Passi"
+ },
+ "@6.26,9.31": {
+  "stats": [
+   "+4% Pet Damage"
+  ],
+  "desc": [],
+  "name": "Passive"
+ },
+ "@8.13,9.74": {
+  "stats": [
+   "+3% All Resistances",
+   "+8% Max HP"
+  ],
+  "desc": [],
+  "name": "Lich Ward"
+ },
+ "@-3.12,10.35": {
+  "stats": [
+   "+10% Tenacity (shorter CC)",
+   "+8% Max HP"
+  ],
+  "desc": [],
+  "name": "Templar's Resolve"
+ },
+ "@2.58,12.42": {
+  "stats": [
+   "+3% All Resistances",
+   "+6% Max HP"
+  ],
+  "desc": [],
+  "name": "Sanctum"
+ },
+ "@2.54,13.20": {
+  "stats": [
+   "+25% Healing",
+   "+4% All Resistances",
+   "+8% Max HP"
+  ],
+  "desc": [],
+  "name": "Hand of the Divine"
+ }
+}

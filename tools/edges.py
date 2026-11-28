@@ -110,6 +110,22 @@ for a, b, s, d in cand:
     deg0[a] = deg0.get(a, 0) + 1
     deg0[b] = deg0.get(b, 0) + 1
     edges.append([a, b, s])
+# manual corrections from the review sheets (keyed by node position)
+try:
+    over = json.load(open("data/tree_overrides.json", encoding="utf-8"))
+except FileNotFoundError:
+    over = {}
+applied = 0
+for key, v in over.items():
+    ox, oy = (float(t) for t in key[1:].split(","))
+    n = min(nodes, key=lambda m: (m["x"] - ox) ** 2 + (m["y"] - oy) ** 2)
+    if math.hypot(n["x"] - ox, n["y"] - oy) < 0.15:
+        n["stats"], n["desc"] = v["stats"], v["desc"]
+        if v.get("note"):
+            n["note"] = v["note"]
+        n.pop("check", None)
+        applied += 1
+print("overrides applied:", applied)
 data["nodes"] = nodes
 data["edges"] = [[e[0], e[1]] for e in edges]
 json.dump(data, open("data/passive_tree.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
