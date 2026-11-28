@@ -173,7 +173,15 @@
     if (a === 'reset') commit(new Set([origin.id]));
     if (a === 'undo' && undo.length) { redo.push([...alloc]); alloc = new Set(undo.pop()); changed(); }
     if (a === 'redo' && redo.length) { undo.push([...alloc]); alloc = new Set(redo.pop()); changed(); }
-    if (a === 'share') { try { await navigator.clipboard.writeText(location.href); e.target.textContent = '✓'; setTimeout(() => (e.target.textContent = '🔗 ' + I18.share), 1400); } catch (_) { prompt('URL', location.href); } }
+    if (a === 'share') {
+      const b = e.target.closest('[data-a]');
+      try {
+        await navigator.clipboard.writeText(location.href);
+        if (!b.dataset.html) b.dataset.html = b.innerHTML;
+        b.innerHTML = '<svg class="pxi" viewBox="0 0 8 8" width="16" height="16" shape-rendering="crispEdges" aria-hidden="true"><path d="M7 1h1v1h-1zM6 2h2v1h-2zM0 3h1v1h-1zM5 3h2v1h-2zM0 4h2v1h-2zM4 4h2v1h-2zM1 5h4v1h-4zM2 6h2v1h-2z" fill="currentColor"/></svg>' + I18.share;
+        setTimeout(() => (b.innerHTML = b.dataset.html), 1400);
+      } catch (_) { prompt('URL', location.href); }
+    }
   });
   side.querySelector('[data-grip]').addEventListener('click', () => side.classList.toggle('open'));
   document.addEventListener('keydown', (e) => {

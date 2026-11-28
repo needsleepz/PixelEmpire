@@ -1,0 +1,1346 @@
+[
+ {
+  "map": "Glacier Pass",
+  "lv": [
+   56,
+   63
+  ],
+  "grid": {
+   "row": 0,
+   "col": 0
+  },
+  "monsters": [
+   "Rime Wisp",
+   "Frost Wyrmling",
+   "Snow Harpy",
+   "Glacial Golem",
+   "Crystal Crawler",
+   "Frost Elemental",
+   "Glacier Gryphon",
+   "Shardback Tortoise"
+  ],
+  "more_hidden": 4,
+  "mini_bosses": [
+   "Aurora Serpent"
+  ],
+  "bosses": [
+   {
+    "name": "Glacier Scythe Wyvern",
+    "color": "yellow"
+   },
+   {
+    "name": "Paperfold Crane Regent",
+    "color": "red"
+   },
+   {
+    "name": "Glacial Titan",
+    "color": "red"
+   },
+   {
+    "name": "Prismara the Crystal Queen",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/027.png",
+  "unofficial": true
+ },
+ {
+  "map": "Crown of Winter",
+  "lv": [
+   63,
+   70
+  ],
+  "grid": {
+   "row": 0,
+   "col": 1
+  },
+  "monsters": [
+   "Frost Revenant",
+   "Winter Knight",
+   "Blizzard Spirit",
+   "Frost Giant",
+   "Frost Lancer",
+   "Rime Mage",
+   "Bastion Crossbowman",
+   "Frost Owlbear"
+  ],
+  "more_hidden": 4,
+  "mini_bosses": [
+   "Frost Unicorn"
+  ],
+  "bosses": [
+   {
+    "name": "Lunessa Veil Deity",
+    "color": "yellow"
+   },
+   {
+    "name": "Winter Queen Isolde",
+    "color": "red"
+   },
+   {
+    "name": "Hrimnir the Frost Dragon",
+    "color": "red"
+   },
+   {
+    "name": "Frostmaw, Kraken of Mirror Lake",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/028.png",
+  "unofficial": true
+ },
+ {
+  "map": "Skyreach Spires",
+  "lv": [
+   66,
+   70
+  ],
+  "grid": {
+   "row": 0,
+   "col": 2
+  },
+  "monsters": [
+   "Storm Elemental",
+   "Sky Ray",
+   "Thunder Falcon",
+   "Spire Valkyrie",
+   "Seraph Acolyte",
+   "Ball Lightning",
+   "Storm Tengu",
+   "Halo Sentinel"
+  ],
+  "more_hidden": 5,
+  "mini_bosses": [
+   "Ophanim"
+  ],
+  "bosses": [
+   {
+    "name": "Gilded Griffin",
+    "color": "yellow"
+   },
+   {
+    "name": "Kaminari the Thunderbird",
+    "color": "red"
+   },
+   {
+    "name": "Seraphiel the Fallen Archon",
+    "color": "red"
+   },
+   {
+    "name": "Aquilon the Storm Gryphon",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/029.png",
+  "unofficial": true
+ },
+ {
+  "map": "Blightwood Wastes",
+  "lv": [
+   70,
+   78
+  ],
+  "grid": {
+   "row": 0,
+   "col": 3
+  },
+  "monsters": [
+   "Rotwalker",
+   "Plague Doctor",
+   "Blighted Boar",
+   "Spore Bloater",
+   "Blight Mantis",
+   "Withered Treant",
+   "Blightfly Swarm"
+  ],
+  "more_hidden": 0,
+  "mini_bosses": [
+   "Blightcrown Stag"
+  ],
+  "bosses": [
+   {
+    "name": "Fractal Mantis",
+    "color": "yellow"
+   },
+   {
+    "name": "Rotroot, the Blightheart",
+    "color": "red"
+   },
+   {
+    "name": "Plaguelord Malgrave",
+    "color": "red"
+   },
+   {
+    "name": "Jade Basilisk",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/030.png",
+  "unofficial": true
+ },
+ {
+  "map": "Bonebleach Barrens",
+  "lv": [
+   76,
+   84
+  ],
+  "grid": {
+   "row": 0,
+   "col": 4
+  },
+  "monsters": [
+   "Bone Jackal",
+   "Tar Horror",
+   "Fossil Behemoth",
+   "Bonecaller",
+   "Marrowworm",
+   "Bone Vulture",
+   "Bleached Scorpion",
+   "Bone Raider"
+  ],
+  "more_hidden": 0,
+  "mini_bosses": [
+   "Ivory Revenant"
+  ],
+  "bosses": [
+   {
+    "name": "Crimson Manticore",
+    "color": "yellow"
+   },
+   {
+    "name": "Ossithrax, the Sunbleached Wyrm",
+    "color": "red"
+   },
+   {
+    "name": "Gurgamoth, the Tar Maw",
+    "color": "red"
+   },
+   {
+    "name": "Ivory Yali",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/031.png",
+  "unofficial": true
+ },
+ {
+  "map": "Frostvale Hills",
+  "lv": [
+   48,
+   56
+  ],
+  "grid": {
+   "row": 1,
+   "col": 0
+  },
+  "monsters": [
+   "Snow Wolf",
+   "Frost Goblin",
+   "Ice Slime",
+   "Yeti Brute",
+   "Wicked Snowman",
+   "Frost Satyr",
+   "Ridge Ram",
+   "Avalanche Roller"
+  ],
+  "more_hidden": 4,
+  "mini_bosses": [
+   "Woolly Frost Rhino"
+  ],
+  "bosses": [
+   {
+    "name": "Starhorn Wolpertinger",
+    "color": "yellow"
+   },
+   {
+    "name": "Alpha Yeti",
+    "color": "red"
+   },
+   {
+    "name": "Frost Ogre Grumm",
+    "color": "red"
+   },
+   {
+    "name": "Old Tuskhorn the Mammoth",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/003.png",
+  "unofficial": true
+ },
+ {
+  "map": "Elderwood Deep",
+  "lv": [
+   10,
+   18
+  ],
+  "grid": {
+   "row": 1,
+   "col": 1
+  },
+  "monsters": [
+   "Shadow Wolf",
+   "Spore Shaman",
+   "Vine Strangler",
+   "Moss Golem",
+   "Hollow Spiderling",
+   "Moonfang Werewolf",
+   "Marsh Dragonfly",
+   "Thorn Mantis"
+  ],
+  "more_hidden": 4,
+  "mini_bosses": [
+   "Mossback Tortoise"
+  ],
+  "bosses": [
+   {
+    "name": "Jade Qilin",
+    "color": "yellow"
+   },
+   {
+    "name": "Venomweaver Matriarch",
+    "color": "red"
+   },
+   {
+    "name": "Thornheart Ancient",
+    "color": "red"
+   },
+   {
+    "name": "Mycelia the Spore Mother",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover/008.png",
+  "unofficial": true
+ },
+ {
+  "map": "Mirewood Bog",
+  "lv": [
+   18,
+   27
+  ],
+  "grid": {
+   "row": 1,
+   "col": 2
+  },
+  "monsters": [
+   "Bloat Toad",
+   "Lizardfolk Warrior",
+   "Lizardfolk Shaman",
+   "Bog Witch",
+   "Mire Leech",
+   "Blood Mosquito",
+   "Toxic Ooze",
+   "Marsh Wisp"
+  ],
+  "more_hidden": 5,
+  "mini_bosses": [
+   "Hydra Hatchling"
+  ],
+  "bosses": [
+   {
+    "name": "Octyra Abyss Oracle",
+    "color": "yellow"
+   },
+   {
+    "name": "The Mire Hydra",
+    "color": "red"
+   },
+   {
+    "name": "Sszarak the Lizard King",
+    "color": "red"
+   },
+   {
+    "name": "Rotheart, the Bog Mother",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover/009.png",
+  "unofficial": true
+ },
+ {
+  "map": "Sunscar Oasis",
+  "lv": [
+   15,
+   23
+  ],
+  "grid": {
+   "row": 1,
+   "col": 3
+  },
+  "monsters": [
+   "Sand Scarab",
+   "Cactus Fiend",
+   "Desert Bandit",
+   "Dune Lizard",
+   "Oasis Hermit Crab",
+   "Oasis Cobra",
+   "Bandit Sharpshooter",
+   "Catfolk Cutthroat"
+  ],
+  "more_hidden": 4,
+  "mini_bosses": [
+   "Oasis Djinn"
+  ],
+  "bosses": [
+   {
+    "name": "Carcoral Reef Shogun",
+    "color": "yellow"
+   },
+   {
+    "name": "Bandit Lord Kasim",
+    "color": "red"
+   },
+   {
+    "name": "Khepri the Golden Scarab",
+    "color": "red"
+   },
+   {
+    "name": "Zahra the Mirage Naga",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/006.png",
+  "unofficial": true
+ },
+ {
+  "map": "Shardglow Caverns",
+  "lv": [
+   82,
+   90
+  ],
+  "grid": {
+   "row": 1,
+   "col": 4
+  },
+  "monsters": [
+   "Shard Golem",
+   "Geode Crab",
+   "Prism Bat",
+   "Crystal Weaver",
+   "Lumenwisp",
+   "Hollow Miner",
+   "Shardback Centipede",
+   "Glimmer Jelly"
+  ],
+  "more_hidden": 0,
+  "mini_bosses": [
+   "Prismscale Basilisk"
+  ],
+  "bosses": [
+   {
+    "name": "Mobius Weaver",
+    "color": "yellow"
+   },
+   {
+    "name": "Kelvaros the Crystal-Mad",
+    "color": "red"
+   },
+   {
+    "name": "Geovore, the Crystal Wurm",
+    "color": "red"
+   },
+   {
+    "name": "Prism Interval Seraph",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/007.png",
+  "unofficial": true
+ },
+ {
+  "map": "Abyssal Rift",
+  "lv": [
+   52,
+   62
+  ],
+  "grid": {
+   "row": 2,
+   "col": 0
+  },
+  "monsters": [
+   "Void Gazer",
+   "Void Elemental",
+   "Abyssal Jelly",
+   "Rift Maw",
+   "Abyssal Mindreaver",
+   "Void Mantis",
+   "Rift Shard",
+   "Gibbering Mass"
+  ],
+  "more_hidden": 5,
+  "mini_bosses": [
+   "Nightmare Ray"
+  ],
+  "bosses": [
+   {
+    "name": "Tesseract Regent",
+    "color": "yellow"
+   },
+   {
+    "name": "Xal'thuun the All-Seeing",
+    "color": "red"
+   },
+   {
+    "name": "The Oblivion Colossus",
+    "color": "red"
+   },
+   {
+    "name": "Nyxara, Medusa of the Rift",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/008.png",
+  "unofficial": true
+ },
+ {
+  "map": "Whisperwood",
+  "lv": [
+   1,
+   10
+  ],
+  "grid": {
+   "row": 2,
+   "col": 1
+  },
+  "monsters": [
+   "Green Slime",
+   "Mushroom Imp",
+   "Forest Boar",
+   "Thorn Sprite",
+   "Shroomling",
+   "Spore Puffball",
+   "Hornet Drone",
+   "Grass Viper"
+  ],
+  "more_hidden": 4,
+  "mini_bosses": [
+   "Silverhorn Stag"
+  ],
+  "bosses": [
+   {
+    "name": "Verdant Quetzal",
+    "color": "yellow"
+   },
+   {
+    "name": "Slime King",
+    "color": "red"
+   },
+   {
+    "name": "Old Grove Treant",
+    "color": "red"
+   },
+   {
+    "name": "Grubble the Toad King",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/023.png",
+  "unofficial": true
+ },
+ {
+  "map": "Eldoria",
+  "lv": null,
+  "grid": {
+   "row": 2,
+   "col": 2
+  },
+  "monsters": [],
+  "more_hidden": 0,
+  "mini_bosses": [],
+  "bosses": [],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/024.png",
+  "note": "ช่องเมือง (Town) — tooltip แสดงแค่ชื่อ ไม่มีเลเวลและรายชื่อมอนสเตอร์",
+  "unofficial": true
+ },
+ {
+  "map": "Dunes of Khar",
+  "lv": [
+   23,
+   31
+  ],
+  "grid": {
+   "row": 2,
+   "col": 3
+  },
+  "monsters": [
+   "Mummy Warden",
+   "Sand Elemental",
+   "Scorpion Stalker",
+   "Sandworm Larva",
+   "Obelisk Sentinel",
+   "Sun Priest",
+   "Anubite Guard",
+   "Cursed Canopic Urn"
+  ],
+  "more_hidden": 4,
+  "mini_bosses": [
+   "Sandstone Colossus"
+  ],
+  "bosses": [
+   {
+    "name": "Dune Sail Dragon",
+    "color": "yellow"
+   },
+   {
+    "name": "Sandworm Colossus",
+    "color": "red"
+   },
+   {
+    "name": "Pharaoh Neferak",
+    "color": "red"
+   },
+   {
+    "name": "The Sphinx of Khar",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/009.png",
+  "unofficial": true
+ },
+ {
+  "map": "Starfall Isles",
+  "lv": [
+   88,
+   96
+  ],
+  "grid": {
+   "row": 2,
+   "col": 4
+  },
+  "monsters": [
+   "Star Hound",
+   "Shooting Star",
+   "Astral Watcher",
+   "Moonmoth",
+   "Starforged Sentinel",
+   "Astromancer",
+   "Celestial Ray",
+   "Nebula Serpent"
+  ],
+  "more_hidden": 0,
+  "mini_bosses": [
+   "Starborn Qilin"
+  ],
+  "bosses": [
+   {
+    "name": "Astral Peacock",
+    "color": "yellow"
+   },
+   {
+    "name": "Astraea, the Fallen Star",
+    "color": "red"
+   },
+   {
+    "name": "The Grand Orrery",
+    "color": "red"
+   },
+   {
+    "name": "Parallax Cartographer",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/001.png",
+  "unofficial": true
+ },
+ {
+  "map": "Varn Necropolis",
+  "lv": [
+   44,
+   52
+  ],
+  "grid": {
+   "row": 3,
+   "col": 0
+  },
+  "monsters": [
+   "Bone Colossus",
+   "Lich Acolyte",
+   "Abomination",
+   "Banshee",
+   "Death Knight",
+   "Grave Hound",
+   "Corpse Bloom",
+   "Corpse Grub"
+  ],
+  "more_hidden": 4,
+  "mini_bosses": [
+   "Soul Reaper"
+  ],
+  "bosses": [
+   {
+    "name": "Triora Fate Deity",
+    "color": "yellow"
+   },
+   {
+    "name": "Lich Lord Varn",
+    "color": "red"
+   },
+   {
+    "name": "Bone Dragon Morthak",
+    "color": "red"
+   },
+   {
+    "name": "Morwen the Banshee Queen",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/011.png",
+  "unofficial": true
+ },
+ {
+  "map": "Ashen Ruins",
+  "lv": [
+   36,
+   44
+  ],
+  "grid": {
+   "row": 3,
+   "col": 1
+  },
+  "monsters": [
+   "Skeleton Soldier",
+   "Wraith",
+   "Ash Gargoyle",
+   "Ash Cultist",
+   "Cinder Imp",
+   "Ember Skull",
+   "Ashen Halberdier",
+   "Ash Zealot"
+  ],
+  "more_hidden": 4,
+  "mini_bosses": [
+   "Gilded Mimic"
+  ],
+  "bosses": [
+   {
+    "name": "Eclipsar Judge",
+    "color": "yellow"
+   },
+   {
+    "name": "Fallen Captain Aldric",
+    "color": "red"
+   },
+   {
+    "name": "Gargoyle Matriarch",
+    "color": "red"
+   },
+   {
+    "name": "Vexis the Cinder Fiend",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/012.png",
+  "unofficial": true
+ },
+ {
+  "map": "Fallen Outskirts",
+  "lv": [
+   28,
+   36
+  ],
+  "grid": {
+   "row": 3,
+   "col": 2
+  },
+  "monsters": [
+   "Ghoul",
+   "Feral Hound",
+   "Scarecrow",
+   "Carrion Crow",
+   "Pumpkin Horror",
+   "Plague Ratman",
+   "Barn Bat",
+   "Blight Centipede"
+  ],
+  "more_hidden": 4,
+  "mini_bosses": [
+   "Nightmare Steed"
+  ],
+  "bosses": [
+   {
+    "name": "Nocturne Owl",
+    "color": "yellow"
+   },
+   {
+    "name": "The Scarecrow King",
+    "color": "red"
+   },
+   {
+    "name": "Butcher of Harrow",
+    "color": "red"
+   },
+   {
+    "name": "Grimgourd the Harvest Horror",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/013.png",
+  "unofficial": true
+ },
+ {
+  "map": "Emberfall Caldera",
+  "lv": [
+   31,
+   40
+  ],
+  "grid": {
+   "row": 3,
+   "col": 3
+  },
+  "monsters": [
+   "Magma Slug",
+   "Living Flame",
+   "Magma Elemental",
+   "Obsidian Golem",
+   "Cinder Raptor",
+   "Ember Bat",
+   "Magma Fiddler Crab",
+   "Caldera Cultist"
+  ],
+  "more_hidden": 5,
+  "mini_bosses": [
+   "Fire Giant Thrall"
+  ],
+  "bosses": [
+   {
+    "name": "Sunforge Drake",
+    "color": "yellow"
+   },
+   {
+    "name": "Ignara the Phoenix",
+    "color": "red"
+   },
+   {
+    "name": "Kragg the Magma Behemoth",
+    "color": "red"
+   },
+   {
+    "name": "Asterion the Minotaur Warlord",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/014.png",
+  "unofficial": true
+ },
+ {
+  "map": "Coralhollow Reef",
+  "lv": [
+   94,
+   102
+  ],
+  "grid": {
+   "row": 3,
+   "col": 4
+  },
+  "monsters": [
+   "Reef Shark",
+   "Crabclaw Brute",
+   "Shoal Siren",
+   "Man-o'-War",
+   "Deepling Raider",
+   "Coral Golem",
+   "Pufferspine",
+   "Tidecaller"
+  ],
+  "more_hidden": 0,
+  "mini_bosses": [
+   "Pearlshell Dragon Turtle"
+  ],
+  "bosses": [
+   {
+    "name": "Thalor Tide King",
+    "color": "yellow"
+   },
+   {
+    "name": "Coral Crown Leviathan",
+    "color": "yellow"
+   },
+   {
+    "name": "Thalassa, the Coral Queen",
+    "color": "red"
+   },
+   {
+    "name": "The Deepmaw Kraken",
+    "color": "red"
+   },
+   {
+    "name": "Pearlvale Clam Empress",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/015.png",
+  "unofficial": true
+ },
+ {
+  "map": "The Sunforge",
+  "lv": [
+   124,
+   130
+  ],
+  "grid": {
+   "row": 4,
+   "col": 0
+  },
+  "monsters": [
+   "Sunforged Golem",
+   "Solar Paladin",
+   "Forge Salamander",
+   "Sunflare Elemental",
+   "Gilded Griffin",
+   "Brass Scarab",
+   "Dawnfire Priest",
+   "Sunfire Brazier"
+  ],
+  "more_hidden": 0,
+  "mini_bosses": [
+   "Solaris Phoenix"
+  ],
+  "bosses": [
+   {
+    "name": "Solvar Sun Deity",
+    "color": "yellow"
+   },
+   {
+    "name": "Helion, the Sunforged Titan",
+    "color": "red"
+   },
+   {
+    "name": "Solenne, the Dawnfire Seraph",
+    "color": "red"
+   },
+   {
+    "name": "Ferrak Forge Deity",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/019.png",
+  "note": "บอสบรรทัดสุดท้ายถูกโอเวอร์เลย์ของ NVIDIA บังบางส่วน อ่านได้ว่า 'Ferrak Forge Deity' (น่าจะถูก แต่ยังไม่ยืนยัน)",
+  "unofficial": true
+ },
+ {
+  "map": "Glimmerfen Hollows",
+  "lv": [
+   118,
+   126
+  ],
+  "grid": {
+   "row": 4,
+   "col": 1
+  },
+  "monsters": [],
+  "more_hidden": 0,
+  "mini_bosses": [],
+  "bosses": [],
+  "tooltip_captured": false,
+  "unofficial": true
+ },
+ {
+  "map": "Rimeveil Abyss",
+  "lv": [
+   112,
+   120
+  ],
+  "grid": {
+   "row": 4,
+   "col": 2
+  },
+  "monsters": [],
+  "more_hidden": 0,
+  "mini_bosses": [],
+  "bosses": [],
+  "tooltip_captured": false,
+  "unofficial": true
+ },
+ {
+  "map": "The Crimson Deep",
+  "lv": [
+   106,
+   114
+  ],
+  "grid": {
+   "row": 4,
+   "col": 3
+  },
+  "monsters": [],
+  "more_hidden": 0,
+  "mini_bosses": [],
+  "bosses": [],
+  "tooltip_captured": false,
+  "unofficial": true
+ },
+ {
+  "map": "Ashveil Badlands",
+  "lv": [
+   100,
+   108
+  ],
+  "grid": {
+   "row": 4,
+   "col": 4
+  },
+  "monsters": [
+   "Ashmane Hyena",
+   "Magmahide Rhino",
+   "Badlands Raider",
+   "Ashveil Pyromancer",
+   "Cinder Wyvernling",
+   "Slagheap Golem",
+   "Firebrand Beetle"
+  ],
+  "more_hidden": 0,
+  "mini_bosses": [
+   "Ashfeather Roc"
+  ],
+  "bosses": [
+   {
+    "name": "Vermilion Phoenix",
+    "color": "yellow"
+   },
+   {
+    "name": "Gorrak the Ashen Warchief",
+    "color": "red"
+   },
+   {
+    "name": "Pyroclast, the Living Volcano",
+    "color": "red"
+   },
+   {
+    "name": "Ashen Cerberus",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/021.png",
+  "unofficial": true
+ },
+ {
+  "map": "Drumfield Carnival",
+  "lv": [
+   130,
+   180
+  ],
+  "grid": {
+   "row": 5,
+   "col": 0
+  },
+  "monsters": [
+   "Hollow Nut",
+   "Charcoal Kite",
+   "The Great Timpani Walker",
+   "Coffee Press Enforcer",
+   "Gongback Bison",
+   "Hurdy Gurdy Scrapper"
+  ],
+  "more_hidden": 0,
+  "mini_bosses": [
+   "Mourning Umbrellist",
+   "Cymbal Dervish",
+   "Kettledrum Bruiser",
+   "Metronome Executioner",
+   "Rook Rampart"
+  ],
+  "bosses": [
+   {
+    "name": "The Porcelain Bath Leviathan",
+    "color": "yellow"
+   },
+   {
+    "name": "The Locksmith Without A Door",
+    "color": "red"
+   },
+   {
+    "name": "The Cartographer Of Salt Roads",
+    "color": "red"
+   },
+   {
+    "name": "Patchwork Palanquin",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/037.png",
+  "unofficial": true
+ },
+ {
+  "map": "The Lightless Realm",
+  "lv": null,
+  "grid": {
+   "row": 5,
+   "col": 2
+  },
+  "monsters": [],
+  "more_hidden": 0,
+  "mini_bosses": [],
+  "bosses": [],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/038.png",
+  "note": "ป้ายบนตารางและ tooltip แสดงแค่ 'Lv ???' (ไม่มีรายชื่อมอนสเตอร์)",
+  "unofficial": true
+ },
+ {
+  "map": "Candlewax Abbey",
+  "lv": [
+   180,
+   220
+  ],
+  "grid": {
+   "row": 6,
+   "col": 0
+  },
+  "monsters": [
+   "Festival Kite Chimera",
+   "Mortar Crusher",
+   "Oven Mitt Wrestler",
+   "Trombone Stiltwalker",
+   "Knight Of Hollow Saddles"
+  ],
+  "more_hidden": 0,
+  "mini_bosses": [
+   "Windup Kangaroo",
+   "Stonefruit Hippo",
+   "Dune Aardvark"
+  ],
+  "bosses": [
+   {
+    "name": "The Grand Bellows Duke",
+    "color": "yellow"
+   },
+   {
+    "name": "The Clockwork Hop Monarch",
+    "color": "yellow"
+   },
+   {
+    "name": "Wax Basilica",
+    "color": "red"
+   },
+   {
+    "name": "Doorway Janitor",
+    "color": "red"
+   },
+   {
+    "name": "Abbess Of The Turning Wheel",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/039.png",
+  "unofficial": true
+ },
+ {
+  "map": "Toppled Gameboard",
+  "lv": [
+   220,
+   280
+  ],
+  "grid": {
+   "row": 6,
+   "col": 1
+  },
+  "monsters": [
+   "Cello Warden",
+   "Paperclip Acrobat",
+   "Compass Mote",
+   "Blotter Brick",
+   "Ocarina Glider"
+  ],
+  "more_hidden": 0,
+  "mini_bosses": [
+   "Urchin Crownwalker",
+   "Sprocket Discus",
+   "Surveyor Tripod",
+   "Bucketwheel Bruiser",
+   "Brooch Knave",
+   "Scarf Knot Drake",
+   "Jacks Sprig"
+  ],
+  "bosses": [
+   {
+    "name": "Trench Lobster Sentry",
+    "color": "yellow"
+   },
+   {
+    "name": "King Of The Fallen Dominoes",
+    "color": "red"
+   },
+   {
+    "name": "Brocade Centaur",
+    "color": "red"
+   },
+   {
+    "name": "Bishop Splitmask",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/040.png",
+  "unofficial": true
+ },
+ {
+  "map": "Gilded Glass Palace",
+  "lv": [
+   280,
+   360
+  ],
+  "grid": {
+   "row": 6,
+   "col": 2
+  },
+  "monsters": [
+   "Abacus Warden",
+   "Seamstress Engine",
+   "Cuckoo Chalet Wanderer",
+   "Vacuum Snout Collector",
+   "Antenna Receiver"
+  ],
+  "more_hidden": 0,
+  "mini_bosses": [
+   "Silkloom Strider",
+   "Marshal Of The Endless Snout",
+   "Cable Drum Hauler"
+  ],
+  "bosses": [
+   {
+    "name": "The Crystal Decanter Duchess",
+    "color": "yellow"
+   },
+   {
+    "name": "The Brass Oven Emperor",
+    "color": "yellow"
+   },
+   {
+    "name": "Sovereign Of The Singing Glass",
+    "color": "red"
+   },
+   {
+    "name": "Empress Of The Golden Spiral",
+    "color": "red"
+   },
+   {
+    "name": "The House Of Folding Glass",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/041.png",
+  "unofficial": true
+ },
+ {
+  "map": "Mossbound Tribunal",
+  "lv": [
+   360,
+   430
+  ],
+  "grid": {
+   "row": 6,
+   "col": 3
+  },
+  "monsters": [
+   "Kelp Nibbler",
+   "Ceramic Pelican Bailiff",
+   "Basalt Cassowary",
+   "Atlas Anteater",
+   "Saberjaw Platypus",
+   "Javelin Squid"
+  ],
+  "more_hidden": 0,
+  "mini_bosses": [
+   "Stiltshell Ostrich",
+   "Mosaic Flamingo Duelist"
+  ],
+  "bosses": [
+   {
+    "name": "Obsidian Cassowary Judge",
+    "color": "yellow"
+   },
+   {
+    "name": "The Hippo Of The Sealed Gate",
+    "color": "yellow"
+   },
+   {
+    "name": "The Nautilus Observatory",
+    "color": "red"
+   },
+   {
+    "name": "Sovereign Saw Of The Deep",
+    "color": "red"
+   },
+   {
+    "name": "The Crown Of A Hundred Clubs",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/042.png",
+  "unofficial": true
+ },
+ {
+  "map": "Duskhollow of Lost Things",
+  "lv": [
+   430,
+   490
+  ],
+  "grid": {
+   "row": 6,
+   "col": 4
+  },
+  "monsters": [
+   "Pressure Cooker Brute",
+   "Glass Decanter Duelist",
+   "Spice Rack Conjuror",
+   "Trumpet Fanwing",
+   "Puzzle Lock Guardian",
+   "Marble Run Golem",
+   "Thimble Pilgrim"
+  ],
+  "more_hidden": 0,
+  "mini_bosses": [
+   "Thimble Bastion",
+   "Porcelain Teapot Marshal",
+   "Cutlery Tripod",
+   "Fusebox Herald"
+  ],
+  "bosses": [
+   {
+    "name": "The Ammonite Siege Engine",
+    "color": "yellow"
+   },
+   {
+    "name": "Patchwork Staircase Giant",
+    "color": "red"
+   },
+   {
+    "name": "The Hydraulic High Regent",
+    "color": "red"
+   },
+   {
+    "name": "The Receiver Of Lost Signals",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover2/043.png",
+  "unofficial": true
+ }
+]

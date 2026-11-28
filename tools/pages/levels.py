@@ -25,15 +25,21 @@ def _load(S, lang):
 
 
 def fit(points):
-    """Least-squares power fit exp = a * lv^b in log-log space (exact for two points)."""
+    """Least-squares power fit exp = a * lv^b in log-log space (exact for two points).
+
+    Returns (a, b, r2) where r2 is the coefficient of determination of the log-space fit.
+    """
     xs = [math.log(p["level"]) for p in points]
     ys = [math.log(p["exp"]) for p in points]
     n = len(xs)
     if n == 1:
-        return points[0]["exp"] / points[0]["level"] ** 2, 2.0
+        return points[0]["exp"] / points[0]["level"] ** 2, 2.0, 1.0
     mx, my = sum(xs) / n, sum(ys) / n
     b = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs)
-    return math.exp(my - b * mx), b
+    la = my - b * mx
+    ss_tot = sum((y - my) ** 2 for y in ys)
+    ss_res = sum((y - (la + b * x)) ** 2 for x, y in zip(xs, ys))
+    return math.exp(la), b, (1 - ss_res / ss_tot) if ss_tot else 1.0
 
 
 def _chart(rows, known, L):
@@ -65,6 +71,7 @@ CSS = """<style>
 .lv-calc input{width:90px;font:700 16px var(--ui);background:var(--panel-3);color:var(--text);border:2px solid #000;padding:6px 8px}
 .lv-calc output{font-weight:800;color:var(--gold)}
 .lv-formula{font:700 15px var(--ui);color:var(--cream)}
+.page .card:not(.skill):not(.tbl){padding:12px 16px}
 </style>"""
 
 
@@ -74,8 +81,9 @@ def build(lang, S):
     Ld = _load(S, lang)
     L = Ld["labels"]
     maxlv = Ld["max_level"]
-    a, b = fit(Ld["exp_known"])
+    a, b, r2 = fit(Ld["exp_known"])
     known = {p["level"]: p["exp"] for p in Ld["exp_known"]}
+    src = {p["level"]: p["source"] for p in Ld["exp_known"]}
     bonus = Ld["party_bonus"]
     hp, mp = Ld["base_hp"], Ld["base_mp"]
 
@@ -100,7 +108,8 @@ def build(lang, S):
         need = f'{mark}{r["need"]:,}' if r["need"] else "—"
         party = f'{L["est_mark"]} {math.ceil(r["need"] / bonus):,}' if r["need"] else "—"
         cls = "lv-known" if kn else "lv-ms lv-est" if lv in ms else "lv-est"
-        trs.append(f'<tr class="{cls}" data-src="{"known" if kn else "est"}"><td><b>{lv}</b></td><td class="v">{need}</td>'
+        ttl = f' title="{e(src[lv])}"' if kn else ""
+        trs.append(f'<tr class="{cls}" data-src="{"known" if kn else "est"}"{ttl}><td><b>{lv}</b></td><td class="v">{need}</td>'
                    f'<td class="v">{(L["est_mark"] + " ") if r["total"] else ""}{r["total"]:,}</td><td class="v">{party}</td><td>{hp["base"] + hp["per_level"] * lv}</td>'
                    f'<td>{mp["base"] + mp["per_level"] * lv}</td><td>{tag}</td><td>{e(ms.get(lv, ""))}</td></tr>')
 
@@ -112,8 +121,10 @@ def build(lang, S):
     known_list = "".join(f'<li><b>Lv {p["level"]} → {p["level"] + 1}</b>: {p["exp"]:,} EXP <span class="muted">({e(p["source"])})</span></li>' for p in Ld["exp_known"])
     curve = (f'<section class="section"><h2>{L["curve"]}</h2><div class="grid">'
              f'<article class="card"><p class="lv-formula">EXP(Lv → Lv+1) ≈ {a:.1f} × Lv<sup>{b:.3f}</sup></p><ul>{known_list}</ul>'
+             f'<p class="muted">{e(L["fit_info"].format(n=len(known), r2=f"{r2:.4f}"))}</p>'
              f'<p class="muted">{e(Ld["exp_note"])}</p></article>'
-             f'<article class="card">{_chart(rows, known, L)}</article></div></section>')
+             f'<article class="card">{_chart(rows, known, L)}</article>'
+             f'<article class="card"><h3>{e(L["gain_title"])}</h3><p>{e(Ld["gain_note"])}</p></article></div></section>')
 
     # milestone cards; ascendancy list per base class from ascendancy.json
     by_base = {}

@@ -272,14 +272,44 @@ def page_home(lang):
     write(lang, "home", layout(lang, "home", t["site"], t["hero_p"], body, 1, jsonld=ld, page_cls="home"))
 
 
+PIXI = {  # 8x8 pixel-art toolbar icons, drawn as inline SVG (no emoji)
+    "search": [".###....", "#...#...", "#...#...", "#...#...", ".###....", "....##..", ".....##.", "......##"],
+    "fit": ["###..###", "#......#", "#......#", "...##...", "...##...", "#......#", "#......#", "###..###"],
+    "undo": ["..#.....", ".##.....", "######..", ".##...#.", "..#....#", ".......#", "......#.", "..####.."],
+    "redo": [".....#..", ".....##.", "..######", ".#...##.", "#....#..", "#.......", ".#......", "..####.."],
+    "reset": ["..###.#.", ".#...##.", "#...###.", "#.......", "#......#", "#......#", ".#....#.", "..####.."],
+    "share": ["....###.", "...#...#", "....#..#", "..#.#.#.", ".#.#.#..", "#..#....", "#...#...", ".###...."],
+    "plus": ["...##...", "...##...", "...##...", "########", "########", "...##...", "...##...", "...##..."],
+    "minus": ["........", "........", "........", "########", "########", "........", "........", "........"],
+}
+
+
+def pixi(name, size=16):
+    """Small inline SVG pixel icon from an 8x8 ASCII grid (one rect run per row segment)."""
+    d = ""
+    for y, row in enumerate(PIXI[name]):
+        x = 0
+        while x < len(row):
+            if row[x] == "#":
+                x2 = x
+                while x2 < len(row) and row[x2] == "#":
+                    x2 += 1
+                d += f"M{x} {y}h{x2 - x}v1h-{x2 - x}z"
+                x = x2
+            else:
+                x += 1
+    return (f'<svg class="pxi" viewBox="0 0 8 8" width="{size}" height="{size}" shape-rendering="crispEdges" aria-hidden="true" focusable="false">'
+            f'<path d="{d}" fill="currentColor"/></svg>')
+
+
 def page_tree(lang):
     t = T[lang]
-    body = f"""<h1 class="skip">{e(t['tree'])}</h1><div class="tree-app" id="tree-app">
+    body = f"""<h1 class="skip">{e(t['tree'])}</h1><style>.pxi{{flex:none;vertical-align:-2px;margin-right:6px}}.tool .btn{{display:inline-flex;align-items:center}}.tool .ibtn{{justify-content:center}}.tool .ibtn .pxi,.tool [data-a="redo"] .pxi{{margin:0}}.tree-search .pxi{{margin:0;color:var(--gold)}}</style><div class="tree-app" id="tree-app">
 <div class="tree-stage"><canvas aria-label="Passive tree"></canvas>
-  <div class="tool tl"><label class="tree-search tip-frame">🔍<input type="search" placeholder="{e(t['search'])}" aria-label="Search the tree"><output></output></label>
-    <button class="btn dark" data-a="fit" type="button">{e(t['fit'])}</button><button class="btn dark" data-a="undo" type="button" title="Ctrl+Z">↶ {e(t['undo'])}</button><button class="btn dark" data-a="redo" type="button" title="Ctrl+Y">↷</button>
-    <button class="btn dark" data-a="reset" type="button">{e(t['reset'])}</button><button class="btn" data-a="share" type="button">🔗 {e(t['share'])}</button></div>
-  <div class="tool br"><button class="btn dark ibtn" data-a="in" type="button" aria-label="Zoom in">+</button><button class="btn dark ibtn" data-a="out" type="button" aria-label="Zoom out">−</button></div>
+  <div class="tool tl"><label class="tree-search tip-frame">{pixi('search', 18)}<input type="search" placeholder="{e(t['search'])}" aria-label="Search the tree"><output></output></label>
+    <button class="btn dark" data-a="fit" type="button">{pixi('fit')}{e(t['fit'])}</button><button class="btn dark" data-a="undo" type="button" title="Ctrl+Z">{pixi('undo')}{e(t['undo'])}</button><button class="btn dark" data-a="redo" type="button" title="Ctrl+Y" aria-label="Redo">{pixi('redo')}</button>
+    <button class="btn dark" data-a="reset" type="button">{pixi('reset')}{e(t['reset'])}</button><button class="btn" data-a="share" type="button">{pixi('share')}{e(t['share'])}</button></div>
+  <div class="tool br"><button class="btn dark ibtn" data-a="in" type="button" aria-label="Zoom in">{pixi('plus', 18)}</button><button class="btn dark ibtn" data-a="out" type="button" aria-label="Zoom out">{pixi('minus', 18)}</button></div>
   <div class="minimap card"><canvas width="170" height="170" aria-label="Minimap"></canvas></div>
   <div class="points tip-frame">{e(t['points'])} <b data-pts>0</b><span class="muted" data-cnt></span></div>
 </div>

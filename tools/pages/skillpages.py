@@ -3,6 +3,8 @@
 Reuses the existing "skills" and "maps" sections, so it adds no nav entry (no register()).
 Runs after the core pages, so it also repoints search-index entries at the new pages.
 """
+import json
+import os
 import re
 
 L = {
@@ -13,7 +15,9 @@ L = {
            "all_skills": "ดูสกิลทั้งหมด", "all_maps": "ดูแมพทั้งหมด", "all_races": "ดูเผ่าทั้งหมด", "main": "สเตตัสหลัก",
            "diamonds": "เพชร", "unlock_base": "เปลี่ยนเป็นอาชีพหลักได้ที่ Lv 10", "unlock_asc": "เปลี่ยนเป็น Ascendancy ได้ที่ Lv 35",
            "skill_desc": "{n} สกิลของ {c} ใน Pixel Empire: {d}", "map_desc": "{n} แมพ Lv {lv} ใน Pixel Empire: มอนสเตอร์ {m} ตัว รางวัล Codex {r} เพชร",
-           "races_note": "เผ่าที่ให้โบนัสสเตตัสหลักของอาชีพนี้"},
+           "races_note": "เผ่าที่ให้โบนัสสเตตัสหลักของอาชีพนี้",
+           "mob": "มอนสเตอร์ในแมพนี้", "mob_n": "มอนสเตอร์", "mob_mini": "★ มินิบอส", "mob_boss": "บอส", "mob_world": "บอสโลก",
+           "mob_more": "+{n} ตัวที่ tooltip ไม่ได้แสดง", "mob_link": "ดูในแผนที่โลก & สมุดมอนสเตอร์"},
     "en": {"used_by": "Classes with this skill", "races_fit": "Races that suit this skill", "more": "Other skills of the same classes",
            "key": "Key", "mp": "MP", "cd": "Cooldown", "levels": "Level range", "monsters": "Monsters",
            "reward": "Codex reward", "kind": "Type", "field": "Field map", "special": "Special map",
@@ -21,7 +25,9 @@ L = {
            "all_skills": "All skills", "all_maps": "All maps", "all_races": "All races", "main": "Main stat",
            "diamonds": "diamonds", "unlock_base": "Base classes unlock at Lv 10", "unlock_asc": "Ascendancies unlock at Lv 35",
            "skill_desc": "{n}, a {c} skill in Pixel Empire: {d}", "map_desc": "{n}, a Lv {lv} map in Pixel Empire: {m} monsters, codex reward {r} diamonds.",
-           "races_note": "Races whose bonuses boost this class's main stat"},
+           "races_note": "Races whose bonuses boost this class's main stat",
+           "mob": "Monsters in this map", "mob_n": "Monsters", "mob_mini": "★ Mini-boss", "mob_boss": "Boss", "mob_world": "World boss",
+           "mob_more": "+{n} more not shown in the tooltip", "mob_link": "Open in the World Map & Bestiary"},
 }
 
 
@@ -103,11 +109,40 @@ def build_skills(lang, S):
             row[2] = f"skills/{S.slug(row[0])}/"
 
 
+def map_monsters(S, lang):
+    """{map name: entry} from data/map_monsters.json (Thai override data/th/map_monsters.json)."""
+    for p in ([os.path.join(S.ROOT, "data", "th", "map_monsters.json")] if lang == "th" else []) + [os.path.join(S.ROOT, "data", "map_monsters.json")]:
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as f:
+                return {x["map"]: x for x in json.load(f)}
+    return {}
+
+
+def monster_section(S, l, mm, sl):
+    if not mm or not (mm.get("monsters") or mm.get("mini_bosses") or mm.get("bosses")):
+        return ""
+    groups = [(l["mob_n"], "var(--text)", mm.get("monsters", []), ""), (l["mob_mini"], "var(--lilac)", mm.get("mini_bosses", []), "★ "),
+              (l["mob_boss"], "var(--gold)", [b["name"] for b in mm.get("bosses", []) if b.get("color") != "red"], ""),
+              (l["mob_world"], "var(--red)", [b["name"] for b in mm.get("bosses", []) if b.get("color") == "red"], "")]
+    out = f'<section class="section" id="monsters"><h2>{l["mob"]}</h2><div class="card">'
+    for lab, col, names, star in groups:
+        if not names:
+            continue
+        out += (f'<div style="margin:6px 0"><b style="font:700 13px var(--ui);color:var(--cream)">{lab} <span class="muted">{len(names)}</span></b>'
+                f'<div class="tags" style="margin-top:4px">' + "".join(f'<span class="tag" style="color:{col}">{star}{S.e(n)}</span>' for n in names))
+        if star == "" and names is mm.get("monsters") and mm.get("more_hidden"):
+            out += f'<span class="tag muted">{l["mob_more"].format(n=mm["more_hidden"])}</span>'
+        out += "</div></div>"
+    out += f'</div><p style="margin-top:10px"><a class="btn dark" href="../../bestiary/#m-{sl}">{l["mob_link"]}</a></p></section>'
+    return out
+
+
 def build_maps(lang, S):
     t, l, D = S.T[lang], L[lang], S.D
     M = D["maps"]["maps"]
     classes = D["classes"]["classes"]
     names = [m["name"] for m in M]
+    MM = map_monsters(S, lang)
     for i, m in enumerate(M):
         sl = S.slug(m["name"])
         lo, hi = lv_range(m["levels"])
@@ -121,6 +156,7 @@ def build_maps(lang, S):
                 f'<tr><th scope="row">{l["reward"]}</th><td>💎 {m["reward"]} {l["diamonds"]}</td></tr>',
                 f'<tr><th scope="row">{l["kind"]}</th><td>{l.get(m["kind"], S.e(m["kind"]))}</td></tr>']
         body += f'<div class="tbl card"><table><tbody>{"".join(rows)}</tbody></table></div>'
+        body += monster_section(S, l, MM.get(m["name"]), sl)
         # class changes reachable in this map's level range
         if lo is not None:
             tiers = []

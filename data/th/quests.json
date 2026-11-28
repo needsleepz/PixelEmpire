@@ -1,9 +1,1428 @@
 {
- "note": "แท็บในสมุดเควสต์: Journal, Main Story, Side, Bounties, Tower, Daily รับเควสต์พร้อมกันได้สูงสุด 10 เควสต์",
+ "note": "แท็บในสมุดเควส: สมุดเควส, เนื้อเรื่องหลัก, เควสรอง, ล่าค่าหัว, หอคอย, ประจำวัน รับเควสพร้อมกันได้สูงสุด 10 เควส",
+ "rules": [
+  "รับเควสพร้อมกันได้สูงสุด 10 เควส (ดูตัวนับที่มุมล่างของสมุดเควส)",
+  "เควสเนื้อเรื่องหลักและเควสรองรับได้โดยคุยกับ NPC ที่ระบุในเควส เมื่อคุยกับ NPC สมุดเควสจะเปิดแท็บของ NPC คนนั้นพร้อมปุ่ม รับเควส",
+  "เควสล่าค่าหัวและกระดานค่าหัวประจำวันกด รับเควส ได้จากสมุดเควสเลย ไม่ต้องไปหา NPC ยกเว้น เติมสัตว์ในคอก ต้องคุยกับผู้ดูแลคอกสัตว์",
+  "เควสที่กำลังทำกด ติดตาม/เลิกติดตาม บนหน้าจอได้ ปุ่ม ยกเลิกเควส ต้องกดซ้ำอีกครั้งเพื่อยืนยัน",
+  "เควสที่เลเวลยังไม่ถึงจะอยู่ในหมวด เลเวลยังไม่ถึง พร้อมเลเวลที่ต้องการเป็นสีแดง อ่านรายละเอียดได้แต่รับไม่ได้",
+  "แท็บหอคอยยังว่างอยู่ ('Nothing here right now.') ตอนที่เก็บภาพหน้าจอ"
+ ],
+ "item_note": "ชื่อไอเท็มรางวัลที่มีเครื่องหมายไม่แน่ใจ ตั้งชื่อจากไอคอนเท่านั้น เพราะสมุดเควสแสดงแค่ไอคอนไม่มีชื่อ",
+ "items": {
+  "gold": {
+   "name": "ทอง",
+   "sure": true
+  },
+  "xp": {
+   "name": "XP",
+   "sure": true
+  },
+  "soul": {
+   "name": "คริสตัลผนึก",
+   "sure": true
+  },
+  "soul_p": {
+   "name": "คริสตัลผนึกสีม่วง (น่าจะเป็นขั้น Greater)",
+   "sure": false
+  },
+  "hp_s": {
+   "name": "ยาฟื้นพลังชีวิต (เล็ก)",
+   "sure": true
+  },
+  "mp_s": {
+   "name": "ยาฟื้นมานา (เล็ก)",
+   "sure": false
+  },
+  "hp_m": {
+   "name": "ยาฟื้นพลังชีวิต (กลาง)",
+   "sure": false
+  },
+  "mp_m": {
+   "name": "ยาฟื้นมานา (กลาง)",
+   "sure": false
+  },
+  "flower": {
+   "name": "ดอกไม้",
+   "sure": true
+  },
+  "tps": {
+   "name": "Town Portal Scroll",
+   "sure": false
+  },
+  "book": {
+   "name": "หนังสือสีน้ำเงิน",
+   "sure": false
+  },
+  "ore": {
+   "name": "แร่สีส้ม",
+   "sure": false
+  },
+  "scrap": {
+   "name": "เศษเหล็ก",
+   "sure": false
+  },
+  "pouch": {
+   "name": "หม้อสีม่วง",
+   "sure": false
+  },
+  "runeshard": {
+   "name": "หินรูน",
+   "sure": false
+  },
+  "rune": {
+   "name": "รูนสีแดง",
+   "sure": false
+  },
+  "fire": {
+   "name": "คริสตัลไฟ",
+   "sure": false
+  },
+  "ice": {
+   "name": "คริสตัลน้ำแข็ง",
+   "sure": false
+  }
+ },
+ "source": "raw/quests_en/*.png, raw/quests_th/*.png",
  "quests": [
-  {"tab": "เนื้อเรื่องหลัก", "name": "First Steps", "level": 1, "giver": "Elder Rowan", "desc": "ออกทางประตูตะวันตกแล้วกำจัดมอนสเตอร์ 10 ตัวใน Whisperwood", "objective": "กำจัดมอนสเตอร์ 10 ตัวใน Whisperwood", "rewards": ["300 ทอง", "370 XP", "Soul Crystal ×1", "HP Potion ×5"]},
-  {"tab": "เนื้อเรื่องหลัก", "name": "A Loyal Friend", "level": 1, "giver": "Elder Rowan", "desc": "ตีมอนสเตอร์ให้ HP ต่ำกว่า 30% แล้วใช้ Soul Crystal จับมันมาเป็นของคุณ", "objective": "จับมอนสเตอร์ 1 ตัว", "rewards": ["450 XP", "ดอกไม้ ×1", "Soul Crystal ×2"]},
-  {"tab": "เนื้อเรื่องหลัก", "name": "The Job Trial", "level": 8, "desc": "พิสูจน์ฝีมือ: กำจัดมอนสเตอร์ 30 ตัวในป่าฝั่งตะวันตก แล้วเลือกอาชีพเมื่อถึง Lv 10", "objective": "กำจัดมอนสเตอร์ 30 ตัวใน Whisperwood, Elderwood Deep", "rewards": ["500 ทอง", "3,770 XP"]},
-  {"tab": "เนื้อเรื่องหลัก", "name": "Trial of Ascension", "level": 33, "desc": "กำจัดมอนสเตอร์ Lv 28 ขึ้นไป 150 ตัว จากนั้นนำ Ascension Sigil ไปหา Job Master พร้อมสเตตัสหลักถึง 40", "objective": "กำจัดมอนสเตอร์ Lv 28+ จำนวน 150 ตัว", "items_needed": ["Ascension Sigil — ดรอปจากบอส Lv 25 ขึ้นไป โอกาสประมาณ 50% ต่อการล้มบอสหนึ่งครั้ง"]}
+  {
+   "id": "first-steps",
+   "tab": "เนื้อเรื่องหลัก",
+   "type": "main",
+   "name": "ก้าวแรกของนักผจญภัย",
+   "name_en": "First Steps",
+   "level": 1,
+   "lv": 1,
+   "giver": "ผู้เฒ่าโรวัน",
+   "accept": "npc",
+   "desc": "ออกประตูตะวันตก แล้วกำจัดมอนสเตอร์ 10 ตัวที่ชายป่ากระซิบ",
+   "objective": "กำจัดมอนสเตอร์ 10 ตัว ในชายป่ากระซิบ",
+   "rewards": [
+    "300 ทอง",
+    "370 XP",
+    "คริสตัลผนึก ×1",
+    "ยาฟื้นพลังชีวิต (เล็ก) ×5"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 300,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 370,
+     "icon": "xp"
+    },
+    {
+     "item": "คริสตัลผนึก",
+     "qty": 1,
+     "icon": "soul"
+    },
+    {
+     "item": "ยาฟื้นพลังชีวิต (เล็ก)",
+     "qty": 5,
+     "icon": "hp_s"
+    }
+   ]
+  },
+  {
+   "id": "a-loyal-friend",
+   "tab": "เนื้อเรื่องหลัก",
+   "type": "main",
+   "name": "เพื่อนคู่ใจ",
+   "name_en": "A Loyal Friend",
+   "level": 1,
+   "lv": 1,
+   "giver": "ผู้เฒ่าโรวัน",
+   "accept": "npc",
+   "desc": "ตีมอนสเตอร์ให้ HP ต่ำกว่า 30% แล้วใช้คริสตัลผนึกจับ",
+   "objective": "จับมอนสเตอร์ 1 ตัว",
+   "rewards": [
+    "450 XP",
+    "ดอกไม้ ×1",
+    "คริสตัลผนึก ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "XP",
+     "qty": 450,
+     "icon": "xp"
+    },
+    {
+     "item": "ดอกไม้",
+     "qty": 1,
+     "icon": "flower"
+    },
+    {
+     "item": "คริสตัลผนึก",
+     "qty": 2,
+     "icon": "soul"
+    }
+   ]
+  },
+  {
+   "id": "the-job-trial",
+   "tab": "เนื้อเรื่องหลัก",
+   "type": "main",
+   "name": "บททดสอบอาชีพ",
+   "name_en": "The Job Trial",
+   "level": 8,
+   "lv": 8,
+   "giver": "อาจารย์อาชีพ",
+   "accept": "npc",
+   "desc": "พิสูจน์ตัวเอง: กำจัดมอนสเตอร์ 30 ตัวในป่าตะวันตก แล้วเลือกอาชีพเมื่อถึง Lv 10",
+   "objective": "กำจัดมอนสเตอร์ 30 ตัว ในชายป่ากระซิบ, ใจกลางป่าเอลเดอร์",
+   "rewards": [
+    "500 ทอง",
+    "3,770 XP"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 500,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 3770,
+     "icon": "xp"
+    }
+   ],
+   "note": "เลือกอาชีพได้ที่ Lv 10 กับอาจารย์อาชีพใน Guild Hall ของ Eldoria"
+  },
+  {
+   "id": "trial-of-ascension",
+   "tab": "เนื้อเรื่องหลัก",
+   "type": "main",
+   "name": "บททดสอบแห่งการตื่นรู้",
+   "name_en": "Trial of Ascension",
+   "level": 33,
+   "lv": 33,
+   "giver": "อาจารย์อาชีพ",
+   "accept": "npc",
+   "desc": "กำจัดมอนสเตอร์ Lv 28+ จำนวน 150 ตัว แล้วนำตราแห่งการตื่นรู้และสเตตัสหลัก 40 ไปหาอาจารย์อาชีพ",
+   "objective": "กำจัดมอนสเตอร์ Lv 28+ 150 ตัว",
+   "rewards": [],
+   "reward_items": [],
+   "items_needed": [
+    "ตราแห่งการตื่นรู้ — ดรอปจากบอสเลเวล 25 ขึ้นไป ประมาณ 50% ต่อการปราบบอส 1 ตัว เก็บไว้ในกระเป๋าแล้วนำไปหาอาจารย์อาชีพ"
+   ],
+   "note": "ต้องมีสเตตัสหลัก 40 แต้มด้วย รางวัลจะแสดงเมื่อถึง Lv 33"
+  },
+  {
+   "id": "know-thy-kingdom",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "รู้จักแผ่นดินของเรา",
+   "name_en": "Know Thy Kingdom",
+   "level": 5,
+   "lv": 5,
+   "giver": "ผู้เฒ่าโรวัน",
+   "accept": "npc",
+   "desc": "นักผจญภัยควรรู้จักทุกเส้นทาง ก้าวผ่านประตูเมืองทั้งสี่ทิศ แค่แวะดูก็พอ ดินแดนไกล ๆ อันตรายถึงชีวิต!",
+   "objective": "เดินทางไปถึง ชายป่ากระซิบ, ทะเลทรายคาร์, ชานเมืองล่มสลาย, หนองมิเรวูด",
+   "rewards": [
+    "800 ทอง",
+    "2,910 XP",
+    "Town Portal Scroll ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 800,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 2910,
+     "icon": "xp"
+    },
+    {
+     "item": "Town Portal Scroll",
+     "qty": 3,
+     "icon": "tps"
+    }
+   ]
+  },
+  {
+   "id": "pocket-change",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "เงินติดกระเป๋า",
+   "name_en": "Pocket Change",
+   "level": 4,
+   "lv": 4,
+   "giver": "ผู้เฒ่าโรวัน",
+   "accept": "npc",
+   "desc": "ฮีโร่ทุกคนต้องมีเงินไว้ซื้อยา หาทองให้ได้ 3,000 ด้วยวิธีใดก็ได้ ทั้งเก็บของ ขายของ หรือล่าค่าหัว",
+   "objective": "หาทองให้ได้ 3,000 (ไม่นับรางวัลเควส)",
+   "rewards": [
+    "1,550 XP",
+    "ยาฟื้นพลังชีวิต (เล็ก) ×10",
+    "Town Portal Scroll ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "XP",
+     "qty": 1550,
+     "icon": "xp"
+    },
+    {
+     "item": "ยาฟื้นพลังชีวิต (เล็ก)",
+     "qty": 10,
+     "icon": "hp_s"
+    },
+    {
+     "item": "Town Portal Scroll",
+     "qty": 2,
+     "icon": "tps"
+    }
+   ]
+  },
+  {
+   "id": "strength-in-numbers",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "สามัคคีคือพลัง",
+   "name_en": "Strength in Numbers",
+   "level": 10,
+   "lv": 10,
+   "giver": null,
+   "accept": null,
+   "desc": "",
+   "objective": "",
+   "rewards": [],
+   "reward_items": [],
+   "pending": true
+  },
+  {
+   "id": "seeds-of-power",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "เมล็ดพันธุ์แห่งพลัง",
+   "name_en": "Seeds of Power",
+   "level": 10,
+   "lv": 10,
+   "giver": "อาจารย์อาชีพ",
+   "accept": "npc",
+   "desc": "พลังเติบโตจากต้นไม้พาสซีฟ เปิดด้วยปุ่ม P แล้วเรียนรู้โหนดพาสซีฟ 3 โหนด",
+   "objective": "เรียนรู้โหนดพาสซีฟ 3 โหนด",
+   "rewards": [
+    "600 ทอง",
+    "5,860 XP",
+    "ยาฟื้นมานา (เล็ก) ×5"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 600,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 5860,
+     "icon": "xp"
+    },
+    {
+     "item": "ยาฟื้นมานา (เล็ก)",
+     "qty": 5,
+     "icon": "mp_s"
+    }
+   ]
+  },
+  {
+   "id": "seasoned-adventurer",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "นักผจญภัยผู้ช่ำชอง",
+   "name_en": "Seasoned Adventurer",
+   "level": 15,
+   "lv": 15,
+   "giver": "อาจารย์อาชีพ",
+   "accept": "npc",
+   "desc": "อาจารย์คาดหวังให้เจ้าเติบโตอย่างมั่นคง ไปให้ถึง Lv 20",
+   "objective": "ไปให้ถึง Lv 20",
+   "rewards": [
+    "3,000 ทอง",
+    "หนังสือสีน้ำเงิน ×1",
+    "ยาฟื้นพลังชีวิต (กลาง) ×5"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 3000,
+     "icon": "gold"
+    },
+    {
+     "item": "หนังสือสีน้ำเงิน",
+     "qty": 1,
+     "icon": "book"
+    },
+    {
+     "item": "ยาฟื้นพลังชีวิต (กลาง)",
+     "qty": 5,
+     "icon": "hp_m"
+    }
+   ]
+  },
+  {
+   "id": "sharpen-your-edge",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "ลับคมอาวุธ",
+   "name_en": "Sharpen Your Edge",
+   "level": 4,
+   "lv": 4,
+   "giver": "ช่างตีเหล็ก",
+   "accept": "npc",
+   "desc": "อาวุธทื่อ ๆ พาเจ้าไปตาย นำอุปกรณ์ชิ้นใดก็ได้มาตีบวกที่ทั่งของข้าให้ถึง +3",
+   "objective": "ตีบวกไอเท็มชิ้นใดก็ได้ให้ถึง +3",
+   "rewards": [
+    "500 ทอง",
+    "860 XP",
+    "แร่สีส้ม ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 500,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 860,
+     "icon": "xp"
+    },
+    {
+     "item": "แร่สีส้ม",
+     "qty": 3,
+     "icon": "ore"
+    }
+   ]
+  },
+  {
+   "id": "scrap-collector",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "นักสะสมเศษเหล็ก",
+   "name_en": "Scrap Collector",
+   "level": 6,
+   "lv": 6,
+   "giver": "ช่างตีเหล็ก",
+   "accept": "npc",
+   "desc": "เตาของข้ากินเหล็กเหมือนมังกรกินทอง นำเศษเหล็ก 24 ชิ้นมาให้ข้า",
+   "objective": "นำเศษเหล็ก 24 ชิ้นมาส่ง",
+   "rewards": [
+    "600 ทอง",
+    "2,430 XP",
+    "แร่สีส้ม ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 600,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 2430,
+     "icon": "xp"
+    },
+    {
+     "item": "แร่สีส้ม",
+     "qty": 3,
+     "icon": "ore"
+    }
+   ]
+  },
+  {
+   "id": "nothing-goes-to-waste",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "ไม่มีอะไรสูญเปล่า",
+   "name_en": "Nothing Goes to Waste",
+   "level": 5,
+   "lv": 5,
+   "giver": "ช่างตีเหล็ก",
+   "accept": "npc",
+   "desc": "อุปกรณ์ที่ไม่ใช้ก็ยังเป็นโลหะชั้นดี นำไอเท็ม 10 ชิ้นมาย่อยที่ทั่งของข้า",
+   "objective": "ย่อยไอเท็ม 10 ชิ้นที่ช่างตีเหล็ก",
+   "rewards": [
+    "800 ทอง",
+    "1,290 XP",
+    "หม้อสีม่วง ×3",
+    "เศษเหล็ก ×10"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 800,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 1290,
+     "icon": "xp"
+    },
+    {
+     "item": "หม้อสีม่วง",
+     "qty": 3,
+     "icon": "pouch"
+    },
+    {
+     "item": "เศษเหล็ก",
+     "qty": 10,
+     "icon": "scrap"
+    }
+   ]
+  },
+  {
+   "id": "spark-of-the-elements",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "ประกายแห่งธาตุ",
+   "name_en": "Spark of the Elements",
+   "level": 15,
+   "lv": 15,
+   "giver": "นักเอนชานต์",
+   "accept": "npc",
+   "desc": "อาวุธทุกชิ้นมีธาตุซ่อนอยู่ข้างใน เอนชานต์อาวุธหรือชุดเกราะด้วยธาตุใดก็ได้",
+   "objective": "เอนชานต์อาวุธหรือชุดเกราะให้ถึงธาตุ Lv 1",
+   "rewards": [
+    "1,000 ทอง",
+    "11,100 XP",
+    "คริสตัลไฟ ×3",
+    "คริสตัลน้ำแข็ง ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 1000,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 11100,
+     "icon": "xp"
+    },
+    {
+     "item": "คริสตัลไฟ",
+     "qty": 3,
+     "icon": "fire"
+    },
+    {
+     "item": "คริสตัลน้ำแข็ง",
+     "qty": 3,
+     "icon": "ice"
+    }
+   ]
+  },
+  {
+   "id": "brewer-s-apprentice",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "ศิษย์นักปรุงยา",
+   "name_en": "Brewer's Apprentice",
+   "level": 4,
+   "lv": 4,
+   "giver": "นักเล่นแร่แปรธาตุ",
+   "accept": "npc",
+   "desc": "เรียนรู้พื้นฐาน: ปรุงยาฟื้นพลังชีวิต (กลาง) ที่โต๊ะของข้า 2 ครั้ง ต้องใช้เมือกสไลม์และยาขนาดเล็ก",
+   "objective": "สร้างยาฟื้นพลังชีวิต (กลาง) 2 ครั้ง",
+   "rewards": [
+    "400 ทอง",
+    "860 XP",
+    "ยาฟื้นพลังชีวิต (เล็ก) ×6",
+    "ยาฟื้นมานา (เล็ก) ×4"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 400,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 860,
+     "icon": "xp"
+    },
+    {
+     "item": "ยาฟื้นพลังชีวิต (เล็ก)",
+     "qty": 6,
+     "icon": "hp_s"
+    },
+    {
+     "item": "ยาฟื้นมานา (เล็ก)",
+     "qty": 4,
+     "icon": "mp_s"
+    }
+   ]
+  },
+  {
+   "id": "glowcap-harvest",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "เก็บเห็ดเรืองแสง",
+   "name_en": "Glowcap Harvest",
+   "level": 6,
+   "lv": 6,
+   "giver": "นักเล่นแร่แปรธาตุ",
+   "accept": "npc",
+   "desc": "สปอร์เห็ดเรืองแสงในชายป่ากระซิบสว่างที่สุด นำมาให้ข้า 3 ชิ้น",
+   "objective": "นำสปอร์เห็ดเรืองแสง 3 ชิ้นมาส่ง",
+   "rewards": [
+    "900 ทอง",
+    "2,910 XP",
+    "ยาฟื้นพลังชีวิต (กลาง) ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 900,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 2910,
+     "icon": "xp"
+    },
+    {
+     "item": "ยาฟื้นพลังชีวิต (กลาง)",
+     "qty": 2,
+     "icon": "hp_m"
+    }
+   ]
+  },
+  {
+   "id": "three-become-one",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "สามรวมเป็นหนึ่ง",
+   "name_en": "Three Become One",
+   "level": 8,
+   "lv": 8,
+   "giver": "นักเล่นแร่แปรธาตุ",
+   "accept": "npc",
+   "desc": "การหลอมรวมเปลี่ยนไอเท็มเหลือใช้สามชิ้นให้กลายเป็นของที่ดีกว่า ลองหลอมรวมสักครั้ง",
+   "objective": "หลอมรวมไอเท็มที่นักเล่นแร่แปรธาตุ 1 ครั้ง",
+   "rewards": [
+    "1,000 ทอง",
+    "3,140 XP",
+    "หม้อสีม่วง ×5"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 1000,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 3140,
+     "icon": "xp"
+    },
+    {
+     "item": "หม้อสีม่วง",
+     "qty": 5,
+     "icon": "pouch"
+    }
+   ]
+  },
+  {
+   "id": "carved-in-stone",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "สลักลงศิลา",
+   "name_en": "Carved in Stone",
+   "level": 10,
+   "lv": 10,
+   "giver": "ช่างรูน",
+   "accept": "npc",
+   "desc": "รูนมอบจิตวิญญาณให้อุปกรณ์ ใส่รูนลงในไอเท็มที่มีช่องว่าง",
+   "objective": "ใส่รูนลงในอุปกรณ์ 1 ครั้ง",
+   "rewards": [
+    "800 ทอง",
+    "4,890 XP",
+    "หินรูน ×5",
+    "รูนสีแดง ×1"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 800,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 4890,
+     "icon": "xp"
+    },
+    {
+     "item": "หินรูน",
+     "qty": 5,
+     "icon": "runeshard"
+    },
+    {
+     "item": "รูนสีแดง",
+     "qty": 1,
+     "icon": "rune"
+    }
+   ]
+  },
+  {
+   "id": "slime-wrangler",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "คนต้อนสไลม์",
+   "name_en": "Slime Wrangler",
+   "level": 3,
+   "lv": 3,
+   "giver": "ผู้ดูแลคอกสัตว์",
+   "accept": "npc",
+   "desc": "สไลม์เป็นสัตว์เลี้ยงที่ร่าเริงและอึด จับสไลม์ 3 ตัว",
+   "objective": "จับสไลม์ 3 ตัว",
+   "rewards": [
+    "400 ทอง",
+    "630 XP",
+    "คริสตัลผนึก ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 400,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 630,
+     "icon": "xp"
+    },
+    {
+     "item": "คริสตัลผนึก",
+     "qty": 3,
+     "icon": "soul"
+    }
+   ]
+  },
+  {
+   "id": "a-star-is-born",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "ดาวดวงใหม่",
+   "name_en": "A Star is Born",
+   "level": 8,
+   "lv": 8,
+   "giver": "ผู้ดูแลคอกสัตว์",
+   "accept": "npc",
+   "desc": "บางตัวก็เกิดมาเก่งกว่าตัวอื่น จับ Pet ที่มี 3★ ขึ้นไป",
+   "objective": "จับมอนสเตอร์ 1 ตัว ที่มี 3★ ขึ้นไป",
+   "rewards": [
+    "1,000 ทอง",
+    "3,770 XP",
+    "ดอกไม้ ×2",
+    "คริสตัลผนึก ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 1000,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 3770,
+     "icon": "xp"
+    },
+    {
+     "item": "ดอกไม้",
+     "qty": 2,
+     "icon": "flower"
+    },
+    {
+     "item": "คริสตัลผนึก",
+     "qty": 3,
+     "icon": "soul"
+    }
+   ]
+  },
+  {
+   "id": "beast-tamer",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "ผู้ฝึกสัตว์ป่า",
+   "name_en": "Beast Tamer",
+   "level": 10,
+   "lv": 10,
+   "giver": "ผู้ดูแลคอกสัตว์",
+   "accept": "npc",
+   "desc": "หมาป่า หมูป่า กิ้งก่า: นักล่าสี่ขาเป็นสหายที่ภักดี จับสัตว์สี่ขา 3 ตัว",
+   "objective": "จับสัตว์สี่ขา 3 ตัว",
+   "rewards": [
+    "1,200 ทอง",
+    "5,860 XP",
+    "ดอกไม้ ×1",
+    "คริสตัลผนึก ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 1200,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 5860,
+     "icon": "xp"
+    },
+    {
+     "item": "ดอกไม้",
+     "qty": 1,
+     "icon": "flower"
+    },
+    {
+     "item": "คริสตัลผนึก",
+     "qty": 3,
+     "icon": "soul"
+    }
+   ]
+  },
+  {
+   "id": "bug-collector",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "นักสะสมแมลง",
+   "name_en": "Bug Collector",
+   "level": 16,
+   "lv": 16,
+   "giver": "ผู้ดูแลคอกสัตว์",
+   "accept": "npc",
+   "desc": "แมลงทะเลทรายแกร่งกว่าที่เห็น จับแมลง 3 ตัว",
+   "objective": "จับแมลง 3 ตัว",
+   "rewards": [
+    "2,500 ทอง",
+    "15,300 XP",
+    "คริสตัลผนึกสีม่วง (น่าจะเป็นขั้น Greater) ×1"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 2500,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 15300,
+     "icon": "xp"
+    },
+    {
+     "item": "คริสตัลผนึกสีม่วง (น่าจะเป็นขั้น Greater)",
+     "qty": 1,
+     "icon": "soul_p"
+    }
+   ]
+  },
+  {
+   "id": "growing-together",
+   "tab": "เควสรอง",
+   "type": "side",
+   "name": "เติบโตไปด้วยกัน",
+   "name_en": "Growing Together",
+   "level": 15,
+   "lv": 15,
+   "giver": "ผู้ดูแลคอกสัตว์",
+   "accept": "npc",
+   "desc": "Pet เรียนรู้จากทุกการต่อสู้ที่ผ่านไปด้วยกัน เลี้ยง Pet ให้ถึง Lv 15",
+   "objective": "เลี้ยง Pet ตัวใดก็ได้ให้ถึง Lv 15",
+   "rewards": [
+    "2,000 ทอง",
+    "11,100 XP",
+    "ดอกไม้ ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 2000,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 11100,
+     "icon": "xp"
+    },
+    {
+     "item": "ดอกไม้",
+     "qty": 2,
+     "icon": "flower"
+    }
+   ]
+  },
+  {
+   "id": "imp-infestation",
+   "tab": "ล่าค่าหัว",
+   "type": "bounty",
+   "name": "อิมป์ระบาด",
+   "name_en": "Imp Infestation",
+   "level": 2,
+   "lv": 2,
+   "giver": null,
+   "accept": "log",
+   "desc": "อิมป์เห็ดขโมยของจากฟาร์มฝั่งตะวันตก ค่าหัว: อิมป์ 20 ตัว",
+   "objective": "กำจัดอิมป์เห็ด 20 ตัว",
+   "rewards": [
+    "350 ทอง",
+    "450 XP",
+    "ยาฟื้นพลังชีวิต (เล็ก) ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 350,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 450,
+     "icon": "xp"
+    },
+    {
+     "item": "ยาฟื้นพลังชีวิต (เล็ก)",
+     "qty": 3,
+     "icon": "hp_s"
+    }
+   ]
+  },
+  {
+   "id": "strangled-paths",
+   "tab": "ล่าค่าหัว",
+   "type": "bounty",
+   "name": "ทางที่ถูกรัดคอ",
+   "name_en": "Strangled Paths",
+   "level": 11,
+   "lv": 11,
+   "giver": null,
+   "accept": "log",
+   "desc": "เถาวัลย์รัดคอปกคลุมทางเดินในป่าจนหมด ตัดพวกมันลง 20 ต้น",
+   "objective": "กำจัดเถาวัลย์รัดคอ 20 ตัว",
+   "rewards": [
+    "1,400 ทอง",
+    "8,280 XP",
+    "ยาฟื้นพลังชีวิต (กลาง) ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 1400,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 8280,
+     "icon": "xp"
+    },
+    {
+     "item": "ยาฟื้นพลังชีวิต (กลาง)",
+     "qty": 3,
+     "icon": "hp_m"
+    }
+   ]
+  },
+  {
+   "id": "moss-and-stone",
+   "tab": "ล่าค่าหัว",
+   "type": "bounty",
+   "name": "ตะไคร่กับศิลา",
+   "name_en": "Moss and Stone",
+   "level": 13,
+   "lv": 13,
+   "giver": null,
+   "accept": "log",
+   "desc": "โกเลมตะไคร่บดขยี้ทุกคนที่หลงเข้าไปในบึง ทุบพวกมัน 15 ตัว",
+   "objective": "กำจัดโกเลมตะไคร่ 15 ตัว",
+   "rewards": [
+    "1,600 ทอง",
+    "11,600 XP",
+    "เศษเหล็ก ×8"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 1600,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 11600,
+     "icon": "xp"
+    },
+    {
+     "item": "เศษเหล็ก",
+     "qty": 8,
+     "icon": "scrap"
+    }
+   ]
+  },
+  {
+   "id": "elderwood-champions",
+   "tab": "ล่าค่าหัว",
+   "type": "bounty",
+   "name": "ยอดฝีมือแห่งป่าเอลเดอร์",
+   "name_en": "Elderwood Champions",
+   "level": 14,
+   "lv": 14,
+   "giver": null,
+   "accept": "log",
+   "desc": "มอนสเตอร์ระดับอีลิทเป็นผู้นำฝูงในป่าเอลเดอร์ กำจัดอีลิทที่นั่น 2 ตัว",
+   "objective": "กำจัดมอนสเตอร์ระดับอีลิท 2 ตัว ในใจกลางป่าเอลเดอร์",
+   "rewards": [
+    "2,200 ทอง",
+    "15,500 XP",
+    "แร่สีส้ม ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 2200,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 15500,
+     "icon": "xp"
+    },
+    {
+     "item": "แร่สีส้ม",
+     "qty": 2,
+     "icon": "ore"
+    }
+   ]
+  },
+  {
+   "id": "scarab-swarm",
+   "tab": "ล่าค่าหัว",
+   "type": "bounty",
+   "name": "ฝูงด้วงทราย",
+   "name_en": "Scarab Swarm",
+   "level": 15,
+   "lv": 15,
+   "giver": null,
+   "accept": "log",
+   "desc": "ด้วงทรายแพร่พันธุ์เร็วกว่าที่เรานับทัน บี้พวกมัน 40 ตัว",
+   "objective": "กำจัดด้วงทราย 40 ตัว",
+   "rewards": [
+    "2,000 ทอง",
+    "17,800 XP",
+    "ยาฟื้นมานา (กลาง) ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 2000,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 17800,
+     "icon": "xp"
+    },
+    {
+     "item": "ยาฟื้นมานา (กลาง)",
+     "qty": 3,
+     "icon": "mp_m"
+    }
+   ],
+   "translated": true
+  },
+  {
+   "id": "into-the-frenzy",
+   "tab": "ล่าค่าหัว",
+   "type": "bounty",
+   "name": "ดิ่งสู่ความบ้าคลั่ง",
+   "name_en": "Into the Frenzy",
+   "level": 8,
+   "lv": 8,
+   "giver": null,
+   "accept": "log",
+   "desc": "ทุกครั้งที่ออกนอกกำแพงคือการล่า ยิ่งรอดนาน การ์ดรูนยิ่งแกร่ง ไปให้ถึงระดับการล่า Lv 10 ในการออกล่าครั้งเดียว",
+   "objective": "ไปให้ถึงระดับการล่า Lv 10 ในการล่าครั้งเดียว",
+   "rewards": [
+    "800 ทอง",
+    "4,400 XP",
+    "หินรูน ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 800,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 4400,
+     "icon": "xp"
+    },
+    {
+     "item": "หินรูน",
+     "qty": 2,
+     "icon": "runeshard"
+    }
+   ]
+  },
+  {
+   "id": "stingers-in-the-sand",
+   "tab": "ล่าค่าหัว",
+   "type": "bounty",
+   "name": "เหล็กในใต้ผืนทราย",
+   "name_en": "Stingers in the Sand",
+   "level": 24,
+   "lv": 24,
+   "giver": null,
+   "accept": "log",
+   "desc": "แมงป่องล่าเหยื่อซุ่มรออยู่ใต้ผืนทราย กำจัด 25 ตัว",
+   "objective": "กำจัดแมงป่องล่าเหยื่อ 25 ตัว",
+   "rewards": [
+    "3,500 ทอง",
+    "41,600 XP",
+    "ยาฟื้นพลังชีวิต (กลาง) ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 3500,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 41600,
+     "icon": "xp"
+    },
+    {
+     "item": "ยาฟื้นพลังชีวิต (กลาง)",
+     "qty": 2,
+     "icon": "hp_m"
+    }
+   ]
+  },
+  {
+   "id": "worm-sign",
+   "tab": "ล่าค่าหัว",
+   "type": "bounty",
+   "name": "สัญญาณหนอนยักษ์",
+   "name_en": "Worm Sign",
+   "level": 25,
+   "lv": 25,
+   "giver": null,
+   "accept": "log",
+   "desc": "ที่ใดมีตัวอ่อน ที่นั่นมีหนอนยักษ์อยู่ไม่ไกล ทำลายตัวอ่อนหนอนทราย 30 ตัว",
+   "objective": "กำจัดตัวอ่อนหนอนทราย 30 ตัว",
+   "rewards": [
+    "3,800 ทอง",
+    "45,400 XP",
+    "แร่สีส้ม ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 3800,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 45400,
+     "icon": "xp"
+    },
+    {
+     "item": "แร่สีส้ม",
+     "qty": 2,
+     "icon": "ore"
+    }
+   ]
+  },
+  {
+   "id": "champions-of-khar",
+   "tab": "ล่าค่าหัว",
+   "type": "bounty",
+   "name": "ยอดฝีมือแห่งคาร์",
+   "name_en": "Champions of Khar",
+   "level": 26,
+   "lv": 26,
+   "giver": null,
+   "accept": "log",
+   "desc": "กำจัดมอนสเตอร์ระดับอีลิท 3 ตัวในทะเลทรายคาร์",
+   "objective": "กำจัดมอนสเตอร์ระดับอีลิท 3 ตัว ในทะเลทรายคาร์",
+   "rewards": [
+    "5,000 ทอง",
+    "63,400 XP",
+    "แร่สีส้ม ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 5000,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 63400,
+     "icon": "xp"
+    },
+    {
+     "item": "แร่สีส้ม",
+     "qty": 3,
+     "icon": "ore"
+    }
+   ]
+  },
+  {
+   "id": "elite-hunter",
+   "tab": "ล่าค่าหัว",
+   "type": "bounty",
+   "name": "นักล่าอีลิท",
+   "name_en": "Elite Hunter",
+   "level": 20,
+   "lv": 20,
+   "giver": null,
+   "accept": "log",
+   "desc": "อีลิทพกของดีที่สุด กำจัดมอนสเตอร์ระดับอีลิท 5 ตัวที่ใดก็ได้",
+   "objective": "กำจัดมอนสเตอร์ระดับอีลิท 5 ตัว",
+   "rewards": [
+    "5,000 ทอง",
+    "40,400 XP",
+    "แร่สีส้ม ×3",
+    "คริสตัลผนึกสีม่วง (น่าจะเป็นขั้น Greater) ×1"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 5000,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 40400,
+     "icon": "xp"
+    },
+    {
+     "item": "แร่สีส้ม",
+     "qty": 3,
+     "icon": "ore"
+    },
+    {
+     "item": "คริสตัลผนึกสีม่วง (น่าจะเป็นขั้น Greater)",
+     "qty": 1,
+     "icon": "soul_p"
+    }
+   ]
+  },
+  {
+   "id": "bounty-board-cull-the-wilds",
+   "tab": "ประจำวัน",
+   "type": "daily",
+   "name": "กระดานค่าหัว: กวาดล้างพงไพร",
+   "name_en": "Bounty Board: Cull the Wilds",
+   "level": 5,
+   "lv": 5,
+   "giver": null,
+   "accept": "log",
+   "desc": "ประกาศวันนี้: ลดจำนวนมอนสเตอร์ที่เลเวลใกล้เคียงกับเจ้า กำจัด 60 ตัว",
+   "objective": "กำจัดมอนสเตอร์ 60 ตัว ที่เลเวลใกล้เคียงเจ้า (ต่ำกว่าไม่เกิน 8)",
+   "rewards": [
+    "400 ทอง",
+    "6,680 XP",
+    "Town Portal Scroll ×1"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 400,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 6680,
+     "icon": "xp"
+    },
+    {
+     "item": "Town Portal Scroll",
+     "qty": 1,
+     "icon": "tps"
+    }
+   ]
+  },
+  {
+   "id": "bounty-board-elite-contract",
+   "tab": "ประจำวัน",
+   "type": "daily",
+   "name": "กระดานค่าหัว: สัญญาล่าอีลิท",
+   "name_en": "Bounty Board: Elite Contract",
+   "level": 12,
+   "lv": 12,
+   "giver": null,
+   "accept": "log",
+   "desc": "สัญญาสำหรับนักล่าตัวจริง กำจัดมอนสเตอร์ระดับอีลิทที่เลเวลใกล้เคียงกับเจ้า 2 ตัว",
+   "objective": "กำจัดมอนสเตอร์ระดับอีลิท 2 ตัว ที่เลเวลใกล้เคียงเจ้า (ต่ำกว่าไม่เกิน 8)",
+   "rewards": [
+    "640 ทอง",
+    "8,910 XP",
+    "แร่สีส้ม ×1"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 640,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 8910,
+     "icon": "xp"
+    },
+    {
+     "item": "แร่สีส้ม",
+     "qty": 1,
+     "icon": "ore"
+    }
+   ]
+  },
+  {
+   "id": "bounty-board-warlord-s-head",
+   "tab": "ประจำวัน",
+   "type": "daily",
+   "name": "กระดานค่าหัว: หัวของขุนศึก",
+   "name_en": "Bounty Board: Warlord's Head",
+   "level": 15,
+   "lv": 15,
+   "giver": null,
+   "accept": "log",
+   "desc": "ร่วมโค่นบอสที่เลเวลใกล้เคียงกับเจ้า 1 ตัว",
+   "objective": "กำจัดบอส 1 ตัว ที่เลเวลใกล้เคียงเจ้า (ต่ำกว่าไม่เกิน 10)",
+   "rewards": [
+    "960 ทอง",
+    "11,140 XP",
+    "แร่สีส้ม ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 960,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 11140,
+     "icon": "xp"
+    },
+    {
+     "item": "แร่สีส้ม",
+     "qty": 2,
+     "icon": "ore"
+    }
+   ]
+  },
+  {
+   "id": "bounty-board-joint-patrol",
+   "tab": "ประจำวัน",
+   "type": "daily",
+   "name": "กระดานค่าหัว: ลาดตระเวนร่วม",
+   "name_en": "Bounty Board: Joint Patrol",
+   "level": 10,
+   "lv": 10,
+   "giver": null,
+   "accept": "log",
+   "desc": "ลาดตระเวนกับปาร์ตี้แล้วกำจัดมอนสเตอร์ที่เลเวลใกล้เคียงกับเจ้า 30 ตัว ขณะมีเพื่อนในปาร์ตี้อยู่แผนที่เดียวกัน",
+   "objective": "กำจัดมอนสเตอร์ 30 ตัว ขณะอยู่ในปาร์ตี้ ที่เลเวลใกล้เคียงเจ้า (ต่ำกว่าไม่เกิน 8)",
+   "rewards": [
+    "480 ทอง",
+    "6,680 XP",
+    "ยาฟื้นพลังชีวิต (กลาง) ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 480,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 6680,
+     "icon": "xp"
+    },
+    {
+     "item": "ยาฟื้นพลังชีวิต (กลาง)",
+     "qty": 2,
+     "icon": "hp_m"
+    }
+   ]
+  },
+  {
+   "id": "bounty-board-frenzied-hunt",
+   "tab": "ประจำวัน",
+   "type": "daily",
+   "name": "กระดานค่าหัว: การล่าอันบ้าคลั่ง",
+   "name_en": "Bounty Board: Frenzied Hunt",
+   "level": 5,
+   "lv": 5,
+   "giver": null,
+   "accept": "log",
+   "desc": "อยู่ในป่าให้นานพอ: ไปให้ถึงระดับการล่า Lv 8 ในการล่าครั้งเดียว",
+   "objective": "ไปให้ถึงระดับการล่า Lv 8 ในการล่าครั้งเดียว",
+   "rewards": [
+    "400 ทอง",
+    "5,340 XP",
+    "หินรูน ×1"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 400,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 5340,
+     "icon": "xp"
+    },
+    {
+     "item": "หินรูน",
+     "qty": 1,
+     "icon": "runeshard"
+    }
+   ]
+  },
+  {
+   "id": "stable-supplies",
+   "tab": "ประจำวัน",
+   "type": "daily",
+   "name": "เติมสัตว์ในคอก",
+   "name_en": "Stable Supplies",
+   "level": 5,
+   "lv": 5,
+   "giver": "ผู้ดูแลคอกสัตว์",
+   "accept": "npc",
+   "desc": "คอกสัตว์ต้องการสมาชิกใหม่เสมอ จับมอนสเตอร์ 2 ตัวในวันนี้",
+   "objective": "จับมอนสเตอร์ 2 ตัว",
+   "rewards": [
+    "320 ทอง",
+    "4,450 XP",
+    "คริสตัลผนึก ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "ทอง",
+     "qty": 320,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 4450,
+     "icon": "xp"
+    },
+    {
+     "item": "คริสตัลผนึก",
+     "qty": 2,
+     "icon": "soul"
+    }
+   ]
+  }
  ]
 }

@@ -1,9 +1,1436 @@
 {
  "note": "Quest log tabs: Journal, Main Story, Side, Bounties, Tower, Daily. Up to 10 active quests.",
+ "rules": [
+  "You can hold up to 10 active quests at once (counter at the bottom of the log).",
+  "Main Story and Side quests are accepted by talking to the NPC named on the quest. Talking to an NPC opens the log on that NPC's own tab, with an Accept button.",
+  "Bounties and Daily Bounty Board postings have an Accept button right in the quest log; no NPC needed. Stable Supplies is the exception: talk to the Stable Master.",
+  "Active quests can be tracked or untracked on the HUD. Abandon needs a second click to confirm.",
+  "Quests above your level are listed under 'Level too low' with their requirement in red; you can read them but not accept them.",
+  "The Tower tab was empty ('Nothing here right now.') when these screenshots were taken."
+ ],
+ "item_note": "Reward item names marked unsure are named from their icon only; the quest log shows icons without names.",
+ "items": {
+  "gold": {
+   "name": "Gold",
+   "sure": true
+  },
+  "xp": {
+   "name": "XP",
+   "sure": true
+  },
+  "soul": {
+   "name": "Soul Crystal",
+   "sure": true
+  },
+  "soul_p": {
+   "name": "Purple Soul Crystal (likely Greater)",
+   "sure": false
+  },
+  "hp_s": {
+   "name": "Small HP Potion",
+   "sure": true
+  },
+  "mp_s": {
+   "name": "Small MP Potion",
+   "sure": false
+  },
+  "hp_m": {
+   "name": "HP Potion",
+   "sure": false
+  },
+  "mp_m": {
+   "name": "MP Potion",
+   "sure": false
+  },
+  "flower": {
+   "name": "Flower",
+   "sure": true
+  },
+  "tps": {
+   "name": "Town Portal Scroll",
+   "sure": false
+  },
+  "book": {
+   "name": "Blue Tome",
+   "sure": false
+  },
+  "ore": {
+   "name": "Orange Ore",
+   "sure": false
+  },
+  "scrap": {
+   "name": "Iron Scrap",
+   "sure": false
+  },
+  "pouch": {
+   "name": "Purple Pot",
+   "sure": false
+  },
+  "runeshard": {
+   "name": "Rune Stone",
+   "sure": false
+  },
+  "rune": {
+   "name": "Red Rune",
+   "sure": false
+  },
+  "fire": {
+   "name": "Fire Crystal",
+   "sure": false
+  },
+  "ice": {
+   "name": "Ice Crystal",
+   "sure": false
+  }
+ },
+ "source": "raw/quests_en/*.png, raw/quests_th/*.png",
  "quests": [
-  {"tab": "Main Story", "name": "First Steps", "level": 1, "giver": "Elder Rowan", "desc": "Leave through the west gate and defeat 10 monsters in Whisperwood.", "objective": "Defeat 10 monsters in Whisperwood", "rewards": ["300 Gold", "370 XP", "Soul Crystal ×1", "HP Potion ×5"]},
-  {"tab": "Main Story", "name": "A Loyal Friend", "level": 1, "giver": "Elder Rowan", "desc": "Weaken a monster below 30% HP, then use a Soul Crystal on it to capture it.", "objective": "Capture 1 monster", "rewards": ["450 XP", "Flower ×1", "Soul Crystal ×2"]},
-  {"tab": "Main Story", "name": "The Job Trial", "level": 8, "desc": "Prove yourself: defeat 30 monsters in the western woods, then pick a class at Lv 10.", "objective": "Defeat 30 monsters in Whisperwood, Elderwood Deep", "rewards": ["500 Gold", "3,770 XP"]},
-  {"tab": "Main Story", "name": "Trial of Ascension", "level": 33, "desc": "Defeat 150 monsters of Lv 28+. Then bring an Ascension Sigil and 40 in your main status to your Job Master.", "objective": "Defeat 150 Lv 28+ monsters", "items_needed": ["Ascension Sigil — dropped by bosses of Lv 25 and up, about 50% per boss kill"]}
+  {
+   "id": "first-steps",
+   "tab": "Main Story",
+   "type": "main",
+   "name": "First Steps",
+   "name_en": "First Steps",
+   "level": 1,
+   "lv": 1,
+   "giver": "Elder Rowan",
+   "accept": "npc",
+   "desc": "Leave through the west gate and defeat 10 monsters in Whisperwood.",
+   "objective": "Defeat 10 monsters in Whisperwood",
+   "rewards": [
+    "300 Gold",
+    "370 XP",
+    "Soul Crystal ×1",
+    "Small HP Potion ×5"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 300,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 370,
+     "icon": "xp"
+    },
+    {
+     "item": "Soul Crystal",
+     "qty": 1,
+     "icon": "soul"
+    },
+    {
+     "item": "Small HP Potion",
+     "qty": 5,
+     "icon": "hp_s"
+    }
+   ]
+  },
+  {
+   "id": "a-loyal-friend",
+   "tab": "Main Story",
+   "type": "main",
+   "name": "A Loyal Friend",
+   "name_en": "A Loyal Friend",
+   "level": 1,
+   "lv": 1,
+   "giver": "Elder Rowan",
+   "accept": "npc",
+   "desc": "Weaken a monster below 30% HP, then use a Soul Crystal on it to capture it.",
+   "objective": "Capture 1 monsters",
+   "rewards": [
+    "450 XP",
+    "Flower ×1",
+    "Soul Crystal ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "XP",
+     "qty": 450,
+     "icon": "xp"
+    },
+    {
+     "item": "Flower",
+     "qty": 1,
+     "icon": "flower"
+    },
+    {
+     "item": "Soul Crystal",
+     "qty": 2,
+     "icon": "soul"
+    }
+   ]
+  },
+  {
+   "id": "the-job-trial",
+   "tab": "Main Story",
+   "type": "main",
+   "name": "The Job Trial",
+   "name_en": "The Job Trial",
+   "level": 8,
+   "lv": 8,
+   "giver": "Job Master",
+   "accept": "npc",
+   "desc": "Prove yourself: defeat 30 monsters in the western woods, then pick a class at Lv 10.",
+   "objective": "Defeat 30 monsters in Whisperwood, Elderwood Deep",
+   "rewards": [
+    "500 Gold",
+    "3,770 XP"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 500,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 3770,
+     "icon": "xp"
+    }
+   ],
+   "note": "Pick your class at Lv 10 from a Job Master in the Eldoria Guild Hall."
+  },
+  {
+   "id": "trial-of-ascension",
+   "tab": "Main Story",
+   "type": "main",
+   "name": "Trial of Ascension",
+   "name_en": "Trial of Ascension",
+   "level": 33,
+   "lv": 33,
+   "giver": "Job Master",
+   "accept": "npc",
+   "desc": "Defeat 150 monsters of Lv 28+. Then bring an Ascension Sigil and 40 in your main status to your Job Master.",
+   "objective": "Defeat 150 Lv 28+ monsters",
+   "rewards": [],
+   "reward_items": [],
+   "items_needed": [
+    "Ascension Sigil — dropped by bosses of Lv 25 and up, about 50% per boss kill. Keep it in your bag and bring it to your Job Master."
+   ],
+   "note": "Also needs 40 points in your main stat. Rewards are hidden until you reach Lv 33."
+  },
+  {
+   "id": "know-thy-kingdom",
+   "tab": "Side",
+   "type": "side",
+   "name": "Know Thy Kingdom",
+   "name_en": "Know Thy Kingdom",
+   "level": 5,
+   "lv": 5,
+   "giver": "Elder Rowan",
+   "accept": "npc",
+   "desc": "An adventurer should know every road. Step through all four gates of Eldoria. A quick peek is enough, the far ones are deadly!",
+   "objective": "Set foot in Whisperwood, Dunes of Khar, Fallen Outskirts, Mirewood Bog",
+   "rewards": [
+    "800 Gold",
+    "2,910 XP",
+    "Town Portal Scroll ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 800,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 2910,
+     "icon": "xp"
+    },
+    {
+     "item": "Town Portal Scroll",
+     "qty": 3,
+     "icon": "tps"
+    }
+   ]
+  },
+  {
+   "id": "pocket-change",
+   "tab": "Side",
+   "type": "side",
+   "name": "Pocket Change",
+   "name_en": "Pocket Change",
+   "level": 4,
+   "lv": 4,
+   "giver": "Elder Rowan",
+   "accept": "npc",
+   "desc": "Every hero needs coin for potions. Earn 3,000 gold any way you like: loot, selling, bounties.",
+   "objective": "Earn 3,000 gold (quest rewards don't count)",
+   "rewards": [
+    "1,550 XP",
+    "Small HP Potion ×10",
+    "Town Portal Scroll ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "XP",
+     "qty": 1550,
+     "icon": "xp"
+    },
+    {
+     "item": "Small HP Potion",
+     "qty": 10,
+     "icon": "hp_s"
+    },
+    {
+     "item": "Town Portal Scroll",
+     "qty": 2,
+     "icon": "tps"
+    }
+   ]
+  },
+  {
+   "id": "strength-in-numbers",
+   "tab": "Side",
+   "type": "side",
+   "name": "Strength in Numbers",
+   "name_en": "Strength in Numbers",
+   "level": 10,
+   "lv": 10,
+   "giver": null,
+   "accept": null,
+   "desc": "",
+   "objective": "",
+   "rewards": [],
+   "reward_items": [],
+   "pending": true
+  },
+  {
+   "id": "seeds-of-power",
+   "tab": "Side",
+   "type": "side",
+   "name": "Seeds of Power",
+   "name_en": "Seeds of Power",
+   "level": 10,
+   "lv": 10,
+   "giver": "Job Master",
+   "accept": "npc",
+   "desc": "Strength grows from the Passive Tree. Open it with P and learn 3 passive nodes.",
+   "objective": "Learn 3 passive nodes",
+   "rewards": [
+    "600 Gold",
+    "5,860 XP",
+    "Small MP Potion ×5"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 600,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 5860,
+     "icon": "xp"
+    },
+    {
+     "item": "Small MP Potion",
+     "qty": 5,
+     "icon": "mp_s"
+    }
+   ]
+  },
+  {
+   "id": "seasoned-adventurer",
+   "tab": "Side",
+   "type": "side",
+   "name": "Seasoned Adventurer",
+   "name_en": "Seasoned Adventurer",
+   "level": 15,
+   "lv": 15,
+   "giver": "Job Master",
+   "accept": "npc",
+   "desc": "Your masters expect steady growth. Reach Lv 20.",
+   "objective": "Reach Lv 20",
+   "rewards": [
+    "3,000 Gold",
+    "Blue Tome ×1",
+    "HP Potion ×5"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 3000,
+     "icon": "gold"
+    },
+    {
+     "item": "Blue Tome",
+     "qty": 1,
+     "icon": "book"
+    },
+    {
+     "item": "HP Potion",
+     "qty": 5,
+     "icon": "hp_m"
+    }
+   ]
+  },
+  {
+   "id": "sharpen-your-edge",
+   "tab": "Side",
+   "type": "side",
+   "name": "Sharpen Your Edge",
+   "name_en": "Sharpen Your Edge",
+   "level": 4,
+   "lv": 4,
+   "giver": "Blacksmith",
+   "accept": "npc",
+   "desc": "A dull blade gets you killed. Bring any piece of gear to my anvil and enhance it to +3.",
+   "objective": "Enhance any item to +3",
+   "rewards": [
+    "500 Gold",
+    "860 XP",
+    "Orange Ore ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 500,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 860,
+     "icon": "xp"
+    },
+    {
+     "item": "Orange Ore",
+     "qty": 3,
+     "icon": "ore"
+    }
+   ],
+   "translated": true
+  },
+  {
+   "id": "scrap-collector",
+   "tab": "Side",
+   "type": "side",
+   "name": "Scrap Collector",
+   "name_en": "Scrap Collector",
+   "level": 6,
+   "lv": 6,
+   "giver": "Blacksmith",
+   "accept": "npc",
+   "desc": "My forge eats iron like a dragon eats gold. Bring me 24 Iron Scrap.",
+   "objective": "Bring 24 Iron Scrap",
+   "rewards": [
+    "600 Gold",
+    "2,430 XP",
+    "Orange Ore ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 600,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 2430,
+     "icon": "xp"
+    },
+    {
+     "item": "Orange Ore",
+     "qty": 3,
+     "icon": "ore"
+    }
+   ]
+  },
+  {
+   "id": "nothing-goes-to-waste",
+   "tab": "Side",
+   "type": "side",
+   "name": "Nothing Goes to Waste",
+   "name_en": "Nothing Goes to Waste",
+   "level": 5,
+   "lv": 5,
+   "giver": "Blacksmith",
+   "accept": "npc",
+   "desc": "Unused gear is still good metal. Bring 10 items to salvage at my anvil.",
+   "objective": "Salvage 10 items at the Blacksmith",
+   "rewards": [
+    "800 Gold",
+    "1,290 XP",
+    "Purple Pot ×3",
+    "Iron Scrap ×10"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 800,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 1290,
+     "icon": "xp"
+    },
+    {
+     "item": "Purple Pot",
+     "qty": 3,
+     "icon": "pouch"
+    },
+    {
+     "item": "Iron Scrap",
+     "qty": 10,
+     "icon": "scrap"
+    }
+   ],
+   "translated": true
+  },
+  {
+   "id": "spark-of-the-elements",
+   "tab": "Side",
+   "type": "side",
+   "name": "Spark of the Elements",
+   "name_en": "Spark of the Elements",
+   "level": 15,
+   "lv": 15,
+   "giver": "Enchanter",
+   "accept": "npc",
+   "desc": "Every weapon has an element waiting inside. Enchant a weapon or armor with any element.",
+   "objective": "Enchant a weapon or armor to element Lv 1",
+   "rewards": [
+    "1,000 Gold",
+    "11,100 XP",
+    "Fire Crystal ×3",
+    "Ice Crystal ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 1000,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 11100,
+     "icon": "xp"
+    },
+    {
+     "item": "Fire Crystal",
+     "qty": 3,
+     "icon": "fire"
+    },
+    {
+     "item": "Ice Crystal",
+     "qty": 3,
+     "icon": "ice"
+    }
+   ]
+  },
+  {
+   "id": "brewer-s-apprentice",
+   "tab": "Side",
+   "type": "side",
+   "name": "Brewer's Apprentice",
+   "name_en": "Brewer's Apprentice",
+   "level": 4,
+   "lv": 4,
+   "giver": "Alchemist",
+   "accept": "npc",
+   "desc": "Learn the basics: brew HP Potions at my table twice. You'll need Slime Gel and a few small potions.",
+   "objective": "Craft HP Potion 2 time(s)",
+   "rewards": [
+    "400 Gold",
+    "860 XP",
+    "Small HP Potion ×6",
+    "Small MP Potion ×4"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 400,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 860,
+     "icon": "xp"
+    },
+    {
+     "item": "Small HP Potion",
+     "qty": 6,
+     "icon": "hp_s"
+    },
+    {
+     "item": "Small MP Potion",
+     "qty": 4,
+     "icon": "mp_s"
+    }
+   ]
+  },
+  {
+   "id": "glowcap-harvest",
+   "tab": "Side",
+   "type": "side",
+   "name": "Glowcap Harvest",
+   "name_en": "Glowcap Harvest",
+   "level": 6,
+   "lv": 6,
+   "giver": "Alchemist",
+   "accept": "npc",
+   "desc": "Glowcap spores shine brightest in Whisperwood. Bring me 3.",
+   "objective": "Bring 3 Glowcap Spore",
+   "rewards": [
+    "900 Gold",
+    "2,910 XP",
+    "HP Potion ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 900,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 2910,
+     "icon": "xp"
+    },
+    {
+     "item": "HP Potion",
+     "qty": 2,
+     "icon": "hp_m"
+    }
+   ]
+  },
+  {
+   "id": "three-become-one",
+   "tab": "Side",
+   "type": "side",
+   "name": "Three Become One",
+   "name_en": "Three Become One",
+   "level": 8,
+   "lv": 8,
+   "giver": "Alchemist",
+   "accept": "npc",
+   "desc": "Fusion turns three spare pieces into something better. Try it once.",
+   "objective": "Fuse items 1 time(s) at the Alchemist",
+   "rewards": [
+    "1,000 Gold",
+    "3,140 XP",
+    "Purple Pot ×5"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 1000,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 3140,
+     "icon": "xp"
+    },
+    {
+     "item": "Purple Pot",
+     "qty": 5,
+     "icon": "pouch"
+    }
+   ]
+  },
+  {
+   "id": "carved-in-stone",
+   "tab": "Side",
+   "type": "side",
+   "name": "Carved in Stone",
+   "name_en": "Carved in Stone",
+   "level": 10,
+   "lv": 10,
+   "giver": "Runesmith",
+   "accept": "npc",
+   "desc": "Runes give gear a soul. Socket a rune into an item that has an empty slot.",
+   "objective": "Socket a rune into gear 1 time",
+   "rewards": [
+    "800 Gold",
+    "4,890 XP",
+    "Rune Stone ×5",
+    "Red Rune ×1"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 800,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 4890,
+     "icon": "xp"
+    },
+    {
+     "item": "Rune Stone",
+     "qty": 5,
+     "icon": "runeshard"
+    },
+    {
+     "item": "Red Rune",
+     "qty": 1,
+     "icon": "rune"
+    }
+   ],
+   "translated": true
+  },
+  {
+   "id": "slime-wrangler",
+   "tab": "Side",
+   "type": "side",
+   "name": "Slime Wrangler",
+   "name_en": "Slime Wrangler",
+   "level": 3,
+   "lv": 3,
+   "giver": "Stable Master",
+   "accept": "npc",
+   "desc": "Slimes make cheerful, sturdy pets. Capture 3 of them.",
+   "objective": "Capture 3 slimes",
+   "rewards": [
+    "400 Gold",
+    "630 XP",
+    "Soul Crystal ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 400,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 630,
+     "icon": "xp"
+    },
+    {
+     "item": "Soul Crystal",
+     "qty": 3,
+     "icon": "soul"
+    }
+   ]
+  },
+  {
+   "id": "a-star-is-born",
+   "tab": "Side",
+   "type": "side",
+   "name": "A Star is Born",
+   "name_en": "A Star is Born",
+   "level": 8,
+   "lv": 8,
+   "giver": "Stable Master",
+   "accept": "npc",
+   "desc": "Some captures are simply born better. Capture a pet with 3★ or more.",
+   "objective": "Capture 1 monsters with 3★ or more",
+   "rewards": [
+    "1,000 Gold",
+    "3,770 XP",
+    "Flower ×2",
+    "Soul Crystal ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 1000,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 3770,
+     "icon": "xp"
+    },
+    {
+     "item": "Flower",
+     "qty": 2,
+     "icon": "flower"
+    },
+    {
+     "item": "Soul Crystal",
+     "qty": 3,
+     "icon": "soul"
+    }
+   ]
+  },
+  {
+   "id": "beast-tamer",
+   "tab": "Side",
+   "type": "side",
+   "name": "Beast Tamer",
+   "name_en": "Beast Tamer",
+   "level": 10,
+   "lv": 10,
+   "giver": "Stable Master",
+   "accept": "npc",
+   "desc": "Wolves, boars, lizards: four-legged hunters make loyal companions. Capture 3 beasts.",
+   "objective": "Capture 3 beasts",
+   "rewards": [
+    "1,200 Gold",
+    "5,860 XP",
+    "Flower ×1",
+    "Soul Crystal ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 1200,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 5860,
+     "icon": "xp"
+    },
+    {
+     "item": "Flower",
+     "qty": 1,
+     "icon": "flower"
+    },
+    {
+     "item": "Soul Crystal",
+     "qty": 3,
+     "icon": "soul"
+    }
+   ],
+   "translated": true
+  },
+  {
+   "id": "bug-collector",
+   "tab": "Side",
+   "type": "side",
+   "name": "Bug Collector",
+   "name_en": "Bug Collector",
+   "level": 16,
+   "lv": 16,
+   "giver": "Stable Master",
+   "accept": "npc",
+   "desc": "Desert insects are tougher than they look. Capture 3 insects.",
+   "objective": "Capture 3 insects",
+   "rewards": [
+    "2,500 Gold",
+    "15,300 XP",
+    "Purple Soul Crystal (likely Greater) ×1"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 2500,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 15300,
+     "icon": "xp"
+    },
+    {
+     "item": "Purple Soul Crystal (likely Greater)",
+     "qty": 1,
+     "icon": "soul_p"
+    }
+   ]
+  },
+  {
+   "id": "growing-together",
+   "tab": "Side",
+   "type": "side",
+   "name": "Growing Together",
+   "name_en": "Growing Together",
+   "level": 15,
+   "lv": 15,
+   "giver": "Stable Master",
+   "accept": "npc",
+   "desc": "Pets learn from every fight you share. Raise a pet to Lv 15.",
+   "objective": "Raise any pet to Lv 15",
+   "rewards": [
+    "2,000 Gold",
+    "11,100 XP",
+    "Flower ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 2000,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 11100,
+     "icon": "xp"
+    },
+    {
+     "item": "Flower",
+     "qty": 2,
+     "icon": "flower"
+    }
+   ],
+   "translated": true
+  },
+  {
+   "id": "imp-infestation",
+   "tab": "Bounties",
+   "type": "bounty",
+   "name": "Imp Infestation",
+   "name_en": "Imp Infestation",
+   "level": 2,
+   "lv": 2,
+   "giver": null,
+   "accept": "log",
+   "desc": "Mushroom Imps are stealing from the west farms. Bounty: 20 imps.",
+   "objective": "Defeat 20 Mushroom Imp",
+   "rewards": [
+    "350 Gold",
+    "450 XP",
+    "Small HP Potion ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 350,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 450,
+     "icon": "xp"
+    },
+    {
+     "item": "Small HP Potion",
+     "qty": 3,
+     "icon": "hp_s"
+    }
+   ]
+  },
+  {
+   "id": "strangled-paths",
+   "tab": "Bounties",
+   "type": "bounty",
+   "name": "Strangled Paths",
+   "name_en": "Strangled Paths",
+   "level": 11,
+   "lv": 11,
+   "giver": null,
+   "accept": "log",
+   "desc": "Vine Stranglers have choked the forest trails. Cut down 20.",
+   "objective": "Defeat 20 Vine Strangler",
+   "rewards": [
+    "1,400 Gold",
+    "8,280 XP",
+    "HP Potion ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 1400,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 8280,
+     "icon": "xp"
+    },
+    {
+     "item": "HP Potion",
+     "qty": 3,
+     "icon": "hp_m"
+    }
+   ]
+  },
+  {
+   "id": "moss-and-stone",
+   "tab": "Bounties",
+   "type": "bounty",
+   "name": "Moss and Stone",
+   "name_en": "Moss and Stone",
+   "level": 13,
+   "lv": 13,
+   "giver": null,
+   "accept": "log",
+   "desc": "Moss Golems crush anyone who wanders into the marsh. Smash 15.",
+   "objective": "Defeat 15 Moss Golem",
+   "rewards": [
+    "1,600 Gold",
+    "11,600 XP",
+    "Iron Scrap ×8"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 1600,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 11600,
+     "icon": "xp"
+    },
+    {
+     "item": "Iron Scrap",
+     "qty": 8,
+     "icon": "scrap"
+    }
+   ]
+  },
+  {
+   "id": "elderwood-champions",
+   "tab": "Bounties",
+   "type": "bounty",
+   "name": "Elderwood Champions",
+   "name_en": "Elderwood Champions",
+   "level": 14,
+   "lv": 14,
+   "giver": null,
+   "accept": "log",
+   "desc": "Elites lead the packs of the Elderwood. Defeat 2 elite monsters there.",
+   "objective": "Defeat 2 elite monsters in Elderwood Deep",
+   "rewards": [
+    "2,200 Gold",
+    "15,500 XP",
+    "Orange Ore ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 2200,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 15500,
+     "icon": "xp"
+    },
+    {
+     "item": "Orange Ore",
+     "qty": 2,
+     "icon": "ore"
+    }
+   ]
+  },
+  {
+   "id": "scarab-swarm",
+   "tab": "Bounties",
+   "type": "bounty",
+   "name": "Scarab Swarm",
+   "name_en": "Scarab Swarm",
+   "level": 15,
+   "lv": 15,
+   "giver": null,
+   "accept": "log",
+   "desc": "The scarabs breed faster than we can count. Squash 40.",
+   "objective": "Defeat 40 Sand Scarab",
+   "rewards": [
+    "2,000 Gold",
+    "17,800 XP",
+    "MP Potion ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 2000,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 17800,
+     "icon": "xp"
+    },
+    {
+     "item": "MP Potion",
+     "qty": 3,
+     "icon": "mp_m"
+    }
+   ]
+  },
+  {
+   "id": "into-the-frenzy",
+   "tab": "Bounties",
+   "type": "bounty",
+   "name": "Into the Frenzy",
+   "name_en": "Into the Frenzy",
+   "level": 8,
+   "lv": 8,
+   "giver": null,
+   "accept": "log",
+   "desc": "Every trip outside the walls is a hunt: the longer you survive, the stronger your rune cards. Reach Hunt Lv 10 in one trip.",
+   "objective": "Reach Hunt Lv 10 in a single hunt",
+   "rewards": [
+    "800 Gold",
+    "4,400 XP",
+    "Rune Stone ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 800,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 4400,
+     "icon": "xp"
+    },
+    {
+     "item": "Rune Stone",
+     "qty": 2,
+     "icon": "runeshard"
+    }
+   ]
+  },
+  {
+   "id": "stingers-in-the-sand",
+   "tab": "Bounties",
+   "type": "bounty",
+   "name": "Stingers in the Sand",
+   "name_en": "Stingers in the Sand",
+   "level": 24,
+   "lv": 24,
+   "giver": null,
+   "accept": "log",
+   "desc": "Scorpion Stalkers lie in wait beneath the sand. Defeat 25.",
+   "objective": "Defeat 25 Scorpion Stalker",
+   "rewards": [
+    "3,500 Gold",
+    "41,600 XP",
+    "HP Potion ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 3500,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 41600,
+     "icon": "xp"
+    },
+    {
+     "item": "HP Potion",
+     "qty": 2,
+     "icon": "hp_m"
+    }
+   ],
+   "translated": true
+  },
+  {
+   "id": "worm-sign",
+   "tab": "Bounties",
+   "type": "bounty",
+   "name": "Worm Sign",
+   "name_en": "Worm Sign",
+   "level": 25,
+   "lv": 25,
+   "giver": null,
+   "accept": "log",
+   "desc": "Where there are larvae, a giant worm is never far. Destroy 30 Sandworm Larvae.",
+   "objective": "Defeat 30 Sandworm Larva",
+   "rewards": [
+    "3,800 Gold",
+    "45,400 XP",
+    "Orange Ore ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 3800,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 45400,
+     "icon": "xp"
+    },
+    {
+     "item": "Orange Ore",
+     "qty": 2,
+     "icon": "ore"
+    }
+   ],
+   "translated": true
+  },
+  {
+   "id": "champions-of-khar",
+   "tab": "Bounties",
+   "type": "bounty",
+   "name": "Champions of Khar",
+   "name_en": "Champions of Khar",
+   "level": 26,
+   "lv": 26,
+   "giver": null,
+   "accept": "log",
+   "desc": "Defeat 3 elite monsters in the Dunes of Khar.",
+   "objective": "Defeat 3 elite monsters in Dunes of Khar",
+   "rewards": [
+    "5,000 Gold",
+    "63,400 XP",
+    "Orange Ore ×3"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 5000,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 63400,
+     "icon": "xp"
+    },
+    {
+     "item": "Orange Ore",
+     "qty": 3,
+     "icon": "ore"
+    }
+   ],
+   "translated": true
+  },
+  {
+   "id": "elite-hunter",
+   "tab": "Bounties",
+   "type": "bounty",
+   "name": "Elite Hunter",
+   "name_en": "Elite Hunter",
+   "level": 20,
+   "lv": 20,
+   "giver": null,
+   "accept": "log",
+   "desc": "Elites carry the best loot. Defeat 5 elite monsters anywhere.",
+   "objective": "Defeat 5 elite monsters",
+   "rewards": [
+    "5,000 Gold",
+    "40,400 XP",
+    "Orange Ore ×3",
+    "Purple Soul Crystal (likely Greater) ×1"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 5000,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 40400,
+     "icon": "xp"
+    },
+    {
+     "item": "Orange Ore",
+     "qty": 3,
+     "icon": "ore"
+    },
+    {
+     "item": "Purple Soul Crystal (likely Greater)",
+     "qty": 1,
+     "icon": "soul_p"
+    }
+   ],
+   "translated": true
+  },
+  {
+   "id": "bounty-board-cull-the-wilds",
+   "tab": "Daily",
+   "type": "daily",
+   "name": "Bounty Board: Cull the Wilds",
+   "name_en": "Bounty Board: Cull the Wilds",
+   "level": 5,
+   "lv": 5,
+   "giver": null,
+   "accept": "log",
+   "desc": "Today's posting: thin out the monsters near your level. Defeat 60 of them.",
+   "objective": "Defeat 60 monsters near your level (up to 8 below)",
+   "rewards": [
+    "400 Gold",
+    "6,680 XP",
+    "Town Portal Scroll ×1"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 400,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 6680,
+     "icon": "xp"
+    },
+    {
+     "item": "Town Portal Scroll",
+     "qty": 1,
+     "icon": "tps"
+    }
+   ]
+  },
+  {
+   "id": "bounty-board-elite-contract",
+   "tab": "Daily",
+   "type": "daily",
+   "name": "Bounty Board: Elite Contract",
+   "name_en": "Bounty Board: Elite Contract",
+   "level": 12,
+   "lv": 12,
+   "giver": null,
+   "accept": "log",
+   "desc": "A contract for proven hunters. Defeat 2 elite monsters near your level.",
+   "objective": "Defeat 2 elite monsters near your level (up to 8 below)",
+   "rewards": [
+    "640 Gold",
+    "8,910 XP",
+    "Orange Ore ×1"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 640,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 8910,
+     "icon": "xp"
+    },
+    {
+     "item": "Orange Ore",
+     "qty": 1,
+     "icon": "ore"
+    }
+   ]
+  },
+  {
+   "id": "bounty-board-warlord-s-head",
+   "tab": "Daily",
+   "type": "daily",
+   "name": "Bounty Board: Warlord's Head",
+   "name_en": "Bounty Board: Warlord's Head",
+   "level": 15,
+   "lv": 15,
+   "giver": null,
+   "accept": "log",
+   "desc": "Take part in bringing down a boss near your level.",
+   "objective": "Defeat 1 bosses near your level (up to 10 below)",
+   "rewards": [
+    "960 Gold",
+    "11,140 XP",
+    "Orange Ore ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 960,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 11140,
+     "icon": "xp"
+    },
+    {
+     "item": "Orange Ore",
+     "qty": 2,
+     "icon": "ore"
+    }
+   ]
+  },
+  {
+   "id": "bounty-board-joint-patrol",
+   "tab": "Daily",
+   "type": "daily",
+   "name": "Bounty Board: Joint Patrol",
+   "name_en": "Bounty Board: Joint Patrol",
+   "level": 10,
+   "lv": 10,
+   "giver": null,
+   "accept": "log",
+   "desc": "Patrol with a party and defeat 30 monsters near your level, with a party member on the same map.",
+   "objective": "Defeat 30 monsters while in a party near your level (up to 8 below)",
+   "rewards": [
+    "480 Gold",
+    "6,680 XP",
+    "HP Potion ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 480,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 6680,
+     "icon": "xp"
+    },
+    {
+     "item": "HP Potion",
+     "qty": 2,
+     "icon": "hp_m"
+    }
+   ]
+  },
+  {
+   "id": "bounty-board-frenzied-hunt",
+   "tab": "Daily",
+   "type": "daily",
+   "name": "Bounty Board: Frenzied Hunt",
+   "name_en": "Bounty Board: Frenzied Hunt",
+   "level": 5,
+   "lv": 5,
+   "giver": null,
+   "accept": "log",
+   "desc": "Stay out in the wilds: reach Hunt Lv 8 in a single hunt.",
+   "objective": "Reach Hunt Lv 8 in a single hunt",
+   "rewards": [
+    "400 Gold",
+    "5,340 XP",
+    "Rune Stone ×1"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 400,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 5340,
+     "icon": "xp"
+    },
+    {
+     "item": "Rune Stone",
+     "qty": 1,
+     "icon": "runeshard"
+    }
+   ]
+  },
+  {
+   "id": "stable-supplies",
+   "tab": "Daily",
+   "type": "daily",
+   "name": "Stable Supplies",
+   "name_en": "Stable Supplies",
+   "level": 5,
+   "lv": 5,
+   "giver": "Stable Master",
+   "accept": "npc",
+   "desc": "The stable always needs new faces. Capture 2 monsters today.",
+   "objective": "Capture 2 monsters",
+   "rewards": [
+    "320 Gold",
+    "4,450 XP",
+    "Soul Crystal ×2"
+   ],
+   "reward_items": [
+    {
+     "item": "Gold",
+     "qty": 320,
+     "icon": "gold"
+    },
+    {
+     "item": "XP",
+     "qty": 4450,
+     "icon": "xp"
+    },
+    {
+     "item": "Soul Crystal",
+     "qty": 2,
+     "icon": "soul"
+    }
+   ]
+  }
  ]
 }
