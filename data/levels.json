@@ -1,80 +1,115 @@
 {
-  "title": "Levels & EXP",
-  "intro": "How much EXP each level needs, base HP and MP per level, and the level milestones for class change and ascendancy.",
-  "max_level": 100,
-  "exp_known": [
-    {
-      "level": 4,
-      "exp": 2111,
-      "source": "EXP bar on a level 4 character"
-    },
-    {
-      "level": 5,
-      "exp": 3449,
-      "source": "EXP bar on a level 5 character"
-    },
-    {
-      "level": 8,
-      "exp": 9700,
-      "source": "EXP bar on a level 8 character"
-    },
-    {
-      "level": 9,
-      "exp": 12569,
-      "source": "EXP bar on a level 9 character, read 9,481 / 12,569"
-    }
-  ],
-  "exp_note": "Only the rows marked Known were read in game (Lv 4, 5, 8 and 9). Every other row is an estimate from a power curve fitted by least squares on log(EXP) against log(Lv) through the known points (EXP to next level = a × Lv^b), so treat high-level numbers as a rough guide until more levels are measured.",
-  "party_bonus": 1.38,
-  "party_note": "Hunting in a party multiplies the EXP you earn by ×1.38, so each level takes about 28% less grinding.",
-  "base_hp": {
-    "base": 108,
-    "per_level": 12
+ "title": "Levels & EXP",
+ "intro": "How much EXP each level needs, base HP and MP per level, and the level milestones for class change and ascendancy.",
+ "max_level": 100,
+ "exp_known": [
+  {
+   "level": 4,
+   "exp": 2111,
+   "source": "EXP bar on a level 4 character"
   },
-  "base_mp": {
-    "base": 56,
-    "per_level": 4
+  {
+   "level": 5,
+   "exp": 3449,
+   "source": "EXP bar on a level 5 character"
   },
-  "base_note": "Base HP and MP before attributes, race and passives. Add 3 HP per STR, 15 HP per VIT, 4 MP per INT and 2 MP per FAI.",
-  "milestones": [
-    {
-      "level": 10,
-      "title": "First class change",
-      "desc": "Finish the quest The Job Trial and reach Lv 10, then pick Warrior, Ranger, Mage or Acolyte from a class master in town.",
-      "quest": "The Job Trial"
-    },
-    {
-      "level": 35,
-      "title": "Ascendancy",
-      "desc": "Finish Trial of Ascension, bring an Ascension Sigil and 40+ in your main attribute to your class master to pick one of 3 ascendancies.",
-      "quest": "Trial of Ascension"
-    }
-  ],
-  "labels": {
-    "known": "Known",
-    "estimated": "Estimated",
-    "level": "Lv",
-    "to_next": "EXP to next",
-    "total": "Total EXP",
-    "party": "Party EXP needed",
-    "hp": "Base HP",
-    "mp": "Base MP",
-    "milestone": "Milestone",
-    "curve": "Fitted curve",
-    "table": "Level table",
-    "milestones": "Milestones",
-    "calc": "EXP calculator",
-    "from": "From Lv",
-    "to": "To Lv",
-    "solo": "Solo",
-    "with_party": "With party",
-    "asc_points": "Ascendancy points",
-    "class_change": "Class change",
-    "asc": "Ascendancy",
-    "kind": "Source",
-    "est_mark": "≈",
-    "gain_title": "EXP bonuses",
-    "fit_info": "Fit through {n} measured levels, R² = {r2}"
+  {
+   "level": 8,
+   "exp": 9700,
+   "source": "EXP bar on a level 8 character"
   },
-  "gain_note": "Party EXP bonus (×1.38) and EXP runes only raise how much EXP each kill gives you. They never change the EXP a level requires, so the numbers in this table stay the same with or without them."
+  {
+   "level": 9,
+   "exp": 12569,
+   "source": "EXP bar on a level 9 character, read 9,481 / 12,569"
+  },
+  {
+   "level": 16,
+   "exp": 44572,
+   "source": "in-game character tooltip 2026-11-28"
+  },
+  {
+   "level": 17,
+   "exp": 50931,
+   "source": "in-game character tooltip 2026-11-28"
+  },
+  {
+   "level": 21,
+   "exp": 81074,
+   "source": "in-game character tooltip 2026-11-28"
+  },
+  {
+   "level": 22,
+   "exp": 89811,
+   "source": "in-game character tooltip 2026-11-28"
+  },
+  {
+   "level": 23,
+   "exp": 99037,
+   "source": "in-game character tooltip 2026-11-28"
+  },
+  {
+   "level": 24,
+   "exp": 108758,
+   "source": "in-game character tooltip 2026-11-28"
+  },
+  {
+   "level": 25,
+   "exp": 118978,
+   "source": "in-game character tooltip 2026-11-28"
+  }
+ ],
+ "exp_note": "Only the rows marked Known were read in game (Lv 4, 5, 8 and 9). Every other row is an estimate from a power curve fitted by least squares on log(EXP) against log(Lv) through the known points (EXP to next level = a × Lv^b), so treat high-level numbers as a rough guide until more levels are measured.",
+ "party_bonus": 1.38,
+ "party_note": "Hunting in a party multiplies the EXP you earn by ×1.38, so each level takes about 28% less grinding.",
+ "base_hp": {
+  "base": 108,
+  "per_level": 12
+ },
+ "base_mp": {
+  "base": 56,
+  "per_level": 4
+ },
+ "base_note": "Base HP and MP before attributes, race and passives. Add 3 HP per STR, 15 HP per VIT, 4 MP per INT and 2 MP per FAI.",
+ "milestones": [
+  {
+   "level": 10,
+   "title": "First class change",
+   "desc": "Finish the quest The Job Trial and reach Lv 10, then pick Warrior, Ranger, Mage or Acolyte from a class master in town.",
+   "quest": "The Job Trial"
+  },
+  {
+   "level": 35,
+   "title": "Ascendancy",
+   "desc": "Finish Trial of Ascension, bring an Ascension Sigil and 40+ in your main attribute to your class master to pick one of 3 ascendancies.",
+   "quest": "Trial of Ascension"
+  }
+ ],
+ "labels": {
+  "known": "Known",
+  "estimated": "Estimated",
+  "level": "Lv",
+  "to_next": "EXP to next",
+  "total": "Total EXP",
+  "party": "Party EXP needed",
+  "hp": "Base HP",
+  "mp": "Base MP",
+  "milestone": "Milestone",
+  "curve": "Fitted curve",
+  "table": "Level table",
+  "milestones": "Milestones",
+  "calc": "EXP calculator",
+  "from": "From Lv",
+  "to": "To Lv",
+  "solo": "Solo",
+  "with_party": "With party",
+  "asc_points": "Ascendancy points",
+  "class_change": "Class change",
+  "asc": "Ascendancy",
+  "kind": "Source",
+  "est_mark": "≈",
+  "gain_title": "EXP bonuses",
+  "fit_info": "Fit through {n} measured levels, R² = {r2}"
+ },
+ "gain_note": "Party EXP bonus (×1.38) and EXP runes only raise how much EXP each kill gives you. They never change the EXP a level requires, so the numbers in this table stay the same with or without them."
 }
