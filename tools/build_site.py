@@ -44,6 +44,29 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
+def map_slugs():
+    """URL slugs for D["maps"]["maps"], by position, always from the English data so TH/EN share paths."""
+    return [slug(m["name"]) for m in D_EN["maps"]["maps"]]
+
+
+def map_slug_by_name(maps):
+    """{display name (any language): EN slug} for a localized maps list aligned by index with the EN one."""
+    return {m["name"]: s for m, s in zip(maps, map_slugs())}
+
+
+_MM_EN = None
+
+
+def mm_en_name(entry):
+    """English map name for a (possibly localized) map_monsters.json entry, matched by world-map grid cell."""
+    global _MM_EN
+    if _MM_EN is None:
+        with open(os.path.join(ROOT, "data", "map_monsters.json"), encoding="utf-8") as f:
+            _MM_EN = {(x["grid"]["row"], x["grid"]["col"]): x["map"] for x in json.load(f)}
+    g = entry.get("grid") or {}
+    return _MM_EN.get((g.get("row"), g.get("col")), entry["map"])
+
+
 T = {
     "th": {
         "site": "Pixel Empire วิกิ", "tag": "วิกิและเครื่องมือวางแผน Build ของเกม Pixel Empire บน Roblox",
@@ -472,9 +495,10 @@ def table(headers, rows, attrs=""):
 def page_maps(lang):
     t = T[lang]
     M = D["maps"]
-    rows = [f'<tr><td>{i + 1}</td><td><b>{e(m["name"])}</b></td><td>{e(m["levels"])}</td><td>{m["monsters"]}</td><td>💎 {m["reward"]}</td><td>{"Field" if m["kind"] == "field" else "Special"}</td></tr>' for i, m in enumerate(M["maps"])]
-    for m in M["maps"]:
-        SEARCH[lang].append([m["name"], f'{t["maps"]} · Lv {m["levels"]}', "maps/", "world-map"])
+    sls = map_slugs()
+    rows = [f'<tr><td>{i + 1}</td><td><b><a href="{sls[i]}/">{e(m["name"])}</a></b></td><td>{e(m["levels"])}</td><td>{m["monsters"]}</td><td>💎 {m["reward"]}</td><td>{"Field" if m["kind"] == "field" else "Special"}</td></tr>' for i, m in enumerate(M["maps"])]
+    for m, sl in zip(M["maps"], map_slugs()):
+        SEARCH[lang].append([m["name"], f'{t["maps"]} · Lv {m["levels"]}', f"maps/{sl}/", "world-map"])
     body = phead(lang, "maps", t["maps"], e(M["note"]), 2, "art-glider") + '<div class="wrap page">' + table(["#", "Map", t["lv"], t["monsters"], t["reward"], "Type"], rows) + "</div>"
     write(lang, "maps", layout(lang, "maps", t["maps"], "All Pixel Empire maps with level ranges, monster counts and codex rewards, from Whisperwood to the Tower of Trials.", body, 2,
                                crumbs=crumbs(lang, (t["maps"], url(lang, "maps"))), scripts=["list.js"]))

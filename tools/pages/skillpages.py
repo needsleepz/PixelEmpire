@@ -42,12 +42,13 @@ def ent(S, href, img, name, sub, depth):
             f'<span><h3>{S.e(name)}</h3><span class="muted" style="font-size:13px">{sub}</span></span></a>')
 
 
-def prevnext(S, l, items, i, depth_prefix):
+def prevnext(S, l, items, i, depth_prefix, slugs=None):
+    slugs = slugs or [S.slug(x) for x in items]
     out = []
     if i > 0:
-        out.append(f'<a class="btn dark" href="{depth_prefix}{S.slug(items[i - 1])}/" rel="prev">◀ {l["prev"]}: {S.e(items[i - 1])}</a>')
+        out.append(f'<a class="btn dark" href="{depth_prefix}{slugs[i - 1]}/" rel="prev">◀ {l["prev"]}: {S.e(items[i - 1])}</a>')
     if i < len(items) - 1:
-        out.append(f'<a class="btn dark" href="{depth_prefix}{S.slug(items[i + 1])}/" rel="next">{l["next"]}: {S.e(items[i + 1])} ▶</a>')
+        out.append(f'<a class="btn dark" href="{depth_prefix}{slugs[i + 1]}/" rel="next">{l["next"]}: {S.e(items[i + 1])} ▶</a>')
     return f'<div class="meta-row section">{"".join(out)}</div>'
 
 
@@ -114,7 +115,7 @@ def map_monsters(S, lang):
     for p in ([os.path.join(S.ROOT, "data", "th", "map_monsters.json")] if lang == "th" else []) + [os.path.join(S.ROOT, "data", "map_monsters.json")]:
         if os.path.exists(p):
             with open(p, encoding="utf-8") as f:
-                return {x["map"]: x for x in json.load(f)}
+                return {S.slug(S.mm_en_name(x)): x for x in json.load(f)}
     return {}
 
 
@@ -142,9 +143,10 @@ def build_maps(lang, S):
     M = D["maps"]["maps"]
     classes = D["classes"]["classes"]
     names = [m["name"] for m in M]
+    slugs = S.map_slugs()
     MM = map_monsters(S, lang)
     for i, m in enumerate(M):
-        sl = S.slug(m["name"])
+        sl = slugs[i]
         lo, hi = lv_range(m["levels"])
         meta = (f'<span class="tag gold">{l["levels"]} {S.e(m["levels"])}</span><span class="tag">{l["monsters"]} {m["monsters"]}</span>'
                 f'<span class="tag">💎 {m["reward"]}</span><span class="tag">{l[m["kind"]] if m["kind"] in l else S.e(m["kind"])}</span>')
@@ -156,7 +158,7 @@ def build_maps(lang, S):
                 f'<tr><th scope="row">{l["reward"]}</th><td>💎 {m["reward"]} {l["diamonds"]}</td></tr>',
                 f'<tr><th scope="row">{l["kind"]}</th><td>{l.get(m["kind"], S.e(m["kind"]))}</td></tr>']
         body += f'<div class="tbl card"><table><tbody>{"".join(rows)}</tbody></table></div>'
-        body += monster_section(S, l, MM.get(m["name"]), sl)
+        body += monster_section(S, l, MM.get(sl), sl)
         # class changes reachable in this map's level range
         if lo is not None:
             tiers = []
@@ -175,20 +177,21 @@ def build_maps(lang, S):
                 continue
             a, b = lv_range(o["levels"])
             if lo is not None and a is not None and a <= hi and b >= lo:
-                near.append(o)
+                near.append((o, slugs[j]))
         if near:
             body += f'<section class="section"><h2>{l["nearby"]}</h2><div class="tags">' + "".join(
-                f'<a class="tag" href="../{S.slug(o["name"])}/">{S.e(o["name"])} · {t["lv"]} {S.e(o["levels"])}</a>' for o in near) + "</div></section>"
-        body += prevnext(S, l, names, i, "../")
+                f'<a class="tag" href="../{osl}/">{S.e(o["name"])} · {t["lv"]} {S.e(o["levels"])}</a>' for o, osl in near) + "</div></section>"
+        body += prevnext(S, l, names, i, "../", slugs)
         body += f'<p class="section"><a class="btn" href="../">{l["all_maps"]}</a> <a class="btn dark" href="../../races/">{l["all_races"]}</a></p></div>'
         u = S.url(lang, "maps", sl + "/")
         ld = [{"@context": "https://schema.org", "@type": "Place", "name": m["name"], "description": desc, "url": u, "inLanguage": lang,
                "containedInPlace": {"@type": "Place", "name": "Pixel Empire (Roblox)"}}]
         S.write(lang, "maps", S.layout(lang, "maps", m["name"], desc, body, 3, sub=sl + "/", jsonld=ld,
                                        crumbs=S.crumbs(lang, (t["maps"], S.url(lang, "maps")), (m["name"], u))), sl + "/")
+    by_name = dict(zip(names, slugs))
     for row in S.SEARCH[lang]:
-        if row[2] == "maps/" and row[0] in names:
-            row[2] = f"maps/{S.slug(row[0])}/"
+        if row[2] == "maps/" and row[0] in by_name:
+            row[2] = f"maps/{by_name[row[0]]}/"
 
 
 def build(lang, S):

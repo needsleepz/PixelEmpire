@@ -46,7 +46,7 @@
   "unofficial": true
  },
  {
-  "map": "Crown of Winter",
+  "map": "มงกุฎแห่งเหมันต์",
   "lv": [
    63,
    70
@@ -56,43 +56,43 @@
    "col": 1
   },
   "monsters": [
-   "Frost Revenant",
-   "Winter Knight",
-   "Blizzard Spirit",
-   "Frost Giant",
-   "Frost Lancer",
-   "Rime Mage",
-   "Bastion Crossbowman",
-   "Frost Owlbear"
+   "วิญญาณแค้นเยือกแข็ง",
+   "อัศวินเหมันต์",
+   "วิญญาณพายุหิมะ",
+   "ยักษ์น้ำแข็ง",
+   "ทหารหอกน้ำแข็ง",
+   "จอมเวทน้ำค้างแข็ง",
+   "พลหน้าไม้ป้อมน้ำค้างแข็ง",
+   "หมีนกฮูกน้ำแข็ง"
   ],
   "more_hidden": 4,
   "mini_bosses": [
-   "Frost Unicorn"
+   "ยูนิคอร์นน้ำแข็ง"
   ],
   "bosses": [
    {
-    "name": "Lunessa Veil Deity",
+    "name": "จันทราเทวีลูเนสซา",
     "color": "yellow"
    },
    {
-    "name": "Winter Queen Isolde",
+    "name": "ราชินีเหมันต์ไอโซลด์",
     "color": "red"
    },
    {
-    "name": "Hrimnir the Frost Dragon",
+    "name": "ฮริมเนียร์ มังกรน้ำแข็ง",
     "color": "red"
    },
    {
-    "name": "Frostmaw, Kraken of Mirror Lake",
+    "name": "ฟรอสต์มอว์ คราเคนแห่งทะเลสาบกระจก",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/028.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/002.png",
+  "official": true
  },
  {
-  "map": "Skyreach Spires",
+  "map": "ยอดผาเสียดฟ้า",
   "lv": [
    66,
    70
@@ -102,43 +102,43 @@
    "col": 2
   },
   "monsters": [
-   "Storm Elemental",
-   "Sky Ray",
-   "Thunder Falcon",
-   "Spire Valkyrie",
-   "Seraph Acolyte",
-   "Ball Lightning",
-   "Storm Tengu",
-   "Halo Sentinel"
+   "ธาตุพายุ",
+   "กระเบนเหินฟ้า",
+   "เหยี่ยวสายฟ้า",
+   "วาลคิรีแห่งยอดหอคอย",
+   "สาวกเซราฟ",
+   "ลูกบอลสายฟ้า",
+   "เทนงุพายุ",
+   "ผู้พิทักษ์รัศมี"
   ],
   "more_hidden": 5,
   "mini_bosses": [
-   "Ophanim"
+   "โอฟานิม วงล้อแห่งดวงตา"
   ],
   "bosses": [
    {
-    "name": "Gilded Griffin",
+    "name": "กริฟฟินทอง",
     "color": "yellow"
    },
    {
-    "name": "Kaminari the Thunderbird",
+    "name": "คามินาริ วิหคสายฟ้า",
     "color": "red"
    },
    {
-    "name": "Seraphiel the Fallen Archon",
+    "name": "เซราฟิเอล อัครทูตผู้ร่วงหล่น",
     "color": "red"
    },
    {
-    "name": "Aquilon the Storm Gryphon",
+    "name": "อควิลอน กริฟฟอนพายุ",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/029.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/003.png",
+  "official": true
  },
  {
-  "map": "Blightwood Wastes",
+  "map": "ป่ามรณะบลายต์วูด",
   "lv": [
    70,
    78
@@ -148,42 +148,42 @@
    "col": 3
   },
   "monsters": [
-   "Rotwalker",
-   "Plague Doctor",
-   "Blighted Boar",
-   "Spore Bloater",
-   "Blight Mantis",
-   "Withered Treant",
-   "Blightfly Swarm"
+   "ศพเดินเน่า",
+   "หมอโรคระบาด",
+   "หมูป่าติดโรคร้าย",
+   "เห็ดถุงสปอร์ป่อง",
+   "ตั๊กแตนตำข้าวโรคร้าย",
+   "ทรีแอนท์เหี่ยวเฉา",
+   "ฝูงแมลงวันโรคร้าย"
   ],
   "more_hidden": 0,
   "mini_bosses": [
-   "Blightcrown Stag"
+   "กวางมงกุฎโรคร้าย"
   ],
   "bosses": [
    {
-    "name": "Fractal Mantis",
+    "name": "ตั๊กแตนผู้แบ่งมิติ",
     "color": "yellow"
    },
    {
-    "name": "Rotroot, the Blightheart",
+    "name": "ร็อทรูท หัวใจแห่งโรคร้าย",
     "color": "red"
    },
    {
-    "name": "Plaguelord Malgrave",
+    "name": "มัลเกรฟ จอมโรคระบาด",
     "color": "red"
    },
    {
-    "name": "Jade Basilisk",
+    "name": "บาซิลิสก์มรกต",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/030.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/004.png",
+  "official": true
  },
  {
-  "map": "Bonebleach Barrens",
+  "map": "ทุ่งร้างกระดูกฟอกขาว",
   "lv": [
    76,
    84
@@ -193,43 +193,43 @@
    "col": 4
   },
   "monsters": [
-   "Bone Jackal",
-   "Tar Horror",
-   "Fossil Behemoth",
-   "Bonecaller",
-   "Marrowworm",
-   "Bone Vulture",
-   "Bleached Scorpion",
-   "Bone Raider"
+   "หมาจิ้งจอกกระดูก",
+   "ปีศาจน้ำมันดิน",
+   "เบฮีมอธฟอสซิล",
+   "ผู้เรียกกระดูก",
+   "หนอนไขกระดูก",
+   "แร้งกระดูก",
+   "แมงป่องฟอกขาว",
+   "โจรปล้นสุสานทราย"
   ],
   "more_hidden": 0,
   "mini_bosses": [
-   "Ivory Revenant"
+   "ซากแมมมอธงาช้าง"
   ],
   "bosses": [
    {
-    "name": "Crimson Manticore",
+    "name": "แมนติคอร์ชาด",
     "color": "yellow"
    },
    {
-    "name": "Ossithrax, the Sunbleached Wyrm",
+    "name": "ออสซิแทรกซ์ มังกรกระดูกฟอกขาว",
     "color": "red"
    },
    {
-    "name": "Gurgamoth, the Tar Maw",
+    "name": "เกอร์กาม็อธ ปากบ่อน้ำมันดิน",
     "color": "red"
    },
    {
-    "name": "Ivory Yali",
+    "name": "ยาฬีงาช้าง",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/031.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/005.png",
+  "official": true
  },
  {
-  "map": "Frostvale Hills",
+  "map": "เนินเขาฟรอสต์เวล",
   "lv": [
    48,
    56
@@ -239,43 +239,43 @@
    "col": 0
   },
   "monsters": [
-   "Snow Wolf",
-   "Frost Goblin",
-   "Ice Slime",
-   "Yeti Brute",
-   "Wicked Snowman",
-   "Frost Satyr",
-   "Ridge Ram",
-   "Avalanche Roller"
+   "หมาป่าหิมะ",
+   "ก็อบลินน้ำแข็ง",
+   "สไลม์น้ำแข็ง",
+   "เยติจอมพลัง",
+   "ตุ๊กตาหิมะจอมป่วน",
+   "ซาเทียร์น้ำแข็ง",
+   "แกะเขาโค้งแห่งสันเขา",
+   "ก้อนหิมะถล่มกลิ้ง"
   ],
   "more_hidden": 4,
   "mini_bosses": [
-   "Woolly Frost Rhino"
+   "แรดขนยาวน้ำแข็ง"
   ],
   "bosses": [
    {
-    "name": "Starhorn Wolpertinger",
+    "name": "กระต่ายเขาดารา",
     "color": "yellow"
    },
    {
-    "name": "Alpha Yeti",
+    "name": "จ่าฝูงเยติ",
     "color": "red"
    },
    {
-    "name": "Frost Ogre Grumm",
+    "name": "ยักษ์น้ำแข็งกรัมม์",
     "color": "red"
    },
    {
-    "name": "Old Tuskhorn the Mammoth",
+    "name": "ทัสก์ฮอร์นเฒ่า แมมมอธยักษ์",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/003.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/006.png",
+  "official": true
  },
  {
-  "map": "Elderwood Deep",
+  "map": "ใจกลางป่าเอลเดอร์",
   "lv": [
    10,
    18
@@ -285,43 +285,43 @@
    "col": 1
   },
   "monsters": [
-   "Shadow Wolf",
-   "Spore Shaman",
-   "Vine Strangler",
-   "Moss Golem",
-   "Hollow Spiderling",
-   "Moonfang Werewolf",
-   "Marsh Dragonfly",
-   "Thorn Mantis"
+   "หมาป่าเงา",
+   "หมอผีสปอร์",
+   "เถาวัลย์รัดคอ",
+   "โกเลมตะไคร่",
+   "ลูกแมงมุมโพรงไม้",
+   "มนุษย์หมาป่าเขี้ยวจันทรา",
+   "แมลงปอบึง",
+   "ตั๊กแตนตำข้าวหนาม"
   ],
   "more_hidden": 4,
   "mini_bosses": [
-   "Mossback Tortoise"
+   "เต่าหลังตะไคร่"
   ],
   "bosses": [
    {
-    "name": "Jade Qilin",
+    "name": "กิเลนหยก",
     "color": "yellow"
    },
    {
-    "name": "Venomweaver Matriarch",
+    "name": "ราชินีแมงมุมพิษ",
     "color": "red"
    },
    {
-    "name": "Thornheart Ancient",
+    "name": "ต้นไม้ยักษ์ใจหนาม",
     "color": "red"
    },
    {
-    "name": "Mycelia the Spore Mother",
+    "name": "ไมซีเลีย มารดาแห่งสปอร์",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover/008.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/007.png",
+  "official": true
  },
  {
-  "map": "Mirewood Bog",
+  "map": "หนองมิเรวูด",
   "lv": [
    18,
    27
@@ -331,43 +331,43 @@
    "col": 2
   },
   "monsters": [
-   "Bloat Toad",
-   "Lizardfolk Warrior",
-   "Lizardfolk Shaman",
-   "Bog Witch",
-   "Mire Leech",
-   "Blood Mosquito",
-   "Toxic Ooze",
-   "Marsh Wisp"
+   "คางคกพิษพองลม",
+   "นักรบมนุษย์กิ้งก่า",
+   "หมอผีมนุษย์กิ้งก่า",
+   "แม่มดหนองน้ำ",
+   "ปลิงหนองโคลน",
+   "ยุงดูดเลือด",
+   "เมือกพิษ",
+   "ดวงไฟผีหนองน้ำ"
   ],
   "more_hidden": 5,
   "mini_bosses": [
-   "Hydra Hatchling"
+   "ลูกไฮดรา"
   ],
   "bosses": [
    {
-    "name": "Octyra Abyss Oracle",
+    "name": "พยากรณ์สมุทรอ็อกไทรา",
     "color": "yellow"
    },
    {
-    "name": "The Mire Hydra",
+    "name": "ไฮดราแห่งหนองมืด",
     "color": "red"
    },
    {
-    "name": "Sszarak the Lizard King",
+    "name": "ซซารัค ราชามนุษย์กิ้งก่า",
     "color": "red"
    },
    {
-    "name": "Rotheart, the Bog Mother",
+    "name": "ร็อทฮาร์ท มารดาแห่งหนองน้ำ",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover/009.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/008.png",
+  "official": true
  },
  {
-  "map": "Sunscar Oasis",
+  "map": "โอเอซิสซันสการ์",
   "lv": [
    15,
    23
@@ -377,43 +377,43 @@
    "col": 3
   },
   "monsters": [
-   "Sand Scarab",
-   "Cactus Fiend",
-   "Desert Bandit",
-   "Dune Lizard",
-   "Oasis Hermit Crab",
-   "Oasis Cobra",
-   "Bandit Sharpshooter",
-   "Catfolk Cutthroat"
+   "ด้วงทราย",
+   "ปีศาจกระบองเพชร",
+   "โจรทะเลทราย",
+   "กิ้งก่าเนินทราย",
+   "ปูเสฉวนโอเอซิส",
+   "งูเห่าโอเอซิส",
+   "พลหน้าไม้โจรทะเลทราย",
+   "มนุษย์แมวนักปาดคอ"
   ],
   "more_hidden": 4,
   "mini_bosses": [
-   "Oasis Djinn"
+   "จินนีแห่งโอเอซิส"
   ],
   "bosses": [
    {
-    "name": "Carcoral Reef Shogun",
+    "name": "โชกุนปูปะการัง",
     "color": "yellow"
    },
    {
-    "name": "Bandit Lord Kasim",
+    "name": "จอมโจรคาซิม",
     "color": "red"
    },
    {
-    "name": "Khepri the Golden Scarab",
+    "name": "เคปรี ด้วงทองคำ",
     "color": "red"
    },
    {
-    "name": "Zahra the Mirage Naga",
+    "name": "ซาห์รา นาคีแห่งภาพลวงตา",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/006.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/009.png",
+  "official": true
  },
  {
-  "map": "Shardglow Caverns",
+  "map": "ถ้ำผลึกเรืองรอง",
   "lv": [
    82,
    90
@@ -423,43 +423,43 @@
    "col": 4
   },
   "monsters": [
-   "Shard Golem",
-   "Geode Crab",
-   "Prism Bat",
-   "Crystal Weaver",
-   "Lumenwisp",
-   "Hollow Miner",
-   "Shardback Centipede",
-   "Glimmer Jelly"
+   "โกเลมเศษผลึก",
+   "ปูจีโอด",
+   "ค้างคาวปริซึม",
+   "แมงมุมทอผลึก",
+   "วิญญาณแสงผลึก",
+   "คนงานเหมืองไร้วิญญาณ",
+   "ตะขาบหลังผลึก",
+   "แมงกะพรุนประกายผลึก"
   ],
   "more_hidden": 0,
   "mini_bosses": [
-   "Prismscale Basilisk"
+   "บาซิลิสก์เกล็ดปริซึม"
   ],
   "bosses": [
    {
-    "name": "Mobius Weaver",
+    "name": "ผู้ถักทอโมเบียส",
     "color": "yellow"
    },
    {
-    "name": "Kelvaros the Crystal-Mad",
+    "name": "เคลวารอส นักขุดผู้คลั่งผลึก",
     "color": "red"
    },
    {
-    "name": "Geovore, the Crystal Wurm",
+    "name": "จีโอวอร์ หนอนยักษ์กินผลึก",
     "color": "red"
    },
    {
-    "name": "Prism Interval Seraph",
+    "name": "ผู้พิทักษ์ช่วงมิติ",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/007.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/010.png",
+  "official": true
  },
  {
-  "map": "Abyssal Rift",
+  "map": "รอยแยกห้วงลึก",
   "lv": [
    52,
    62
@@ -469,43 +469,43 @@
    "col": 0
   },
   "monsters": [
-   "Void Gazer",
-   "Void Elemental",
-   "Abyssal Jelly",
-   "Rift Maw",
-   "Abyssal Mindreaver",
-   "Void Mantis",
-   "Rift Shard",
-   "Gibbering Mass"
+   "ดวงตาแห่งความว่างเปล่า",
+   "ธาตุแห่งความว่างเปล่า",
+   "แมงกะพรุนห้วงลึก",
+   "ปากกลืนรอยแยก",
+   "ผู้ฉีกจิตแห่งห้วงลึก",
+   "ตั๊กแตนตำข้าวแห่งความมืด",
+   "เศษผลึกรอยแยก",
+   "ก้อนเนื้อพึมพำ"
   ],
   "more_hidden": 5,
   "mini_bosses": [
-   "Nightmare Ray"
+   "กระเบนฝันร้าย"
   ],
   "bosses": [
    {
-    "name": "Tesseract Regent",
+    "name": "ราชันกล่องมิติ",
     "color": "yellow"
    },
    {
-    "name": "Xal'thuun the All-Seeing",
+    "name": "ซัลธูน ผู้มองเห็นทุกสิ่ง",
     "color": "red"
    },
    {
-    "name": "The Oblivion Colossus",
+    "name": "ยักษ์เหล็กแห่งการลืมเลือน",
     "color": "red"
    },
    {
-    "name": "Nyxara, Medusa of the Rift",
+    "name": "นิกซารา เมดูซ่าแห่งรอยแยก",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/008.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/011.png",
+  "official": true
  },
  {
-  "map": "Whisperwood",
+  "map": "ชายป่ากระซิบ",
   "lv": [
    1,
    10
@@ -515,43 +515,43 @@
    "col": 1
   },
   "monsters": [
-   "Green Slime",
-   "Mushroom Imp",
-   "Forest Boar",
-   "Thorn Sprite",
-   "Shroomling",
-   "Spore Puffball",
-   "Hornet Drone",
-   "Grass Viper"
+   "สไลม์เขียว",
+   "อิมป์เห็ด",
+   "หมูป่า",
+   "ภูตหนาม",
+   "เห็ดน้อยเดินได้",
+   "เห็ดลูกพัฟสปอร์",
+   "แตนป่า",
+   "งูเขียวหางไหม้"
   ],
   "more_hidden": 4,
   "mini_bosses": [
-   "Silverhorn Stag"
+   "กวางเขาเงิน"
   ],
   "bosses": [
    {
-    "name": "Verdant Quetzal",
+    "name": "เควตซัลเทพพฤกษา",
     "color": "yellow"
    },
    {
-    "name": "Slime King",
+    "name": "ราชาสไลม์",
     "color": "red"
    },
    {
-    "name": "Old Grove Treant",
+    "name": "ทรีแอนท์ป่าเก่า",
     "color": "red"
    },
    {
-    "name": "Grubble the Toad King",
+    "name": "กรับเบิล ราชาคางคก",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/023.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/012.png",
+  "official": true
  },
  {
-  "map": "Eldoria",
+  "map": "เมืองหลวงเอลโดเรีย",
   "lv": null,
   "grid": {
    "row": 2,
@@ -562,12 +562,12 @@
   "mini_bosses": [],
   "bosses": [],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/024.png",
+  "source": "raw/worldmap/hover_th/013.png",
   "note": "ช่องเมือง (Town) — tooltip แสดงแค่ชื่อ ไม่มีเลเวลและรายชื่อมอนสเตอร์",
-  "unofficial": true
+  "official": true
  },
  {
-  "map": "Dunes of Khar",
+  "map": "ทะเลทรายคาร์",
   "lv": [
    23,
    31
@@ -577,43 +577,43 @@
    "col": 3
   },
   "monsters": [
-   "Mummy Warden",
-   "Sand Elemental",
-   "Scorpion Stalker",
-   "Sandworm Larva",
-   "Obelisk Sentinel",
-   "Sun Priest",
-   "Anubite Guard",
-   "Cursed Canopic Urn"
+   "มัมมี่ผู้พิทักษ์",
+   "ธาตุทราย",
+   "แมงป่องล่าเหยื่อ",
+   "ตัวอ่อนหนอนทราย",
+   "ผู้พิทักษ์โอเบลิสก์",
+   "นักบวชสุริยะ",
+   "องครักษ์อนูไบต์",
+   "โถคาโนปิกต้องสาป"
   ],
   "more_hidden": 4,
   "mini_bosses": [
-   "Sandstone Colossus"
+   "ยักษ์หินทราย"
   ],
   "bosses": [
    {
-    "name": "Dune Sail Dragon",
+    "name": "มังกรใบเรือทะเลทราย",
     "color": "yellow"
    },
    {
-    "name": "Sandworm Colossus",
+    "name": "หนอนทรายยักษ์",
     "color": "red"
    },
    {
-    "name": "Pharaoh Neferak",
+    "name": "ฟาโรห์เนเฟรัค",
     "color": "red"
    },
    {
-    "name": "The Sphinx of Khar",
+    "name": "สฟิงซ์แห่งคาร์",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/009.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/014.png",
+  "official": true
  },
  {
-  "map": "Starfall Isles",
+  "map": "หมู่เกาะดาวตก",
   "lv": [
    88,
    96
@@ -623,43 +623,43 @@
    "col": 4
   },
   "monsters": [
-   "Star Hound",
-   "Shooting Star",
-   "Astral Watcher",
-   "Moonmoth",
-   "Starforged Sentinel",
-   "Astromancer",
-   "Celestial Ray",
-   "Nebula Serpent"
+   "สุนัขดวงดาว",
+   "ดาวตก",
+   "ดวงตาดาราเฝ้ามอง",
+   "ผีเสื้อจันทรา",
+   "ผู้พิทักษ์หลอมดารา",
+   "จอมเวทดารา",
+   "กระเบนสวรรค์",
+   "อสรพิษเนบิวลา"
   ],
   "more_hidden": 0,
   "mini_bosses": [
-   "Starborn Qilin"
+   "กิเลนกำเนิดดารา"
   ],
   "bosses": [
    {
-    "name": "Astral Peacock",
+    "name": "ยูงเทพดารา",
     "color": "yellow"
    },
    {
-    "name": "Astraea, the Fallen Star",
+    "name": "แอสเทรีย ดวงดาวผู้ร่วงหล่น",
     "color": "red"
    },
    {
-    "name": "The Grand Orrery",
+    "name": "แกรนด์ออเรอรี่ จักรกลดวงดาว",
     "color": "red"
    },
    {
-    "name": "Parallax Cartographer",
+    "name": "ผู้ทำแผนที่พารัลแลกซ์",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/001.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/015.png",
+  "official": true
  },
  {
-  "map": "Varn Necropolis",
+  "map": "นครมรณะวาร์น",
   "lv": [
    44,
    52
@@ -669,43 +669,43 @@
    "col": 0
   },
   "monsters": [
-   "Bone Colossus",
-   "Lich Acolyte",
-   "Abomination",
-   "Banshee",
-   "Death Knight",
-   "Grave Hound",
-   "Corpse Bloom",
-   "Corpse Grub"
+   "ยักษ์กระดูก",
+   "สาวกลิช",
+   "สิ่งวิปริต",
+   "แบนชี",
+   "อัศวินมรณะ",
+   "สุนัขเฝ้าสุสาน",
+   "บุปผาซากศพ",
+   "หนอนซากศพ"
   ],
   "more_hidden": 4,
   "mini_bosses": [
-   "Soul Reaper"
+   "ยมทูตเก็บวิญญาณ"
   ],
   "bosses": [
    {
-    "name": "Triora Fate Deity",
+    "name": "เทพีชะตาทริออรา",
     "color": "yellow"
    },
    {
-    "name": "Lich Lord Varn",
+    "name": "จอมลิชวาร์น",
     "color": "red"
    },
    {
-    "name": "Bone Dragon Morthak",
+    "name": "มังกรกระดูกมอร์ธัค",
     "color": "red"
    },
    {
-    "name": "Morwen the Banshee Queen",
+    "name": "มอร์เวน ราชินีแบนชี",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/011.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/016.png",
+  "official": true
  },
  {
-  "map": "Ashen Ruins",
+  "map": "ซากเมืองเถ้าธุลี",
   "lv": [
    36,
    44
@@ -715,43 +715,43 @@
    "col": 1
   },
   "monsters": [
-   "Skeleton Soldier",
-   "Wraith",
-   "Ash Gargoyle",
-   "Ash Cultist",
-   "Cinder Imp",
-   "Ember Skull",
-   "Ashen Halberdier",
-   "Ash Zealot"
+   "ทหารโครงกระดูก",
+   "เรธ",
+   "การ์กอยล์เถ้า",
+   "สาวกลัทธิเถ้า",
+   "อิมป์ถ่านไฟ",
+   "กะโหลกถ่านแดง",
+   "ทหารง้าวแห่งเถ้าธุลี",
+   "สาวกคลั่งแห่งเถ้า"
   ],
   "more_hidden": 4,
   "mini_bosses": [
-   "Gilded Mimic"
+   "มิมิคหีบทองคำ"
   ],
   "bosses": [
    {
-    "name": "Eclipsar Judge",
+    "name": "เทพพิพากษาสุริยคราส",
     "color": "yellow"
    },
    {
-    "name": "Fallen Captain Aldric",
+    "name": "กัปตันอัลดริกผู้ล่มสลาย",
     "color": "red"
    },
    {
-    "name": "Gargoyle Matriarch",
+    "name": "ราชินีการ์กอยล์",
     "color": "red"
    },
    {
-    "name": "Vexis the Cinder Fiend",
+    "name": "เว็กซิส ปีศาจถ่านเพลิง",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/012.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/017.png",
+  "official": true
  },
  {
-  "map": "Fallen Outskirts",
+  "map": "ชานเมืองล่มสลาย",
   "lv": [
    28,
    36
@@ -761,43 +761,43 @@
    "col": 2
   },
   "monsters": [
-   "Ghoul",
-   "Feral Hound",
-   "Scarecrow",
-   "Carrion Crow",
-   "Pumpkin Horror",
-   "Plague Ratman",
-   "Barn Bat",
-   "Blight Centipede"
+   "กูล",
+   "สุนัขดุร้าย",
+   "หุ่นไล่กาคืนชีพ",
+   "อีกากินซาก",
+   "ฟักทองสยองขวัญ",
+   "มนุษย์หนูโรคระบาด",
+   "ค้างคาวยุ้งฉาง",
+   "ตะขาบโรคเน่า"
   ],
   "more_hidden": 4,
   "mini_bosses": [
-   "Nightmare Steed"
+   "อาชาฝันร้าย"
   ],
   "bosses": [
    {
-    "name": "Nocturne Owl",
+    "name": "ฮูกเทพรัตติกาล",
     "color": "yellow"
    },
    {
-    "name": "The Scarecrow King",
+    "name": "ราชาหุ่นไล่กา",
     "color": "red"
    },
    {
-    "name": "Butcher of Harrow",
+    "name": "คนขายเนื้อแห่งแฮร์โรว์",
     "color": "red"
    },
    {
-    "name": "Grimgourd the Harvest Horror",
+    "name": "กริมกอร์ด ฟักทองแห่งฤดูเก็บเกี่ยว",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/013.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/023.png",
+  "official": true
  },
  {
-  "map": "Emberfall Caldera",
+  "map": "ปล่องภูเขาไฟเอมเบอร์ฟอลล์",
   "lv": [
    31,
    40
@@ -807,43 +807,43 @@
    "col": 3
   },
   "monsters": [
-   "Magma Slug",
-   "Living Flame",
-   "Magma Elemental",
-   "Obsidian Golem",
-   "Cinder Raptor",
-   "Ember Bat",
-   "Magma Fiddler Crab",
-   "Caldera Cultist"
+   "ทากแมกมา",
+   "เปลวเพลิงมีชีวิต",
+   "ธาตุแมกมา",
+   "โกเลมออบซิเดียน",
+   "แร็พเตอร์ถ่านเพลิง",
+   "ค้างคาวถ่านไฟ",
+   "ปูก้ามดาบแมกมา",
+   "สาวกลัทธิปล่องภูเขาไฟ"
   ],
   "more_hidden": 5,
   "mini_bosses": [
-   "Fire Giant Thrall"
+   "ทาสยักษ์เพลิง"
   ],
   "bosses": [
    {
-    "name": "Sunforge Drake",
+    "name": "มังกรเตาหลอมสุริยะ",
     "color": "yellow"
    },
    {
-    "name": "Ignara the Phoenix",
+    "name": "อิกนารา วิหคเพลิงฟีนิกซ์",
     "color": "red"
    },
    {
-    "name": "Kragg the Magma Behemoth",
+    "name": "แครกก์ เต่ายักษ์แมกมา",
     "color": "red"
    },
    {
-    "name": "Asterion the Minotaur Warlord",
+    "name": "แอสทีเรียน ขุนศึกมิโนทอร์",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/014.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/019.png",
+  "official": true
  },
  {
-  "map": "Coralhollow Reef",
+  "map": "แนวปะการังโคแรลฮอลโลว์",
   "lv": [
    94,
    102
@@ -853,47 +853,47 @@
    "col": 4
   },
   "monsters": [
-   "Reef Shark",
-   "Crabclaw Brute",
-   "Shoal Siren",
-   "Man-o'-War",
-   "Deepling Raider",
-   "Coral Golem",
-   "Pufferspine",
-   "Tidecaller"
+   "ฉลามแนวปะการัง",
+   "ปูก้ามยักษ์",
+   "ไซเรนแห่งแนวหิน",
+   "แมงกะพรุนเรือรบ",
+   "มนุษย์ปลาจู่โจม",
+   "โกเลมปะการัง",
+   "ปลาปักเป้าหนามพิษ",
+   "หมอผีเรียกคลื่น"
   ],
   "more_hidden": 0,
   "mini_bosses": [
-   "Pearlshell Dragon Turtle"
+   "เต่ามังกรเปลือกมุก"
   ],
   "bosses": [
    {
-    "name": "Thalor Tide King",
+    "name": "สมุทรราชธาลอร์",
     "color": "yellow"
    },
    {
-    "name": "Coral Crown Leviathan",
+    "name": "มังกรราชันปะการัง",
     "color": "yellow"
    },
    {
-    "name": "Thalassa, the Coral Queen",
+    "name": "ธาลัสซา ราชินีปะการัง",
     "color": "red"
    },
    {
-    "name": "The Deepmaw Kraken",
+    "name": "คราเคนปากห้วงลึก",
     "color": "red"
    },
    {
-    "name": "Pearlvale Clam Empress",
+    "name": "จักรพรรดินีไข่มุก",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/015.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/020.png",
+  "official": true
  },
  {
-  "map": "The Sunforge",
+  "map": "เบ้าหลอมสุริยะ",
   "lv": [
    124,
    130
@@ -903,44 +903,44 @@
    "col": 0
   },
   "monsters": [
-   "Sunforged Golem",
-   "Solar Paladin",
-   "Forge Salamander",
-   "Sunflare Elemental",
-   "Gilded Griffin",
-   "Brass Scarab",
-   "Dawnfire Priest",
-   "Sunfire Brazier"
+   "โกเลมหลอมสุริยะ",
+   "อัศวินสุริยะ",
+   "ซาลาแมนเดอร์เตาหลอม",
+   "ธาตุเปลวสุริยะ",
+   "กริฟฟอนปีกทอง",
+   "ด้วงทองเหลือง",
+   "นักบวชเพลิงอรุณ",
+   "เตาไฟสุริยะ"
   ],
   "more_hidden": 0,
   "mini_bosses": [
-   "Solaris Phoenix"
+   "วิหคเพลิงโซลาริส"
   ],
   "bosses": [
    {
-    "name": "Solvar Sun Deity",
+    "name": "สุริยเทพโซลวาร์",
     "color": "yellow"
    },
    {
-    "name": "Helion, the Sunforged Titan",
+    "name": "ฮีลิออน ไททันหลอมสุริยะ",
     "color": "red"
    },
    {
-    "name": "Solenne, the Dawnfire Seraph",
+    "name": "โซเลนน์ เซราฟแห่งเปลวอรุณ",
     "color": "red"
    },
    {
-    "name": "Ferrak Forge Deity",
+    "name": "เทพช่างเหล็กเฟอร์รัค",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/019.png",
+  "source": "raw/worldmap/hover_th/027.png",
   "note": "บอสบรรทัดสุดท้ายถูกโอเวอร์เลย์ของ NVIDIA บังบางส่วน อ่านได้ว่า 'Ferrak Forge Deity' (น่าจะถูก แต่ยังไม่ยืนยัน)",
-  "unofficial": true
+  "official": true
  },
  {
-  "map": "Glimmerfen Hollows",
+  "map": "หนองแสงพรายกลิมเมอร์เฟน",
   "lv": [
    118,
    126
@@ -949,15 +949,43 @@
    "row": 4,
    "col": 1
   },
-  "monsters": [],
+  "monsters": [
+   "มนุษย์เห็ดแสงพราย",
+   "กบตะเกียง",
+   "ภูตพรายหนองน้ำ",
+   "หมอผีสปอร์เรืองแสง",
+   "จระเข้หนังมืดแสงพราย",
+   "ทรีแอนท์เรืองแสง",
+   "ฝูงดวงไฟพราย"
+  ],
   "more_hidden": 0,
-  "mini_bosses": [],
-  "bosses": [],
-  "tooltip_captured": false,
-  "unofficial": true
+  "mini_bosses": [
+   "กวางตะเกียงพราย"
+  ],
+  "bosses": [
+   {
+    "name": "เทพประทีปแมงกะพรุน",
+    "color": "yellow"
+   },
+   {
+    "name": "อมานิตรา มารดาแห่งเห็ด",
+    "color": "red"
+   },
+   {
+    "name": "กลอมจอว์เฒ่า เจ้าแห่งหนองแสงพราย",
+    "color": "red"
+   },
+   {
+    "name": "มังกรโคมป่ามอส",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover_th/028.png",
+  "official": true
  },
  {
-  "map": "Rimeveil Abyss",
+  "map": "ห้วงเหวม่านน้ำแข็ง",
   "lv": [
    112,
    120
@@ -966,15 +994,44 @@
    "row": 4,
    "col": 2
   },
-  "monsters": [],
+  "monsters": [
+   "วิญญาณเยือกห้วงลึก",
+   "เสือเขี้ยวดาบห้วงลึก",
+   "ทหารองครักษ์ผนึกน้ำแข็ง",
+   "จอมเวทน้ำแข็งห้วงลึก",
+   "ผลึกกระจกเยือก",
+   "หนวดซุ่มปากน้ำแข็ง",
+   "ฮาร์ปี้พายุลูกเห็บ",
+   "เยติต้องห้วงลึก"
+  ],
   "more_hidden": 0,
-  "mini_bosses": [],
-  "bosses": [],
-  "tooltip_captured": false,
-  "unofficial": true
+  "mini_bosses": [
+   "กระเบนห้วงสีขาว"
+  ],
+  "bosses": [
+   {
+    "name": "ผู้แสวงบุญสุญญะ",
+    "color": "yellow"
+   },
+   {
+    "name": "สกาดิวาร์ ราชาเยือกแข็ง",
+    "color": "red"
+   },
+   {
+    "name": "นิลวาร์ มังกรแห่งห้วงซีดเผือด",
+    "color": "red"
+   },
+   {
+    "name": "เหมันต์เทวีอิลีรา",
+    "color": "red"
+   }
+  ],
+  "tooltip_captured": true,
+  "source": "raw/worldmap/hover_th/029.png",
+  "official": true
  },
  {
-  "map": "The Crimson Deep",
+  "map": "ห้วงลึกโลหิต",
   "lv": [
    106,
    114
@@ -988,10 +1045,11 @@
   "mini_bosses": [],
   "bosses": [],
   "tooltip_captured": false,
-  "unofficial": true
+  "unofficial": true,
+  "official": false
  },
  {
-  "map": "Ashveil Badlands",
+  "map": "แดนร้างม่านเถ้า",
   "lv": [
    100,
    108
@@ -1033,10 +1091,11 @@
   ],
   "tooltip_captured": true,
   "source": "raw/worldmap/hover2/021.png",
-  "unofficial": true
+  "unofficial": true,
+  "official": false
  },
  {
-  "map": "Drumfield Carnival",
+  "map": "ทุ่งเทศกาลกลองศึก",
   "lv": [
    130,
    180
@@ -1046,45 +1105,45 @@
    "col": 0
   },
   "monsters": [
-   "Hollow Nut",
-   "Charcoal Kite",
-   "The Great Timpani Walker",
-   "Coffee Press Enforcer",
-   "Gongback Bison",
-   "Hurdy Gurdy Scrapper"
+   "ลูกวอลนัตกลวง",
+   "ว่าวถ่าน",
+   "มหากลองทิมปานีเดินได้",
+   "เหยือกกดกาแฟผู้คุมกฎ",
+   "ไบซันหลังฆ้อง",
+   "หีบเพลงมือหมุนนักเลง"
   ],
   "more_hidden": 0,
   "mini_bosses": [
-   "Mourning Umbrellist",
-   "Cymbal Dervish",
-   "Kettledrum Bruiser",
-   "Metronome Executioner",
-   "Rook Rampart"
+   "นักถือร่มไว้ทุกข์",
+   "ฉาบนักระบำหมุน",
+   "กลองทิมปานีจอมบู๊",
+   "เมโทรนอมเพชฌฆาต",
+   "ป้อมปราการเรือหมากรุก"
   ],
   "bosses": [
    {
-    "name": "The Porcelain Bath Leviathan",
+    "name": "เลวีอาธานอ่างกระเบื้อง",
     "color": "yellow"
    },
    {
-    "name": "The Locksmith Without A Door",
+    "name": "ช่างกุญแจไร้ประตู",
     "color": "red"
    },
    {
-    "name": "The Cartographer Of Salt Roads",
+    "name": "นักทำแผนที่ทางเกลือ",
     "color": "red"
    },
    {
-    "name": "Patchwork Palanquin",
+    "name": "เกี้ยวผ้าปะชุน",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/037.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/031.png",
+  "official": true
  },
  {
-  "map": "The Lightless Realm",
+  "map": "มิติไร้แสง",
   "lv": null,
   "grid": {
    "row": 5,
@@ -1095,12 +1154,12 @@
   "mini_bosses": [],
   "bosses": [],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/038.png",
+  "source": "raw/worldmap/hover_th/032.png",
   "note": "ป้ายบนตารางและ tooltip แสดงแค่ 'Lv ???' (ไม่มีรายชื่อมอนสเตอร์)",
-  "unofficial": true
+  "official": true
  },
  {
-  "map": "Candlewax Abbey",
+  "map": "อารามเทียนหลอมละลาย",
   "lv": [
    180,
    220
@@ -1110,46 +1169,46 @@
    "col": 0
   },
   "monsters": [
-   "Festival Kite Chimera",
-   "Mortar Crusher",
-   "Oven Mitt Wrestler",
-   "Trombone Stiltwalker",
-   "Knight Of Hollow Saddles"
+   "ว่าวเทศกาลมีชีวิต",
+   "ครกจอมบดขยี้",
+   "ถุงมือเตาอบนักมวยปล้ำ",
+   "ทรอมโบนเดินไม้ต่อขา",
+   "ม้าหมากรุกอานกลวง"
   ],
   "more_hidden": 0,
   "mini_bosses": [
-   "Windup Kangaroo",
-   "Stonefruit Hippo",
-   "Dune Aardvark"
+   "จิงโจ้ไขลาน",
+   "ฮิปโปลูกท้อ",
+   "อาร์ดวาร์กเนินทราย"
   ],
   "bosses": [
    {
-    "name": "The Grand Bellows Duke",
+    "name": "มหาดยุคหีบเพลงลม",
     "color": "yellow"
    },
    {
-    "name": "The Clockwork Hop Monarch",
+    "name": "ราชันจิงโจ้ไขลาน",
     "color": "yellow"
    },
    {
-    "name": "Wax Basilica",
+    "name": "มหาวิหารเทียน",
     "color": "red"
    },
    {
-    "name": "Doorway Janitor",
+    "name": "ผู้คุมประตูพับ",
     "color": "red"
    },
    {
-    "name": "Abbess Of The Turning Wheel",
+    "name": "แม่อธิการแห่งวงล้อหมุน",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/039.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/033.png",
+  "official": true
  },
  {
-  "map": "Toppled Gameboard",
+  "map": "กระดานเกมล่มสลาย",
   "lv": [
    220,
    280
@@ -1159,46 +1218,46 @@
    "col": 1
   },
   "monsters": [
-   "Cello Warden",
-   "Paperclip Acrobat",
-   "Compass Mote",
-   "Blotter Brick",
-   "Ocarina Glider"
+   "เชลโลผู้พิทักษ์",
+   "ลวดเสียบกระดาษนักกายกรรม",
+   "วงเวียนตัวจิ๋ว",
+   "ก้อนซับหมึก",
+   "โอคารินาร่อนลม"
   ],
   "more_hidden": 0,
   "mini_bosses": [
-   "Urchin Crownwalker",
-   "Sprocket Discus",
-   "Surveyor Tripod",
-   "Bucketwheel Bruiser",
-   "Brooch Knave",
-   "Scarf Knot Drake",
-   "Jacks Sprig"
+   "เม่นทะเลมงกุฎเดินได้",
+   "เฟืองโซ่ขว้างจักร",
+   "กล้องรังวัดสามขา",
+   "รถขุดล้อบุ้งกี๋จอมบู๊",
+   "เข็มกลัดจอมเจ้าเล่ห์",
+   "มังกรปมผ้าพันคอ",
+   "หมากเก็บหกแฉก"
   ],
   "bosses": [
    {
-    "name": "Trench Lobster Sentry",
+    "name": "กุ้งมังกรยามร่องลึก",
     "color": "yellow"
    },
    {
-    "name": "King Of The Fallen Dominoes",
+    "name": "ราชาโดมิโนล้มครืน",
     "color": "red"
    },
    {
-    "name": "Brocade Centaur",
+    "name": "เซนทอร์ผ้ายก",
     "color": "red"
    },
    {
-    "name": "Bishop Splitmask",
+    "name": "บิชอปหน้ากากผ่าซีก",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/040.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/034.png",
+  "official": true
  },
  {
-  "map": "Gilded Glass Palace",
+  "map": "พระราชวังแก้วสีทอง",
   "lv": [
    280,
    360
@@ -1208,46 +1267,46 @@
    "col": 2
   },
   "monsters": [
-   "Abacus Warden",
-   "Seamstress Engine",
-   "Cuckoo Chalet Wanderer",
-   "Vacuum Snout Collector",
-   "Antenna Receiver"
+   "ผู้คุมลูกคิด",
+   "จักรเย็บชะตา",
+   "บ้านนาฬิกานกกาเหว่า",
+   "เครื่องดูดฝุ่นงวงยาว",
+   "วิทยุเสาอากาศเขาคู่"
   ],
   "more_hidden": 0,
   "mini_bosses": [
-   "Silkloom Strider",
-   "Marshal Of The Endless Snout",
-   "Cable Drum Hauler"
+   "เครื่องทอชะตา",
+   "จอมพลงวงยาวไม่รู้จบ",
+   "ล้อเคเบิลจอมลากจูง"
   ],
   "bosses": [
    {
-    "name": "The Crystal Decanter Duchess",
+    "name": "ดัชเชสเหยือกคริสตัล",
     "color": "yellow"
    },
    {
-    "name": "The Brass Oven Emperor",
+    "name": "จักรพรรดิเตาอบทองเหลือง",
     "color": "yellow"
    },
    {
-    "name": "Sovereign Of The Singing Glass",
+    "name": "จักรพรรดิแห่งแก้วขับขาน",
     "color": "red"
    },
    {
-    "name": "Empress Of The Golden Spiral",
+    "name": "จักรพรรดินีเกลียวทอง",
     "color": "red"
    },
    {
-    "name": "The House Of Folding Glass",
+    "name": "ปราสาทกระจกพับ",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/041.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/035.png",
+  "official": true
  },
  {
-  "map": "Mossbound Tribunal",
+  "map": "ศาลพงไพรลี้ลับ",
   "lv": [
    360,
    430
@@ -1257,46 +1316,46 @@
    "col": 3
   },
   "monsters": [
-   "Kelp Nibbler",
-   "Ceramic Pelican Bailiff",
-   "Basalt Cassowary",
-   "Atlas Anteater",
-   "Saberjaw Platypus",
-   "Javelin Squid"
+   "ปลาแทะสาหร่าย",
+   "นกกระทุงเซรามิกผู้คุมศาล",
+   "นกแคสโซวารีหินบะซอลต์",
+   "ตัวกินมดแบกโลก",
+   "ตุ่นปากเป็ดกรามดาบ",
+   "หมึกหอกซัด"
   ],
   "more_hidden": 0,
   "mini_bosses": [
-   "Stiltshell Ostrich",
-   "Mosaic Flamingo Duelist"
+   "นกกระจอกเทศเกราะขายาว",
+   "ฟลามิงโกโมเสกนักดวล"
   ],
   "bosses": [
    {
-    "name": "Obsidian Cassowary Judge",
+    "name": "ตุลาการแคสโซวารีออบซิเดียน",
     "color": "yellow"
    },
    {
-    "name": "The Hippo Of The Sealed Gate",
+    "name": "ฮิปโปแห่งประตูผนึก",
     "color": "yellow"
    },
    {
-    "name": "The Nautilus Observatory",
+    "name": "หอดูดาวหอยงวงช้าง",
     "color": "red"
    },
    {
-    "name": "Sovereign Saw Of The Deep",
+    "name": "ราชันเลื่อยแห่งห้วงลึก",
     "color": "red"
    },
    {
-    "name": "The Crown Of A Hundred Clubs",
+    "name": "มงกุฎร้อยกระบอง",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/042.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/036.png",
+  "official": true
  },
  {
-  "map": "Duskhollow of Lost Things",
+  "map": "แดนสนธยาของที่ถูกลืม",
   "lv": [
    430,
    490
@@ -1306,41 +1365,41 @@
    "col": 4
   },
   "monsters": [
-   "Pressure Cooker Brute",
-   "Glass Decanter Duelist",
-   "Spice Rack Conjuror",
-   "Trumpet Fanwing",
-   "Puzzle Lock Guardian",
-   "Marble Run Golem",
-   "Thimble Pilgrim"
+   "หม้ออัดแรงดันจอมพลัง",
+   "เหยือกแก้วนักดวล",
+   "ชั้นเครื่องเทศจอมเวท",
+   "ทรัมเป็ตปีกพัด",
+   "ผู้พิทักษ์กุญแจปริศนา",
+   "โกเลมรางลูกแก้ว",
+   "ปลอกนิ้วนักแสวงบุญ"
   ],
   "more_hidden": 0,
   "mini_bosses": [
-   "Thimble Bastion",
-   "Porcelain Teapot Marshal",
-   "Cutlery Tripod",
-   "Fusebox Herald"
+   "ป้อมปลอกนิ้ว",
+   "จอมพลกาน้ำชากระเบื้อง",
+   "ช้อนส้อมสามขา",
+   "ตู้ฟิวส์ผู้ประกาศ"
   ],
   "bosses": [
    {
-    "name": "The Ammonite Siege Engine",
+    "name": "เครื่องตีเมืองแอมโมไนต์",
     "color": "yellow"
    },
    {
-    "name": "Patchwork Staircase Giant",
+    "name": "ยักษ์บันไดผ้าปะชุน",
     "color": "red"
    },
    {
-    "name": "The Hydraulic High Regent",
+    "name": "มหาอุปราชไฮดรอลิก",
     "color": "red"
    },
    {
-    "name": "The Receiver Of Lost Signals",
+    "name": "ผู้รับสัญญาณที่สูญหาย",
     "color": "red"
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/043.png",
-  "unofficial": true
+  "source": "raw/worldmap/hover_th/037.png",
+  "official": true
  }
 ]

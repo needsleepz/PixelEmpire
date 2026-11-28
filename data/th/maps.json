@@ -3,77 +3,77 @@
  "total_monsters": 649,
  "maps": [
   {
-   "name": "Whisperwood",
+   "name": "ชายป่ากระซิบ",
    "levels": "1-10",
    "monsters": 17,
    "reward": 5,
    "kind": "field"
   },
   {
-   "name": "Elderwood Deep",
+   "name": "ใจกลางป่าเอลเดอร์",
    "levels": "10-18",
    "monsters": 17,
    "reward": 5,
    "kind": "field"
   },
   {
-   "name": "Sunscar Oasis",
+   "name": "โอเอซิสซันสการ์",
    "levels": "15-23",
    "monsters": 17,
    "reward": 5,
    "kind": "field"
   },
   {
-   "name": "Mirewood Bog",
+   "name": "หนองมิเรวูด",
    "levels": "18-27",
    "monsters": 18,
    "reward": 5,
    "kind": "field"
   },
   {
-   "name": "Dunes of Khar",
+   "name": "ทะเลทรายคาร์",
    "levels": "23-31",
    "monsters": 17,
    "reward": 5,
    "kind": "field"
   },
   {
-   "name": "Fallen Outskirts",
+   "name": "ชานเมืองล่มสลาย",
    "levels": "28-36",
    "monsters": 17,
    "reward": 5,
    "kind": "field"
   },
   {
-   "name": "Emberfall Caldera",
+   "name": "ปล่องภูเขาไฟเอมเบอร์ฟอลล์",
    "levels": "31-40",
    "monsters": 18,
    "reward": 5,
    "kind": "field"
   },
   {
-   "name": "Ashen Ruins",
+   "name": "ซากเมืองเถ้าธุลี",
    "levels": "36-44",
    "monsters": 17,
    "reward": 5,
    "kind": "field"
   },
   {
-   "name": "Varn Necropolis",
+   "name": "นครมรณะวาร์น",
    "levels": "44-52",
    "monsters": 17,
    "reward": 5,
    "kind": "field"
   },
   {
-   "name": "Frostvale Hills",
+   "name": "เนินเขาฟรอสต์เวล",
    "levels": "48-56",
    "monsters": 17,
    "reward": 5,
    "kind": "field"
   },
   {
-   "name": "Abyssal Rift",
+   "name": "รอยแยกห้วงลึก",
    "levels": "52-62",
    "monsters": 18,
    "reward": 5,
@@ -87,126 +87,126 @@
    "kind": "field"
   },
   {
-   "name": "Crown of Winter",
+   "name": "มงกุฎแห่งเหมันต์",
    "levels": "63-70",
    "monsters": 17,
    "reward": 5,
    "kind": "field"
   },
   {
-   "name": "Skyreach Spires",
+   "name": "ยอดผาเสียดฟ้า",
    "levels": "66-70",
    "monsters": 18,
    "reward": 5,
    "kind": "field"
   },
   {
-   "name": "Blightwood Wastes",
+   "name": "ป่ามรณะบลายต์วูด",
    "levels": "70-78",
    "monsters": 12,
    "reward": 5,
    "kind": "field"
   },
   {
-   "name": "Bonebleach Barrens",
+   "name": "ทุ่งร้างกระดูกฟอกขาว",
    "levels": "76-84",
    "monsters": 13,
    "reward": 5,
    "kind": "field"
   },
   {
-   "name": "Shardglow Caverns",
+   "name": "ถ้ำผลึกเรืองรอง",
    "levels": "82-90",
    "monsters": 13,
    "reward": 5,
    "kind": "field"
   },
   {
-   "name": "Starfall Isles",
+   "name": "หมู่เกาะดาวตก",
    "levels": "88-96",
    "monsters": 13,
    "reward": 5,
    "kind": "field"
   },
   {
-   "name": "Coralhollow Reef",
+   "name": "แนวปะการังโคแรลฮอลโลว์",
    "levels": "94-102",
    "monsters": 14,
    "reward": 10,
    "kind": "field"
   },
   {
-   "name": "Ashveil Badlands",
+   "name": "แดนร้างม่านเถ้า",
    "levels": "100-108",
    "monsters": 12,
    "reward": 10,
    "kind": "field"
   },
   {
-   "name": "The Crimson Deep",
+   "name": "ห้วงลึกโลหิต",
    "levels": "106-114",
    "monsters": 13,
    "reward": 10,
    "kind": "field"
   },
   {
-   "name": "Rimeveil Abyss",
+   "name": "ห้วงเหวม่านน้ำแข็ง",
    "levels": "112-120",
    "monsters": 13,
    "reward": 10,
    "kind": "field"
   },
   {
-   "name": "Glimmerfen Hollows",
+   "name": "หนองแสงพรายกลิมเมอร์เฟน",
    "levels": "118-126",
    "monsters": 12,
    "reward": 10,
    "kind": "field"
   },
   {
-   "name": "The Sunforge",
+   "name": "เบ้าหลอมสุริยะ",
    "levels": "124-130",
    "monsters": 13,
    "reward": 10,
    "kind": "field"
   },
   {
-   "name": "Drumfield Carnival",
+   "name": "ทุ่งเทศกาลกลองศึก",
    "levels": "130-180",
    "monsters": 15,
    "reward": 10,
    "kind": "field"
   },
   {
-   "name": "Candlewax Abbey",
+   "name": "อารามเทียนหลอมละลาย",
    "levels": "180-220",
    "monsters": 13,
    "reward": 15,
    "kind": "field"
   },
   {
-   "name": "Toppled Gameboard",
+   "name": "กระดานเกมล่มสลาย",
    "levels": "220-280",
    "monsters": 16,
    "reward": 15,
    "kind": "field"
   },
   {
-   "name": "Gilded Glass Palace",
+   "name": "พระราชวังแก้วสีทอง",
    "levels": "280-360",
    "monsters": 13,
    "reward": 15,
    "kind": "field"
   },
   {
-   "name": "Mossbound Tribunal",
+   "name": "ศาลพงไพรลี้ลับ",
    "levels": "360-430",
    "monsters": 13,
    "reward": 20,
    "kind": "field"
   },
   {
-   "name": "Duskhollow of Lost Things",
+   "name": "แดนสนธยาของที่ถูกลืม",
    "levels": "430-490",
    "monsters": 15,
    "reward": 20,
@@ -227,7 +227,7 @@
    "kind": "special"
   },
   {
-   "name": "The Lightless Realm",
+   "name": "มิติไร้แสง",
    "levels": "???",
    "monsters": 4,
    "reward": 150,

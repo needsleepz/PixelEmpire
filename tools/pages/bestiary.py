@@ -62,7 +62,7 @@ def detail(S, t, m, maps_known, depth_pre=""):
     e = S.e
     r = roster(m)
     if not r:
-        return f'<p class="muted">{e(t["town"]) if m["map"] == "Eldoria" else e(t["none"])}</p>'
+        return f'<p class="muted">{e(t["town"]) if S.mm_en_name(m) == "Eldoria" else e(t["none"])}</p>'
     out = ""
     groups = [("monster", t["monsters"]), ("mini", t["mini"]), ("boss", t["boss"]), ("world", t["world"])]
     for role, lab in groups:
@@ -82,19 +82,19 @@ def build(lang, S):
     e = S.e
     t, tl = L[lang], S.T[lang]
     M = load(S, lang)
-    known = {x["name"] for x in S.D_EN["maps"]["maps"]}
+    known = set(S.map_slugs())
     dp = S.rel(2)
     tiles, panels, rows = [], [], []
     counts = {"monster": 0, "mini": 0, "boss": 0, "world": 0}
     for m in M:
-        sl = S.slug(m["map"])
+        sl = S.slug(S.mm_en_name(m))
         g = m["grid"]
         left = (X0 + g["col"] * DX) / IMG_W * 100
         top = (Y0 + g["row"] * DY) / IMG_H * 100
         r = roster(m)
         tiles.append(f'<a class="bs-tile" href="#m-{sl}" data-m="{sl}" style="left:{left:.2f}%;top:{top:.2f}%" '
                      f'title="{e(m["map"])} · Lv {lvtxt(m)}"><span>{e(m["map"])}</span></a>')
-        link = f' <a class="btn dark" href="../maps/{sl}/">{e(t["mappage"])}</a>' if m["map"] in known else ""
+        link = f' <a class="btn dark" href="../maps/{sl}/">{e(t["mappage"])}</a>' if sl in known else ""
         note = f'<p class="muted" style="font-size:13px">{e(m["note"])}</p>' if m.get("note") else ""
         panels.append(f'<article class="win bs-panel" id="m-{sl}" data-m="{sl}"><div class="win-title">{e(m["map"])} '
                       f'<span class="tag gold">Lv {lvtxt(m)}</span></div>{detail(S, t, m, known)}{note}<p>{link}</p></article>')
