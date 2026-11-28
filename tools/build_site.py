@@ -513,12 +513,50 @@ var l=(navigator.language||'').toLowerCase().indexOf('th')===0?'th':'en';var p=q
         f.write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 
 
+def register(key, path, hud_icon, th_label, en_label, th_sub, en_sub, nav="world"):
+    """Plugins call this from register(S) to add a section (path like 'effects/')."""
+    PATH[key] = path
+    ICON[key] = hud_icon
+    T["th"][key], T["en"][key] = th_label, en_label
+    DESC_SUB["th"][key], DESC_SUB["en"][key] = th_sub, en_sub
+    target = NAV_DB if nav == "db" else NAV_WORLD
+    if not any(k == key for k, _ in target):
+        target.append((key, hud_icon))
+
+
+def load_plugins():
+    """Each tools/pages/<name>.py may define register(S) and build(lang, S)."""
+    import importlib.util
+    import sys as _sys
+    mods = []
+    pdir = os.path.join(ROOT, "tools", "pages")
+    if not os.path.isdir(pdir):
+        return mods
+    for fn in sorted(os.listdir(pdir)):
+        if fn.endswith(".py") and not fn.startswith("_"):
+            spec = importlib.util.spec_from_file_location("pe_page_" + fn[:-3], os.path.join(pdir, fn))
+            m = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(m)
+            mods.append(m)
+    S = _sys.modules[__name__]
+    for m in mods:
+        if hasattr(m, "register"):
+            m.register(S)
+    return mods
+
+
 if __name__ == "__main__":
+    import sys as _sys
+    _sys.modules.setdefault("build_site", _sys.modules[__name__])
+    PLUGINS = load_plugins()
     for lang in LANGS:
         shutil.rmtree(os.path.join(ROOT, lang), ignore_errors=True)
     for lang in LANGS:
         for fn in [page_home, page_tree, page_classes, page_races, page_asc, page_skills, page_maps, page_items, page_quests, page_ach, page_cards, page_stats, page_sim, page_about]:
             fn(lang)
+        for m in PLUGINS:
+            if hasattr(m, "build"):
+                m.build(lang, _sys.modules[__name__])
         search_index(lang)
     root_files()
     print(len(SITEMAP), "pages")
