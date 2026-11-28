@@ -50,3 +50,15 @@ Lv4→5 2,111; Lv5→6 3,449; Lv8→9 9,700; Lv9→10 12,569.
 ## Other
 Night: monsters +25% stronger, item drops +25%. Hunt: loot "Unsecured" until back in town. Warp pillar of each map = respawn point. AFK mode: soldier at the campfire in front of the fort. R slot Lv65, F slot Lv80 (advanced skills). Like-goal reward popup ("1,000 likes → item x6").
 Quest log max 10. Abandon needs a second click.
+
+## Rune Smith (ช่างรูน, Alchemist & Rune Forge building, Eldoria west)
+Tabs: ใส่รูน Insert rune / อัปเกรด Upgrade (3 runes of the same type and tier -> 1 rune of the next tier) / สร้าง Craft (Random Rune Tier I x1 = 12 Rune Shards + 300 gold; x1/x5). Arin tip: carry a Phoenix potion to revive on the spot.
+
+## EXP Farm Spot (จุดฟาร์ม EXP) north-west of the fountain
+Arena with training dummies (no EXP seen when hitting them) and the Trial Keeper NPC (ascension class change: 'Only the worthy ascend. Bring me proof of your strength').
+
+## Party
+Two-member party: 'Duo! two lines, EXP bonus x1.20 (split by level)'. Party sharing toggles: Share EXP / Share loot. Invite from Party panel (O) -> Players nearby -> Invite (same server only).
+
+## Bosses
+World alert 'BOSS IS COMING / BOSS HAS APPEARED: Old Grove Treant (Brookside, Whisperwood)'.
