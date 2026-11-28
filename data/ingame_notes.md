@@ -107,3 +107,7 @@ Ascension Sigil TH = "ตราแห่งการตื่นรู้". Mire
 
 Fallen Outskirts (TH "ชานเมืองล่มสลาย", Lv28-36) is reached from the Eldoria SOUTH gate (walk south along the main road, around the fountain). Duo Lv40-41: +400 to +1,000 EXP per pull vs +150-200 in Mirewood at that level. The Eldoria east gate leads to Dunes of Khar, north gate to Mirewood Bog (south entrance), west gate to Whisperwood.
 Roblox "Join community" (3014Dev) popups appear periodically; on the right-half window the Not Now button sits under the floating Claude window, so maximize the window first.
+
+Mirewood zone gear crafted (verified): chest "Crocodile Bastion Armor" (TH "เกราะทหารเกราะจระเข้"), Chest T2, item Lv27, requires Lv23, set piece any class. Base +25-38 Armor, +25-38 Evasion, +13-19 Max MP, +2-3 All Attributes. Rarity Magic 72%/Rare 25%/Epic 3%. Random pool: +2-4% Crit, +27-83 HP, +17-44 MP, +15-48 Armor/Evasion, +5-11 STR/DEX/INT/FAI/VIT. Cost 41 Bog Moss + 26 Mirewood Heart + 50,000 gold. Warrior Lv41: HP 3,319 -> 3,513, Armor 190 -> 234.
+Zone gear materials seen: Sunscar Oasis needs Scarab Shell + Oasis Pearl ("กระดองด้วง","ไข่มุกโอเอซิส"); Fallen Outskirts (Lv36 gear) needs 42 Grave Linen(?) "ผ้าซากวิญ" + 26 Cursed Bone "กระดูกต้องคำสาป" + 75,000 gold.
+Note: Equip best sometimes needs a second click (first click only shows the tooltip); after the first click the weapon slot looked empty - click again to re-equip.
