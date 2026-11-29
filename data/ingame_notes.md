@@ -181,6 +181,24 @@ EXP comparison at Lv45-46, duo:
 - Fallen Outskirts: down to ~+100 to +550 EXP per pack.
 - Ashen Ruins: ~+500 to +1,550 EXP per pack.
 
+World map: southern and western zones (zoom out by scrolling, drag to pan):
+- **Varn Necropolis**, Lv44-52:
+  - West of Ashen Ruins, through the gate at the west end of the Ashen Ruins middle road.
+  - Sub-areas: Gate of Varn, Bone Garden, Lich Spire, Silent Crypts.
+- **Emberfall Caldera**, Lv31-40: east of Fallen Outskirts.
+  - Sub-areas: Obsidian Field, Smokevent Rise, Dragon's Hearth.
+- **Dunes of Khar**, Lv23-31: east of Eldoria.
+  - Sub-areas: Obelisk Ridge, Sunken Temple, Bone Valley, Endless Dunes, Cactus Flats, Scarab Dunes.
+- **High-level zones south of the start area**:
+  - Glimmerfen Hollows, Lv118-126. Sub-areas: Mothercap Hollow, Lanternroot Village, Moonpool Shallows, Sporelight Canopy.
+  - Rimeveil Abyss, Lv112-120. Sub-areas: Hall of Frozen Kings, Edge of the Pale Void, Frostfall Ledge, Shiverglass Maze.
+  - The Crimson Deep, Lv106-114. Sub-areas: Bleeding Steps, Veinwood Thicket, Ossuary of Thrones, The Heart Below.
+  - The Sunforge, Lv124-130. Sub-areas: Gilded Approach, Throne of the Sun.
+- **Fallen Outskirts map tooltip**:
+  - Mobs: Ghoul, Feral Hound, Scarecrow, Carrion Crow, Pumpkin Horror, Plague Ratman, Barn Bat, Blight Centipede, +4 more.
+  - Special: Nightmare Steed (★), Nocturne Owl.
+  - Bosses: The Scarecrow King, Butcher of Harrow, Grimgourd the Harvest Horror.
+
 Ashen Ruins notes:
 - Enter through the Fallen Outskirts west gate. It is at the west edge, level with the middle waystone; walk west along the road from the middle.
 - The Ashen Ruins waystone is a short walk west of the entrance.
