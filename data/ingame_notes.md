@@ -206,3 +206,20 @@ Ashen Ruins notes:
 - A Town Portal Scroll from Ashen Ruins lands in Eldoria's central plaza.
 - Town Portal Scroll is cancelled while mobs are hitting you or a rune card choice is open.
 - Shop (EN): Small HP 50g, HP 300g, Large HP 1,500g; Small MP 40g, MP 250g, Large MP 1,200g; Town Portal Scroll 150g.
+
+Fallen Outskirts bosses and zone events (seen at Lv52-53, 2026-11-29):
+- Boss spawn spots: The Scarecrow King at Old Farmstead (NW), Butcher of Harrow at Broken Mill (SW; TH คนขายเนื้อแห่งแฮร์โรว์ / โรงสีร้าง), Grimgourd the Harvest Horror around Old Farmstead (TH กริมกอร์ด). Bosses roam a long way: all three reached the central waystone and the town-gate entrance.
+- Banners: "A boss is coming: <name> / <spot>" before a spawn, "A boss is in this map", then "BOSS DEFEATED / MINI-BOSS DEFEATED — Defeated by <player> Lv<n>" (credit goes to the player who lands the killing blow; others can help).
+- Nocturne Owl is a mini-boss. A Lv52 Warrior with upgraded gear and a Mage partner can kill it.
+- Threat: killing in a zone raises its Threat level ("Threat rose to 2/3! Stronger monsters appear"), shown under the zone name.
+- Dying shows "Lost N unsecured gold" (gold picked up since the last town visit is at risk) and respawns you at your waystone.
+- Day/night: "Dawn breaks — monsters are back to normal".
+- Ashen Ruins entrance boss: Vexis the Cinder Fiend, Lv46 (TH เว็กซิส), camps right by the gate from Fallen Outskirts.
+
+Rune cards:
+- An "Auto pick: OFF/ON" toggle sits above the card row. When ON, "the game takes the best card of every offer for you" and shows "Auto-picked: <card>".
+- Cards seen: Flame Wisp, Boomerang Axe, Poison Pool, Expanse, Frost Shards, Swiftness, Arc Ring, Fortune (+card luck, +item rarity), Focus (cooldown reduction), Bulwark, Thunder Strike, Vampirism, Precision, Might, Haste.
+
+Character panel:
+- "Equip best" (TH "ใส่ของดีสุด") puts on the strongest gear in the bag for your class. It weighs weapon power, your main stat and every rolled stat; what comes off goes back into the bag.
+- Shop "Sell all Common & Magic" sells junk gear in one click.
