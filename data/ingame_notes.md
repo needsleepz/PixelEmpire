@@ -176,3 +176,15 @@ EXP comparison at Lv41-42, duo:
 - Mirewood: ~+50 to +450 EXP per pack.
 - Fallen Outskirts: ~+600 to +2,300 EXP per pack.
 - A Warrior left idle in Fallen Outskirts dies within about a minute, so retreat to town between play sessions.
+
+EXP comparison at Lv45-46, duo:
+- Fallen Outskirts: down to ~+100 to +550 EXP per pack.
+- Ashen Ruins: ~+500 to +1,550 EXP per pack.
+
+Ashen Ruins notes:
+- Enter through the Fallen Outskirts west gate. It is at the west edge, level with the middle waystone; walk west along the road from the middle.
+- The Ashen Ruins waystone is a short walk west of the entrance.
+- Waystone dialog (TH): "กลับเมืองไหม?" with buttons "ไป (E)" / "อยู่ต่อ". The dialog keeps reopening while you stand on the waystone.
+- A Town Portal Scroll from Ashen Ruins lands in Eldoria's central plaza.
+- Town Portal Scroll is cancelled while mobs are hitting you or a rune card choice is open.
+- Shop (EN): Small HP 50g, HP 300g, Large HP 1,500g; Small MP 40g, MP 250g, Large MP 1,200g; Town Portal Scroll 150g.
