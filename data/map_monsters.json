@@ -687,7 +687,7 @@
   ],
   "tooltip_captured": true,
   "source": "raw/worldmap/hover2/011.png",
-  "note": "West of Ashen Ruins, through the gate at the west end of the Ashen Ruins middle road. Morwen the Banshee Queen is a Lv54 boss."
+  "note": "West of Ashen Ruins, through the gate at the west end of the Ashen Ruins middle road. Morwen the Banshee Queen (Lv54 boss) is announced at Silent Crypts and roams to the Bone Garden, the Ashen Ruins entrance and the central waystone. The purple crystal gate on the north edge leads to Abyssal Rift."
  },
  {
   "map": "Ashen Ruins",
@@ -825,7 +825,7 @@
   ],
   "tooltip_captured": true,
   "source": "raw/worldmap/hover2/014.png",
-  "note": "East of Fallen Outskirts. Kragg the Magma Behemoth is a Lv42 boss."
+  "note": "East of Fallen Outskirts (its east gate). Kragg the Magma Behemoth is a Lv42 boss found near the entrance and the waystone."
  },
  {
   "map": "Coralhollow Reef",

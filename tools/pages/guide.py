@@ -25,17 +25,26 @@ def _sections(lang, bonus):
     th = lang == "th"
     # each section: id, hud icon, title, art (optional), list of (label, text), tips, links [(label, href)]
     return [
+        {"id": "winter", "ico": "achievements",
+         "t": "อัปเดตฤดูหนาว (29 พ.ย. 2026)" if th else "Winter update (29 Nov 2026)",
+         "items": ([("ทุกแมพ", "ทุกแมพกลายเป็นหิมะ"),
+                    ("ในเมือง", "เมือง Eldoria ประดับไฟคริสต์มาสและกล่องของขวัญรอบน้ำพุ"),
+                    ("ตอนอัปเดต", "ผู้เล่นทุกคนถูกส่งกลับเมือง เสียเฉพาะเงินที่ยังไม่ปลอดภัย และเวลาเกิดบอสกับระดับ Threat ถูกรีเซ็ต")] if th else
+                   [("Every map", "All maps turned snowy."),
+                    ("Town", "Eldoria got Christmas decorations: lights, and gift boxes around the fountain."),
+                    ("At the update", "Every player was sent back to town, losing only unsecured field gold; boss timers and Threat were reset.")])},
+
         {"id": "town", "ico": "world-map", "art": "art-lanterns",
          "t": "เมือง Eldoria" if th else "Eldoria, the starting town",
          "items": ([("ประตู 4 ทิศ", "ทิศตะวันตก → ชายป่ากระซิบ, ตะวันออก → ทะเลทรายคาร์, ใต้ → ชานเมืองล่มสลาย, เหนือ → หนองมิเรวูด"),
                     ("โหมด AFK", "คุยกับทหารยาม (Guard) ที่ป้อมทางเหนือของร้านค้าทั่วไปเพื่อเข้าโหมด AFK"),
-                    ("น้ำพุกลางเมือง", "หลังกลับเมืองด้วยเสาวาร์ป (Waystone) ของแมพไหน น้ำพุจะขึ้น \"Warp back (E)\" แล้วส่งคุณกลับไปที่เสาเดิม ถ้ายังไม่เคยวาร์ปจากเสา น้ำพุจะไม่มีปุ่มให้กด"),
+                    ("น้ำพุกลางเมือง", "หลังกลับเมืองด้วยเสาวาร์ป (Waystone) ของแมพไหน น้ำพุจะขึ้น \"Warp back (E)\" แล้วส่งคุณกลับไปที่เสาเดิม ถ้ากลับด้วยม้วนวาร์ปหรือยังไม่เคยวาร์ปจากเสา น้ำพุจะไม่มีปุ่มให้กด"),
                     ("Guild Hall", "มี Job Master ของ Warrior, Ranger, Mage และ Acolyte สำหรับเปลี่ยนอาชีพ"),
                     ("กระดานค่าหัว", "Bounty board ในเมืองให้เควสต์ล่ามอนสเตอร์"),
                     ("ลีดเดอร์บอร์ด", "แสดงผู้เล่นอันดับต้น ๆ ซึ่งเลเวลอยู่ราว 1,600–2,000+")] if th else
                    [("Four gates", "West → Whisperwood, East → Dunes of Khar, South → Fallen Outskirts, North → Mirewood Bog."),
                     ("AFK mode", "Talk to the Guard at the fort north of the General Store."),
-                    ("Central fountain", "After you return to town from a map's waystone, the fountain shows \"Warp back (E)\" and sends you back to that same waystone. Before any waystone return it has no prompt."),
+                    ("Central fountain", "After you return to town from a map's waystone, the fountain shows \"Warp back (E)\" and sends you back to that same waystone. After a Town Portal scroll, or before any waystone return, it has no prompt."),
                     ("Guild Hall", "Home of the Warrior, Ranger, Mage and Acolyte Job Masters (class change)."),
                     ("Bounty board", "Picks up monster-hunting quests."),
                     ("Leaderboard", "Shows the top players, currently around Lv 1,600–2,000+.")]),
@@ -60,13 +69,15 @@ def _sections(lang, bonus):
          "items": ([("Unsecured", "เงินและไอเทมที่เก็บระหว่าง Hunt ยังเป็น \"Unsecured\" จนกว่าจะกลับเมือง"),
                     ("HUD", "หน้าจอแสดง \"Unsecured: X gold, Y items\""),
                     ("ความเสี่ยง", "ถ้าตายจะขึ้น \"Lost N unsecured gold\" คือเสียเงินที่เก็บมาตั้งแต่กลับเมืองครั้งล่าสุด แล้วเกิดใหม่ที่เสาวาร์ป"),
-                    ("ทำให้ปลอดภัย", "กลับเมืองด้วยเสาวาร์ป (กด E \"กลับเมืองไหม?\" → \"ไป (E)\") หรือม้วนวาร์ป ของทั้งหมดจะปลอดภัยทันที")] if th else
+                    ("หายเองทุกชั่วโมง", "ประมาณชั่วโมงละครั้ง เงินที่พกอยู่หายไปราว 3% (เคยเห็น 23,000–30,000 gold ที่ Lv 59–68) โดยไม่ได้ตายหรือซื้อของ"),
+                    ("ทำให้ปลอดภัย", "กลับถึงเมืองเมื่อไร เงินที่ยังไม่ปลอดภัยจะถูกรวมเข้ากระเป๋าเงิน กลับได้ด้วยเสาวาร์ป (กด E \"กลับเมืองไหม?\" → \"ไป (E)\") หรือม้วนวาร์ป")] if th else
                    [("Unsecured", "Gold and items picked up during a hunt stay \"Unsecured\" until you return to town."),
                     ("HUD", "The HUD shows \"Unsecured: X gold, Y items\"."),
                     ("Risk", "Dying shows \"Lost N unsecured gold\": the gold picked up since your last town visit is gone, and you respawn at your waystone."),
-                    ("Securing it", "Returning to town from a waystone (E, \"Return to town?\" → Go) or with a scroll secures everything at once.")]),
-         "tips": ("เมื่อ Threat สูงหรือกระเป๋าใกล้เต็ม ให้กลับเมืองเพื่อเก็บของให้ปลอดภัย แล้วขายของที่ไม่ใช้" if th else
-                  "When Threat is high or your bag is nearly full, head back to town to secure the haul, then sell what you don't need.")},
+                    ("Hourly drain", "About once an hour, roughly 3% of the gold you carry disappears (23,000–30,000 gold seen at Lv 59–68) with no death and no shop visit."),
+                    ("Securing it", "Reaching town banks the unsecured gold. Get there from a waystone (E, \"Return to town?\" → Go) or with a scroll.")]),
+         "tips": ("กลับเมืองทุก ~45 นาที (กด E ที่เสาวาร์ปสองครั้ง หรือใช้ม้วนวาร์ป) และกลับทันทีเมื่อ Threat สูงหรือกระเป๋าใกล้เต็ม" if th else
+                  "Go back to town every ~45 minutes (waystone E twice, or a Town Portal scroll), and right away when Threat is high or your bag is nearly full.")},
 
         {"id": "night", "ico": "achievements", "art": "art-siege",
          "t": "กลางวัน/กลางคืน & บอส Mutant" if th else "Day/night & mutant bosses",
