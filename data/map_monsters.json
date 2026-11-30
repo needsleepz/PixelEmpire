@@ -686,7 +686,8 @@
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/011.png"
+  "source": "raw/worldmap/hover2/011.png",
+  "note": "West of Ashen Ruins, through the gate at the west end of the Ashen Ruins middle road. Morwen the Banshee Queen is a Lv54 boss."
  },
  {
   "map": "Ashen Ruins",
@@ -731,7 +732,8 @@
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/012.png"
+  "source": "raw/worldmap/hover2/012.png",
+  "note": "Entered from the Fallen Outskirts west gate; waystone a short walk west of the entrance. Vexis the Cinder Fiend (Lv46) camps by that gate. Bosses on the map tooltip: Eclipsar Judge, Fallen Captain Aldric, Gargoyle Matriarch, Vexis."
  },
  {
   "map": "Fallen Outskirts",
@@ -776,7 +778,8 @@
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/013.png"
+  "source": "raw/worldmap/hover2/013.png",
+  "note": "Gates: north to Eldoria's south gate, west to Ashen Ruins, east to Emberfall Caldera; waystone in the middle. Boss spots: The Scarecrow King at Old Farmstead (NW), Butcher of Harrow at Broken Mill (SW), Grimgourd around Old Farmstead; they roam to the waystone and town entrance. Nocturne Owl is announced as a MINI-BOSS when killed. Killing raises the zone Threat; dying loses unsecured gold."
  },
  {
   "map": "Emberfall Caldera",
@@ -821,7 +824,8 @@
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/014.png"
+  "source": "raw/worldmap/hover2/014.png",
+  "note": "East of Fallen Outskirts. Kragg the Magma Behemoth is a Lv42 boss."
  },
  {
   "map": "Coralhollow Reef",

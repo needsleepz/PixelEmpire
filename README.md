@@ -7,7 +7,7 @@ Open-source community wiki, **interactive Passive Tree planner** and **build sim
 ## What's inside
 | Section | Status |
 |---|---|
-| Passive Tree (465 nodes, links, planner, shareable builds) | ✅ |
+| Passive Tree (593 nodes laid out from the 2026-11-30 captures, links, planner, shareable builds; bottom half still to re-capture) | ✅ |
 | Ascendancy (12 ascendancies × 12 nodes) | ✅ |
 | Races, Achievements, Maps, Stats, Levels | 🚧 being collected |
 | Monsters, Runes, Items, Pets | 🚧 unlocked by playing |

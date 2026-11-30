@@ -67,7 +67,7 @@ def _sprite(nid, sprites, depth):
 def build(lang, S):
     e, t, l = S.e, S.T[lang], L[lang]
     depth = 2
-    nodes = [n for n in S.D["passive_tree"]["nodes"] if n.get("kind") in ("notable", "keystone")]
+    nodes = [n for n in S.D["passive_tree"]["nodes"] if n.get("kind") in ("notable", "keystone") and not n.get("unread")]
     nodes.sort(key=lambda n: (n["kind"] != "keystone", _clean(n["name"]).lower()))
     try:
         sprites = json.load(open(os.path.join(S.ROOT, "assets", "tree", "atlas.json"), encoding="utf-8"))["sprites"]

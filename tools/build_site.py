@@ -74,7 +74,8 @@ T = {
         "classes": "อาชีพ", "asc": "Ascendancy", "races": "เผ่า", "skills": "สกิล", "stats": "สเตตัส & สูตร",
         "maps": "แผนที่ & มอนสเตอร์", "items": "ไอเทม & ร้านค้า", "quests": "เควสต์", "ach": "ความสำเร็จ", "cards": "การ์ดล่า",
         "home": "หน้าแรก", "about": "เกี่ยวกับโปรเจกต์", "new_h": "มีอะไรใหม่", "all_h": "ทุกหมวดในวิกิ",
-        "news": [("shops", "ร้านค้า NPC พร้อมราคาที่ตรวจในเกม และวัตถุดิบ"), ("classes", "สกิลอาชีพและชื่อภาษาไทยที่ยืนยันแล้ว"),
+        "news": [("tree", "Passive Tree วางตำแหน่ง วงแหวน และเส้นเชื่อมใหม่ตามภาพจากเกม"), ("guide", "ชานเมืองล่มสลาย: ประตู เส้นทาง บอส เงินที่ยังไม่ปลอดภัย ม้วนวาร์ป และน้ำพุ Warp back"),
+                 ("bestiary", "บอสใหม่: มอร์เวน ราชินีแบนชี (Lv54), แครกก์ เต่ายักษ์แมกมา (Lv42), ฮูกเทพรัตติกาล และบอสชานเมืองล่มสลาย"), ("shops", "ร้านค้า NPC พร้อมราคาที่ตรวจในเกม และวัตถุดิบ"), ("classes", "สกิลอาชีพและชื่อภาษาไทยที่ยืนยันแล้ว"),
                  ("stats", "ทูลทิปสเตตัสแบบในเกม"), ("bestiary", "สมุดมอนสเตอร์และแผนที่โลก"), ("questdb", "ฐานข้อมูลเควสต์"),
                  ("runes", "รูนทั้งหมด"), ("guide", "คู่มือเริ่มเล่น"), ("asctree", "ต้นไม้ Ascendancy"), ("levels", "ปรับสูตร EXP ใหม่ตามข้อมูลจริง")],
         "hero_t": "คู่มือฉบับสมบูรณ์ของ Pixel Empire",
@@ -86,7 +87,7 @@ T = {
         "points": "แต้มที่ใช้", "share": "คัดลอกลิงก์", "reset": "รีเซ็ต", "fit": "พอดีจอ", "undo": "ย้อน", "redo": "ทำซ้ำ",
         "totals": "ค่าที่ได้รวม", "effects": "เอฟเฟกต์พิเศษ", "none": "ยังไม่ได้เลือกโหนด แตะโหนดใดก็ได้ แล้วระบบจะหาเส้นทางที่สั้นที่สุดให้",
         "data_note": "ข้อมูลเก็บจากในเกมโดยตรง ถ้าพบจุดผิด แจ้งได้ที่ GitHub",
-        "tiles": [("tree", "art-siege", "Passive Tree Planner", "วางแผนโหนดทั้ง 465 จุดด้วยไอคอนจริงจากเกม แชร์ Build เป็นลิงก์ได้"),
+        "tiles": [("tree", "art-siege", "Passive Tree Planner", "วางแผนบน Tree ที่วางตำแหน่งตามเกม ไอคอนจริงจากเกม แชร์ Build เป็นลิงก์ได้"),
                   ("classes", "art-duel", "17 อาชีพ & สกิล", "จาก Novice สู่ 12 Ascendancy พร้อม MP/CD ทุกสกิล"),
                   ("races", "art-lanterns", "18 เผ่า", "โบนัส พาสซีฟ และสกิลเผ่า จัดตามความหายาก"),
                   ("maps", "art-glider", "30 แมพ & Tower", "ช่วงเลเวล จำนวนมอน และรางวัล Codex"),
@@ -98,7 +99,8 @@ T = {
         "classes": "Classes", "asc": "Ascendancy", "races": "Races", "skills": "Skills", "stats": "Stats & Formulas",
         "maps": "Maps & Monsters", "items": "Items & Shops", "quests": "Quests", "ach": "Achievements", "cards": "Hunt Cards",
         "home": "Home", "about": "About", "new_h": "What's new", "all_h": "Every section",
-        "news": [("shops", "NPC shops with in-game verified prices, plus materials"), ("classes", "Verified class skills and Thai names"),
+        "news": [("tree", "Passive tree re-laid from in-game captures: positions, rings and links"), ("guide", "Fallen Outskirts gates and routes, bosses, unsecured gold, Town Portal and the fountain's Warp back"),
+                 ("bestiary", "New boss notes: Morwen the Banshee Queen (Lv54), Kragg the Magma Behemoth (Lv42), Nocturne Owl and the Fallen Outskirts bosses"), ("shops", "NPC shops with in-game verified prices, plus materials"), ("classes", "Verified class skills and Thai names"),
                  ("stats", "Game-style stat tooltips"), ("bestiary", "Bestiary and world map"), ("questdb", "Quest database"),
                  ("runes", "All runes"), ("guide", "Beginner game guide"), ("asctree", "Ascendancy tree"), ("levels", "EXP curve refit to captured data")],
         "hero_t": "The complete Pixel Empire companion",
@@ -110,14 +112,14 @@ T = {
         "points": "Points used", "share": "Copy link", "reset": "Reset", "fit": "Fit", "undo": "Undo", "redo": "Redo",
         "totals": "Totals", "effects": "Special effects", "none": "Nothing allocated yet. Tap any node and the shortest path to it is planned for you.",
         "data_note": "Data is read straight from the game. Spot a mistake? Report it on GitHub.",
-        "tiles": [("tree", "art-siege", "Passive Tree Planner", "All 465 nodes with the real in-game icons. Share any build as a link."),
+        "tiles": [("tree", "art-siege", "Passive Tree Planner", "The tree laid out like the game, with real in-game icons. Share any build as a link."),
                   ("classes", "art-duel", "17 classes & skills", "From Novice to 12 ascendancies, with MP and cooldown for every skill."),
                   ("races", "art-lanterns", "18 races", "Bonuses, passives and race skills by rarity."),
                   ("maps", "art-glider", "30 maps & the Tower", "Level ranges, monster counts and codex rewards."),
                   ("items", "art-train", "Royal Market & items", "Robux and diamond prices, consumables and stones."), ("sim", "art-duel", "Build simulator", "Race, attributes and passive tree combined with the real game formulas.")],
     },
 }
-NEWS_DATE = "2026-11-28"
+NEWS_DATE = "2026-11-30"
 NAV_DB = [("classes", "character"), ("asc", "passive-tree"), ("races", "race"), ("skills", "inventory"), ("stats", "character")]
 NAV_WORLD = [("maps", "world-map"), ("cards", "codex"), ("items", "inventory"), ("quests", "quests"), ("ach", "achievements")]
 PATH = {"home": "", "tree": "tree/", "sim": "sim/", "classes": "classes/", "asc": "ascendancy/", "races": "races/",
@@ -281,7 +283,7 @@ def asset_img(path, depth, size, alt="", cls="pix"):
 def page_home(lang):
     t = T[lang]
     tree = D["passive_tree"]
-    cov = [("Passive nodes", len(tree["nodes"]), 522), ("Ascendancy nodes", sum(1 for c in D["ascendancy"]["classes"] for n in c["nodes"] if n), 144),
+    cov = [("Passive nodes", sum(1 for n in tree["nodes"] if not n.get("unread")), max(522, len(tree["nodes"]))), ("Ascendancy nodes", sum(1 for c in D["ascendancy"]["classes"] for n in c["nodes"] if n), 144),
            ("Classes", 17, 17), ("Races", 18, 18), ("Skills", len(D["skills"]["skills"]) + 18, 67), ("Achievements", 60, 60),
            ("Hunt cards", len(D["hunt_cards"]["cards"]), 33), ("Quests", len(D["quests"]["quests"]), 110), ("Monsters", 3, 708), ("Runes", 0, 330), ("Pets", 0, 473)]
     ledger = "".join(f'<li><span>{e(n)}</span><b>{a}/{b}</b><span class="bar"><i style="width:{min(100, a * 100 // b)}%"></i></span></li>' for n, a, b in cov)
@@ -359,8 +361,9 @@ def page_tree(lang):
   <h3>{e(t['totals'])}</h3><div data-sum><p class="muted">{e(t['none'])}</p></div>
   <p class="muted" style="font-size:13px;margin-top:16px">{e(t['data_note'])}</p></aside></div>
 <script id="tree-i18n" type="application/json">{json.dumps({k: t[k] for k in ['none', 'totals', 'effects', 'share']}, ensure_ascii=False)}</script>"""
-    desc = ("Passive Tree แบบโต้ตอบได้ของ Pixel Empire ครบ 465 โหนด ไอคอนจริงจากเกม หาเส้นทางอัตโนมัติ สรุปสเตตัส และแชร์ Build เป็นลิงก์"
-            if lang == "th" else "Interactive Pixel Empire passive tree: 465 nodes with the real in-game icons, automatic pathing, stat totals and shareable build links.")
+    nn = len(D["passive_tree"]["nodes"])
+    desc = (f"Passive Tree แบบโต้ตอบได้ของ Pixel Empire {nn} โหนด วางตำแหน่งและเส้นเชื่อมตามภาพจากเกม ไอคอนจริง หาเส้นทางอัตโนมัติ สรุปสเตตัส และแชร์ Build เป็นลิงก์"
+            if lang == "th" else f"Interactive Pixel Empire passive tree: {nn} nodes laid out from in-game captures, real icons, automatic pathing, stat totals and shareable build links.")
     write(lang, "tree", layout(lang, "tree", t["tree"], desc, body, 2, crumbs=crumbs(lang, (t["tree"], url(lang, "tree"))), page_cls="treepage",
                                scripts=["tree.js"], head_extra=f'<link rel="preload" href="../../assets/tree/atlas.webp" as="image">'))
 
@@ -585,7 +588,7 @@ def search_index(lang):
     for k in ["tree", "classes", "asc", "races", "skills", "stats", "maps", "items", "quests", "ach", "cards", "sim"]:
         SEARCH[lang].append([t[k], "", PATH[k], ICON[k]])
     for n in D["passive_tree"]["nodes"]:
-        if n["kind"] not in ("small", "origin"):
+        if n["kind"] not in ("small", "origin") and not n.get("unread"):
             SEARCH[lang].append([n["name"], "Passive · " + ", ".join(n["stats"][:2] or n["desc"][:1])[:60], f'tree/?focus={n["id"]}', "passive-tree"])
     os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
     with open(os.path.join(OUT, "assets", f"search-{lang}.json"), "w", encoding="utf-8") as f:

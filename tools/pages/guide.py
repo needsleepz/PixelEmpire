@@ -27,15 +27,15 @@ def _sections(lang, bonus):
     return [
         {"id": "town", "ico": "world-map", "art": "art-lanterns",
          "t": "เมือง Eldoria" if th else "Eldoria, the starting town",
-         "items": ([("ประตู 4 ทิศ", "ทิศตะวันตก → Whisperwood, ตะวันออก → Dunes of Khar, ใต้ → Fallen Outskirts, เหนือ → Mirewood Bog"),
+         "items": ([("ประตู 4 ทิศ", "ทิศตะวันตก → ชายป่ากระซิบ, ตะวันออก → ทะเลทรายคาร์, ใต้ → ชานเมืองล่มสลาย, เหนือ → หนองมิเรวูด"),
                     ("โหมด AFK", "คุยกับทหารยาม (Guard) ที่ป้อมทางเหนือของร้านค้าทั่วไปเพื่อเข้าโหมด AFK"),
-                    ("น้ำพุกลางเมือง", "เป็นของตกแต่ง กดหรือเดินชนไม่มีผล ไม่ได้วาร์ปไปไหน"),
+                    ("น้ำพุกลางเมือง", "หลังกลับเมืองด้วยเสาวาร์ป (Waystone) ของแมพไหน น้ำพุจะขึ้น \"Warp back (E)\" แล้วส่งคุณกลับไปที่เสาเดิม ถ้ายังไม่เคยวาร์ปจากเสา น้ำพุจะไม่มีปุ่มให้กด"),
                     ("Guild Hall", "มี Job Master ของ Warrior, Ranger, Mage และ Acolyte สำหรับเปลี่ยนอาชีพ"),
                     ("กระดานค่าหัว", "Bounty board ในเมืองให้เควสต์ล่ามอนสเตอร์"),
                     ("ลีดเดอร์บอร์ด", "แสดงผู้เล่นอันดับต้น ๆ ซึ่งเลเวลอยู่ราว 1,600–2,000+")] if th else
                    [("Four gates", "West → Whisperwood, East → Dunes of Khar, South → Fallen Outskirts, North → Mirewood Bog."),
                     ("AFK mode", "Talk to the Guard at the fort north of the General Store."),
-                    ("Central fountain", "Decorative only: walking into it or clicking it does nothing (no teleport)."),
+                    ("Central fountain", "After you return to town from a map's waystone, the fountain shows \"Warp back (E)\" and sends you back to that same waystone. Before any waystone return it has no prompt."),
                     ("Guild Hall", "Home of the Warrior, Ranger, Mage and Acolyte Job Masters (class change)."),
                     ("Bounty board", "Picks up monster-hunting quests."),
                     ("Leaderboard", "Shows the top players, currently around Lv 1,600–2,000+.")]),
@@ -45,10 +45,12 @@ def _sections(lang, bonus):
          "t": "การล่า (Hunt) & การ์ดรูน" if th else "Hunts & rune cards",
          "items": ([("เริ่มล่า", "ทันทีที่ออกจากเมืองจะเริ่ม Hunt ใหม่"),
                     ("Hunt Lv", "Hunt Lv เพิ่มขึ้นเมื่อฆ่ามอนสเตอร์ ทุกครั้งที่ขึ้นเลเวลจะให้เลือกการ์ดรูน 1 จาก 3 ใบ"),
-                    ("Threat", "ยิ่งอยู่ในแมพนาน ระดับ Threat ยิ่งสูงขึ้น มอนจะอันตรายขึ้น")] if th else
+                    ("Threat", "ยิ่งฆ่ามอนในแมพ ระดับ Threat ของแมพยิ่งสูงขึ้น (\"Threat rose to 2/3! Stronger monsters appear\") แสดงใต้ชื่อแมพ"),
+                    ("เลือกการ์ดอัตโนมัติ", "มีปุ่ม \"Auto pick: OFF/ON\" เหนือแถวการ์ด ถ้าเปิด เกมจะเลือกการ์ดที่ดีที่สุดให้ ถ้าปิดแล้วไม่เลือก การ์ดจะถูกเลือกเองหลังผ่านไปไม่กี่วินาที")] if th else
                    [("Starting a hunt", "Leaving town starts a new Hunt."),
                     ("Hunt Lv", "Hunt Lv rises as you kill. Each Hunt level offers 3 rune cards to pick one from."),
-                    ("Threat", "Threat level rises the longer you stay out, so monsters get more dangerous.")]),
+                    ("Threat", "Killing in a zone raises its Threat level (\"Threat rose to 2/3! Stronger monsters appear\"), shown under the zone name."),
+                    ("Auto pick", "An \"Auto pick: OFF/ON\" toggle sits above the cards. ON takes the best card of every offer for you; with it OFF, an unpicked offer still auto-picks after a few seconds.")]),
          "tips": ("เลือกรูนที่เสริมอาวุธหรือสกิลหลักของคุณก่อน" if th else
                   "Pick runes that boost your main weapon or skill first."),
          "links": [("การ์ดล่า" if th else "Hunt cards", "../hunt-cards/")]},
@@ -57,10 +59,12 @@ def _sections(lang, bonus):
          "t": "ของที่ยังไม่ปลอดภัย (Unsecured)" if th else "Unsecured loot",
          "items": ([("Unsecured", "เงินและไอเทมที่เก็บระหว่าง Hunt ยังเป็น \"Unsecured\" จนกว่าจะกลับเมือง"),
                     ("HUD", "หน้าจอแสดง \"Unsecured: X gold, Y items\""),
-                    ("ความเสี่ยง", "ถ้าตายระหว่างล่า ของที่ยังไม่ปลอดภัยอาจหายได้")] if th else
+                    ("ความเสี่ยง", "ถ้าตายจะขึ้น \"Lost N unsecured gold\" คือเสียเงินที่เก็บมาตั้งแต่กลับเมืองครั้งล่าสุด แล้วเกิดใหม่ที่เสาวาร์ป"),
+                    ("ทำให้ปลอดภัย", "กลับเมืองด้วยเสาวาร์ป (กด E \"กลับเมืองไหม?\" → \"ไป (E)\") หรือม้วนวาร์ป ของทั้งหมดจะปลอดภัยทันที")] if th else
                    [("Unsecured", "Gold and items picked up during a hunt stay \"Unsecured\" until you return to town."),
                     ("HUD", "The HUD shows \"Unsecured: X gold, Y items\"."),
-                    ("Risk", "Dying out in the field risks losing unsecured loot.")]),
+                    ("Risk", "Dying shows \"Lost N unsecured gold\": the gold picked up since your last town visit is gone, and you respawn at your waystone."),
+                    ("Securing it", "Returning to town from a waystone (E, \"Return to town?\" → Go) or with a scroll secures everything at once.")]),
          "tips": ("เมื่อ Threat สูงหรือกระเป๋าใกล้เต็ม ให้กลับเมืองเพื่อเก็บของให้ปลอดภัย แล้วขายของที่ไม่ใช้" if th else
                   "When Threat is high or your bag is nearly full, head back to town to secure the haul, then sell what you don't need.")},
 
@@ -78,20 +82,48 @@ def _sections(lang, bonus):
          "t": "เสาวาร์ป จุดเกิด & การตาย" if th else "Warp pillars, respawn & death",
          "items": ([("เสาวาร์ป", "เสาวาร์ปของแต่ละแมพจะกลายเป็นจุดเกิดใหม่ของคุณเมื่อเปิดใช้"),
                     ("ตาย", "ขึ้นข้อความ \"You died… returning to town\" แล้วเกิดใหม่ที่เสาวาร์ปล่าสุดหรือในเมือง"),
-                    ("ของที่เสี่ยง", "ของ Unsecured ที่ยังไม่ได้เก็บให้ปลอดภัยมีความเสี่ยงจะหายเมื่อตาย")] if th else
+                    ("ของที่เสี่ยง", "ของ Unsecured ที่ยังไม่ได้เก็บให้ปลอดภัยมีความเสี่ยงจะหายเมื่อตาย"),
+                    ("กลับเมืองฟรี", "กด E ข้างเสาวาร์ป: \"กลับเมืองไหม?\" → \"ไป (E)\" / \"อยู่ต่อ\" กลับเมืองฟรีพร้อมทำให้ของปลอดภัย แล้วใช้น้ำพุกลางเมือง \"Warp back (E)\" กลับมาที่เสาเดิม"),
+                    ("หนีบอส", "ถ้าบอสไล่ตามมาถึงเสา ให้กด E ที่เสาสองครั้งทันทีเพื่อกลับเมือง")] if th else
                    [("Warp pillar", "Each map's warp pillar becomes your respawn point once activated."),
                     ("Death", "\"You died… returning to town\": you respawn at your last warp pillar or in town."),
-                    ("Loot at risk", "Unsecured loot that you have not secured yet is at risk when you die.")]),
+                    ("Loot at risk", "Unsecured loot that you have not secured yet is at risk when you die."),
+                    ("Free town trip", "Press E at the pillar: \"Return to town?\" → Go (E) / Stay. It is free and secures your loot; the town fountain's \"Warp back (E)\" then takes you back to the same pillar."),
+                    ("Escaping bosses", "If a boss follows you to the pillar, press E twice straight away to get to town.")]),
          "tips": ("เปิดเสาวาร์ปทุกครั้งที่เข้าแมพใหม่" if th else "Activate the warp pillar every time you reach a new map.")},
 
         {"id": "warp-scroll", "ico": "inventory",
          "t": "ม้วนวาร์ปกลับเมือง vs เดินกลับ" if th else "Town Warp Scroll vs walking back",
          "items": ([("ม้วนกระดาษวาร์ปกลับเมือง", "150 gold ที่ร้านค้าทั่วไป วาร์ปกลับเมืองทันทีและทำให้ของที่เก็บมาปลอดภัย (Secured)"),
+                    ("ถูกยกเลิก", "ม้วนวาร์ป (ปุ่ม X) จะไม่ทำงานถ้ากำลังโดนมอนตีหรือหน้าต่างเลือกการ์ดรูนเปิดอยู่ ให้เดินไปที่เสาวาร์ปแทน"),
+                    ("จุดลง", "ม้วนวาร์ปพาไปลานกลางเมือง Eldoria ส่วนการกลับเมืองด้วยเสาของ ชานเมืองล่มสลาย จะไปโผล่ที่ประตูใต้ของ Eldoria"),
                     ("เดินกลับ", "ฟรี แต่ใช้เวลาและยังเสี่ยงตายระหว่างทาง ของจะปลอดภัยเมื่อถึงเมืองเท่านั้น")] if th else
                    [("Town Warp Scroll", "150 gold at the General Store: warps you to town at once and secures the loot you picked up."),
+                    ("Cancelled", "The scroll (X) does not start while monsters are hitting you or a rune card choice is open; walk to a waystone instead."),
+                    ("Where you land", "The scroll lands in Eldoria's central plaza; the Fallen Outskirts waystone's \"Return to town\" drops you at Eldoria's south gate."),
                     ("Walking back", "Free, but slow, and you can still die on the way; loot is only secured once you reach town.")]),
          "tips": ("เมื่ออยู่ลึกในแมพหรือ Threat สูง ม้วน 150 gold คุ้มกว่าเสี่ยงเสียของ" if th else
                   "Deep in a map or at high Threat, a 150-gold scroll is cheaper than losing the haul.")},
+
+        {"id": "fallen-outskirts", "ico": "world-map",
+         "t": "ชานเมืองล่มสลาย ประตู เส้นทาง & บอส" if th else "Fallen Outskirts: gates, routes & bosses",
+         "items": ([("ทางเข้า", "ออกประตูใต้ของ Eldoria เดินตามถนนหลักลงใต้ (มอน Lv 28–36)"),
+                    ("ประตู 3 ทาง", "เหนือ → ประตูใต้ของ Eldoria, ตะวันตก → ซากเมืองเถ้าธุลี (Lv 36–44), ตะวันออก → ปล่องภูเขาไฟเอมเบอร์ฟอลล์ (Lv 31–40)"),
+                    ("เสาวาร์ป", "อยู่กลางแมพ เดินไปทางตะวันออกเฉียงใต้จากทางเข้าด้านเหนือนิดเดียว ประตูตะวันตกอยู่ระดับเดียวกับเสา เดินตามถนนไปทางตะวันตก"),
+                    ("บอส", "ราชาหุ่นไล่กา ที่ ฟาร์มเก่า (ตะวันตกเฉียงเหนือ), คนขายเนื้อแห่งแฮร์โรว์ ที่ โรงสีพัง (ตะวันตกเฉียงใต้), กริมกอร์ด ฟักทองแห่งฤดูเก็บเกี่ยว แถว ฟาร์มเก่า บอสเดินไกลจนถึงเสากลางและทางเข้าจากเมือง"),
+                    ("มินิบอส", "ฮูกเทพรัตติกาล เป็นมินิบอส Warrior Lv 52 ที่อัปเกรดของแล้วกับ Mage อีกคนฆ่าได้"),
+                    ("ประกาศบอส", "\"A boss is coming\" ก่อนเกิด → \"A boss is in this map\" → \"BOSS DEFEATED / MINI-BOSS DEFEATED\" เครดิตเป็นของคนที่ตีปิด"),
+                    ("ทางเข้าซากเมืองเถ้าธุลี", "บอส เว็กซิส ปีศาจถ่านเพลิง Lv 46 เฝ้าอยู่ข้างประตูจากฝั่งชานเมืองล่มสลาย")] if th else
+                   [("Getting there", "Leave Eldoria by the south gate and follow the main road south (Lv 28–36 monsters)."),
+                    ("Three gates", "North → Eldoria's south gate, west → Ashen Ruins (Lv 36–44), east → Emberfall Caldera (Lv 31–40)."),
+                    ("Waystone", "In the middle of the map, a short walk south-east of the north entrance. The west gate is level with it: follow the road west."),
+                    ("Bosses", "The Scarecrow King at Old Farmstead (NW), Butcher of Harrow at Broken Mill (SW), Grimgourd the Harvest Horror around Old Farmstead. They roam as far as the central waystone and the town entrance."),
+                    ("Mini-boss", "Nocturne Owl is a mini-boss; a Lv 52 Warrior with upgraded gear plus a Mage can kill it."),
+                    ("Boss banners", "\"A boss is coming\" before a spawn → \"A boss is in this map\" → \"BOSS DEFEATED / MINI-BOSS DEFEATED\". Credit goes to whoever lands the killing blow."),
+                    ("Ashen Ruins entrance", "Vexis the Cinder Fiend, Lv 46, camps right by the gate from Fallen Outskirts.")]),
+         "tips": ("ที่ Lv 41–42 ปาร์ตี้ 2 คนได้ ~600–2,300 EXP ต่อกลุ่ม แต่ที่ Lv 45+ ควรย้ายไปซากเมืองเถ้าธุลี ตัวละครที่ยืนเฉย ๆ ในแมพนี้ตายภายในราวหนึ่งนาที" if th else
+                  "At Lv 41–42 a duo gets ~600–2,300 EXP per pack; from Lv 45 move on to Ashen Ruins. An idle character here dies within about a minute."),
+         "links": [("แผนที่" if th else "Maps", "../maps/"), ("บอส" if th else "Bestiary", "../bestiary/")]},
 
         {"id": "afk", "ico": "achievements",
          "t": "โหมด AFK" if th else "AFK mode",

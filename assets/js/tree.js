@@ -13,16 +13,19 @@
   const enText = new Map();
   if (LANG !== 'en') getJson(treeUrl).then((en) => { for (const n of en.nodes) enText.set(n.id, [n.name, ...(n.stats || []), ...(n.desc || [])].join(' ').toLowerCase()); }).catch(() => {});
   const loadImg = (src) => new Promise((ok) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
-  const [atlas, core] = await Promise.all([loadImg(`${ROOT}assets/tree/atlas.webp`), loadImg(`${ROOT}assets/tree/core.webp`)]);
+  const LAY = data.layout || { ring: 7.5, dots: [], labels: [] };
+  const [atlas, ...labelImg] = await Promise.all([loadImg(`${ROOT}assets/tree/atlas.webp`), ...LAY.labels.map((l) => (l[4] ? loadImg(`${ROOT}assets/tree/${l[4]}.png`) : null))]);
 
   const nodes = data.nodes.map((n) => ({ ...n, adj: [] }));
   const byId = new Map(nodes.map((n) => [n.id, n]));
   const origin = nodes.find((n) => n.kind === 'origin');
   const edges = data.edges.map(([a, b]) => [byId.get(a), byId.get(b)]).filter(([a, b]) => a && b);
-  for (const g of nodes.filter((n) => n.kind === 'gate' && Math.hypot(n.x, n.y) < 3)) if (!edges.some(([a, b]) => (a === origin && b === g) || (b === origin && a === g))) edges.push([origin, g]);
   for (const [a, b] of edges) { a.adj.push(b); b.adj.push(a); }
   const KCOL = { small: '#d8d2ea', notable: '#f4c04e', keystone: '#ff9a3c', master: '#ffffff', socket: '#c79bff', gate: '#ff8a80', origin: '#ffffff' };
   const KNAME = { small: 'Passive', notable: 'Notable', keystone: 'Keystone', master: 'Master', socket: 'Rune socket', gate: 'Attribute gate', origin: 'Origin' };
+  // link colours sampled from the game: locked grey, can-allocate tan, allocated gold
+  const LINK = { off: '#2e283a', can: '#786446', on: '#ffce5a' };
+  const B = (() => { let a = 1e9, b = 1e9, c = -1e9, d = -1e9; for (const n of [...nodes, ...LAY.labels.map((l) => ({ x: l[1], y: l[2] }))]) { a = Math.min(a, n.x); b = Math.min(b, n.y); c = Math.max(c, n.x); d = Math.max(d, n.y); } return { x0: a - 1.5, y0: b - 3.5, x1: c + 1.5, y1: d + 1.5 }; })();
 
   const stage = app.querySelector('.tree-stage'); const cv = stage.querySelector('canvas'); const ctx = cv.getContext('2d');
   const mini = app.querySelector('.minimap canvas'); const mctx = mini.getContext('2d');
@@ -36,7 +39,7 @@
 
   // stars backdrop (deterministic)
   const stars = []; let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-  for (let i = 0; i < 900; i++) stars.push([rnd() * 44 - 22, rnd() * 44 - 22, rnd() * 1.4 + 0.3, rnd()]);
+  for (let i = 0; i < 700; i++) { const a = rnd() * 6.2832, r = Math.sqrt(rnd()) * (LAY.ring - 0.15); stars.push([Math.cos(a) * r, Math.sin(a) * r, rnd() * 1.3 + 0.4, rnd()]); }
 
   const q = new URLSearchParams(location.search);
   if (q.get('b')) { for (const s of q.get('b').split('.')) { const id = parseInt(s, 36); if (byId.has(id)) alloc.add(id); } if (!connected(alloc)) alloc = new Set([origin.id]); }
@@ -53,36 +56,56 @@
   function commit(next) { undo.push([...alloc]); redo.length = 0; alloc = next; changed(); }
 
   function resize() { dpr = devicePixelRatio || 1; const r = stage.getBoundingClientRect(); cv.width = r.width * dpr; cv.height = r.height * dpr; draw(); }
-  function fit() { const r = stage.getBoundingClientRect(); view = { x: -1, y: -1, s: Math.min(r.width, r.height) / 36 }; draw(); }
+  function fit() { const r = stage.getBoundingClientRect(); view = { x: (B.x0 + B.x1) / 2, y: (B.y0 + B.y1) / 2, s: Math.min(r.width / (B.x1 - B.x0), r.height / (B.y1 - B.y0)) }; draw(); }
   const W2S = (x, y) => [(x - view.x) * view.s * dpr + cv.width / 2, (y - view.y) * view.s * dpr + cv.height / 2];
   const S2W = (sx, sy) => [(sx * dpr - cv.width / 2) / (view.s * dpr) + view.x, (sy * dpr - cv.height / 2) / (view.s * dpr) + view.y];
 
   function draw() {
     const W = cv.width, H = cv.height, s = view.s * dpr, now = performance.now();
-    ctx.fillStyle = '#0d0a1a'; ctx.fillRect(0, 0, W, H);
-    const [ox, oy] = W2S(0, 0);
-    const g = ctx.createRadialGradient(ox, oy, 2 * s, ox, oy, 22 * s); g.addColorStop(0, '#2e2152'); g.addColorStop(0.55, '#1a1331'); g.addColorStop(1, '#0d0a1a');
-    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-    for (const [x, y, r, a] of stars) { const [sx, sy] = W2S(x, y); if (sx < -5 || sy < -5 || sx > W + 5 || sy > H + 5) continue; ctx.globalAlpha = 0.25 + 0.5 * a; ctx.fillStyle = '#d9ccff'; ctx.fillRect(sx, sy, r * dpr, r * dpr); }
+    // sky: the game's vertical purple gradient
+    const sky = ctx.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, '#3b3260'); sky.addColorStop(1, '#1c1630');
+    ctx.fillStyle = sky; ctx.fillRect(0, 0, W, H);
+    const [ox, oy] = W2S(0, 0); const R = LAY.ring * s;
+    // core disc: night sky with the four attribute nebulae (DEX green, INT blue, STR red, FAI amber)
+    ctx.save(); ctx.beginPath(); ctx.arc(ox, oy, R, 0, 7); ctx.clip();
+    const core = ctx.createRadialGradient(ox, oy, 0, ox, oy, R); core.addColorStop(0, '#2a2350'); core.addColorStop(0.8, '#221c42'); core.addColorStop(1, '#171230');
+    ctx.fillStyle = core; ctx.fillRect(ox - R, oy - R, 2 * R, 2 * R);
+    for (const [ax, ay, c] of [[-1, -1, '76,140,110'], [1, -1, '70,90,170'], [-1, 1, '150,50,70'], [1, 1, '160,120,60']]) {
+      const cx = ox + ax * R * 0.36, cy = oy + ay * R * 0.36; const neb = ctx.createRadialGradient(cx, cy, 0, cx, cy, R * 0.55);
+      neb.addColorStop(0, `rgba(${c},0.42)`); neb.addColorStop(1, `rgba(${c},0)`); ctx.fillStyle = neb; ctx.fillRect(ox - R, oy - R, 2 * R, 2 * R);
+    }
+    for (const [x, y, r, a] of stars) { const [sx, sy] = W2S(x, y); if (sx < -5 || sy < -5 || sx > W + 5 || sy > H + 5) continue; ctx.globalAlpha = 0.3 + 0.55 * a; ctx.fillStyle = '#e4dcff'; const z = Math.max(1, r * dpr * Math.min(1.6, view.s / 30)); ctx.fillRect(sx, sy, z, z); }
     ctx.globalAlpha = 1;
-    // region labels
-    ctx.font = `700 ${Math.max(13, s * 0.85)}px 'Pixelify Sans', sans-serif`; ctx.textAlign = 'center';
-    for (const [t, x, y, c] of [['DEX', -12, -13.5, '#6fe39a'], ['INT', 12, -13.5, '#86adff'], ['STR', -12, 14, '#ff7b7b'], ['FAI', 12, 14, '#f6d860']]) { const [lx, ly] = W2S(x, y); ctx.fillStyle = '#000'; ctx.fillText(t, lx + 2 * dpr, ly + 2 * dpr); ctx.fillStyle = c; ctx.fillText(t, lx, ly); }
-    // captured inner circle
-    if (core) { ctx.imageSmoothingEnabled = view.s < 40; const R = 7.62 * s; ctx.drawImage(core, ox - R, oy - R, 2 * R, 2 * R); }
-    ctx.strokeStyle = '#000'; ctx.lineWidth = 0.22 * s; ctx.beginPath(); ctx.arc(ox, oy, 7.62 * s, 0, 7); ctx.stroke();
-    ctx.strokeStyle = '#c99a45'; ctx.lineWidth = 0.1 * s; ctx.beginPath(); ctx.arc(ox, oy, 7.62 * s, 0, 7); ctx.stroke();
-    // links
+    // dotted rings: concentric, evenly spaced dots like the game's
+    ctx.fillStyle = 'rgba(150,130,230,0.5)';
+    const dotR = Math.max(0.8 * dpr, 0.03 * s);
+    for (const rr of LAY.dots) { const rp = rr * s; const n = Math.round(2 * Math.PI * rr / 0.13); for (let i = 0; i < n; i++) { const t = (i / n) * 2 * Math.PI; ctx.fillRect(ox + Math.cos(t) * rp - dotR, oy + Math.sin(t) * rp - dotR, 2 * dotR, 2 * dotR); } }
+    const vig = ctx.createRadialGradient(ox, oy, R * 0.85, ox, oy, R); vig.addColorStop(0, 'rgba(10,8,24,0)'); vig.addColorStop(1, 'rgba(10,8,24,0.55)'); ctx.fillStyle = vig; ctx.fillRect(ox - R, oy - R, 2 * R, 2 * R);
+    ctx.restore();
+    // gold rim
+    ctx.strokeStyle = '#120e22'; ctx.lineWidth = Math.max(2 * dpr, 0.2 * s); ctx.beginPath(); ctx.arc(ox, oy, R, 0, 7); ctx.stroke();
+    ctx.strokeStyle = '#d6ac63'; ctx.lineWidth = Math.max(1.5 * dpr, 0.1 * s); ctx.beginPath(); ctx.arc(ox, oy, R, 0, 7); ctx.stroke();
+    // attribute labels (icons cut from the captures for DEX / INT)
+    ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+    LAY.labels.forEach(([t, x, y, c], i) => {
+      const [lx, ly] = W2S(x, y); const img = labelImg[i]; const k = s / 28.5;
+      if (img) { ctx.imageSmoothingEnabled = false; ctx.drawImage(img, lx - img.width * k / 2, ly - img.height * k / 2, img.width * k, img.height * k); }
+      ctx.font = `700 ${Math.max(12 * dpr, 0.62 * s)}px 'Pixelify Sans', sans-serif`; const ty = ly + (img ? img.height * k / 2 + 0.75 * s : 0);
+      ctx.fillStyle = '#120e22'; ctx.fillText(t, lx + 2 * dpr, ty + 2 * dpr); ctx.fillStyle = c; ctx.fillText(t, lx, ty);
+    });
+    // links: straight node-to-node strokes in the game's colours (locked, then can-allocate, then allocated on top)
     const pv = new Set(preview.map((n) => n.id));
-    for (const [a, b] of edges) {
-      const on = alloc.has(a.id) && alloc.has(b.id); const pre = (pv.has(a.id) || alloc.has(a.id)) && (pv.has(b.id) || alloc.has(b.id)) && (pv.has(a.id) || pv.has(b.id));
-      if (!on && !pre && Math.hypot(a.x, a.y) < 7.75 && Math.hypot(b.x, b.y) < 7.75) continue; // the captured core already shows these
+    ctx.lineCap = 'round';
+    for (const pass of [0, 1, 2]) for (const [a, b] of edges) {
+      const on = alloc.has(a.id) && alloc.has(b.id);
+      const pre = !on && (pv.has(a.id) || alloc.has(a.id)) && (pv.has(b.id) || alloc.has(b.id)) && (pv.has(a.id) || pv.has(b.id));
+      const can = !on && !pre && (alloc.has(a.id) || alloc.has(b.id));
+      if ((on ? 2 : pre || can ? 1 : 0) !== pass) continue;
       const [x1, y1] = W2S(a.x, a.y), [x2, y2] = W2S(b.x, b.y);
-      ctx.lineCap = 'round';
-      ctx.strokeStyle = '#05030b'; ctx.lineWidth = 0.17 * s; ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
-      if (on) { ctx.shadowColor = '#f4c04e'; ctx.shadowBlur = 10 * dpr; }
-      ctx.strokeStyle = on ? '#f4c04e' : pre ? '#fff3c4' : '#5e5580'; ctx.lineWidth = (on ? 0.1 : 0.07) * s;
-      if (pre && !on) ctx.setLineDash([0.18 * s, 0.12 * s]);
+      if (Math.max(x1, x2) < -20 || Math.max(y1, y2) < -20 || Math.min(x1, x2) > W + 20 || Math.min(y1, y2) > H + 20) continue;
+      if (on) { ctx.shadowColor = '#ffce5a'; ctx.shadowBlur = 8 * dpr; }
+      ctx.strokeStyle = on ? LINK.on : pre ? '#fff3c4' : can ? LINK.can : LINK.off; ctx.lineWidth = Math.max(2 * dpr, (on ? 0.16 : 0.13) * s);
+      if (pre) ctx.setLineDash([0.22 * s, 0.12 * s]); else if (a.approx || b.approx) ctx.setLineDash([0.2 * s, 0.14 * s]);
       ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.setLineDash([]); ctx.shadowBlur = 0;
     }
     // nodes
@@ -94,7 +117,7 @@
       if (x < -60 || y < -60 || x > W + 60 || y > H + 60) continue;
       const on = alloc.has(n.id); const reach = !on && n.adj.some((k) => alloc.has(k.id));
       if (on) { ctx.shadowColor = '#f4c04e'; ctx.shadowBlur = 16 * dpr; }
-      if (atlas && m) { const c = atlasMeta.cell; ctx.globalAlpha = on || reach || pv.has(n.id) ? 1 : 0.78; ctx.drawImage(atlas, m[0], m[1], c, c, x - c / 2 * s / atlasMeta.scale, y - c / 2 * s / atlasMeta.scale, c * s / atlasMeta.scale, c * s / atlasMeta.scale); ctx.globalAlpha = 1; }
+      if (atlas && m) { const c = atlasMeta.cell; ctx.globalAlpha = (on || reach || pv.has(n.id) ? 1 : 0.9) * (n.approx ? 0.6 : 1); ctx.drawImage(atlas, m[0], m[1], c, c, x - c / 2 * s / atlasMeta.scale, y - c / 2 * s / atlasMeta.scale, c * s / atlasMeta.scale, c * s / atlasMeta.scale); ctx.globalAlpha = 1; }
       ctx.shadowBlur = 0;
       const ring = (col, w, extra = 0) => { ctx.strokeStyle = col; ctx.lineWidth = w; ctx.beginPath(); ctx.arc(x, y, rad + extra, 0, 7); ctx.stroke(); };
       if (on) ring('#f4c04e', 0.07 * s + 1.5 * dpr);
@@ -106,12 +129,14 @@
     }
     drawMini();
   }
+  const MK = () => Math.min(mini.width / (B.x1 - B.x0), mini.height / (B.y1 - B.y0));
+  const M = (x, y) => [mini.width / 2 + (x - (B.x0 + B.x1) / 2) * MK(), mini.height / 2 + (y - (B.y0 + B.y1) / 2) * MK()];
   function drawMini() {
     if (!mini.offsetParent) return;
-    const w = mini.width, h = mini.height, k = w / 38; mctx.fillStyle = '#0d0a1a'; mctx.fillRect(0, 0, w, h);
-    for (const n of nodes) { mctx.fillStyle = alloc.has(n.id) ? '#f4c04e' : n.kind === 'small' ? '#6b6390' : KCOL[n.kind]; mctx.fillRect(w / 2 + (n.x + 1) * k - 1, h / 2 + (n.y + 1) * k - 1, 2, 2); }
-    const r = stage.getBoundingClientRect(); const vw = r.width / view.s, vh = r.height / view.s;
-    mctx.strokeStyle = '#fff3c4'; mctx.lineWidth = 1.5; mctx.strokeRect(w / 2 + (view.x + 1 - vw / 2) * k, h / 2 + (view.y + 1 - vh / 2) * k, vw * k, vh * k);
+    const w = mini.width, h = mini.height; mctx.fillStyle = '#1c1630'; mctx.fillRect(0, 0, w, h);
+    for (const n of nodes) { mctx.fillStyle = alloc.has(n.id) ? '#f4c04e' : n.kind === 'small' ? '#6b6390' : KCOL[n.kind]; const [mx, my] = M(n.x, n.y); mctx.fillRect(mx - 1, my - 1, 2, 2); }
+    const r = stage.getBoundingClientRect(); const vw = r.width / view.s, vh = r.height / view.s; const [ax, ay] = M(view.x - vw / 2, view.y - vh / 2);
+    mctx.strokeStyle = '#fff3c4'; mctx.lineWidth = 1.5; mctx.strokeRect(ax, ay, vw * MK(), vh * MK());
   }
   (function loop() { if (alloc.size > 1 || matches.length || preview.length) draw(); setTimeout(() => requestAnimationFrame(loop), 60); })();
 
@@ -125,7 +150,9 @@
     const p = pathTo(n);
     const hint = alloc.has(n.id) ? (n === origin ? '' : (document.documentElement.lang === 'th' ? 'คลิกเพื่อถอดโหนดนี้ (และโหนดที่ต่อจากมัน)' : 'Click to remove (and anything that depends on it)'))
       : p.length ? (document.documentElement.lang === 'th' ? `คลิกเพื่อลง ${p.length} แต้มตามเส้นทาง` : `Click to allocate ${p.length} point${p.length > 1 ? 's' : ''} along this path`) : '';
-    PE.showTip({ n: n.name, k: KNAME[n.kind], c: KCOL[n.kind], s: n.stats, d: (n.desc || []).filter((d) => !/^Must connect/i.test(d)), h: hint }, ev.clientX, ev.clientY);
+    const th = document.documentElement.lang === 'th';
+    const note = n.approx ? [th ? 'ตำแหน่งจากภาพเก่า (ส่วนนี้ยังไม่ได้ถ่ายใหม่)' : 'Position from an older capture (this part is not re-captured yet)'] : [];
+    PE.showTip({ n: n.name, k: KNAME[n.kind], c: KCOL[n.kind], s: n.stats, d: [...(n.desc || []).filter((d) => !/^Must connect/i.test(d)), ...note], h: hint }, ev.clientX, ev.clientY);
   }
   function act(n) {
     if (!n || n === origin) return;
@@ -162,7 +189,7 @@
   cv.addEventListener('pointerleave', () => { if (!coarse) { hover = null; preview = []; PE.showTip(null); draw(); } });
   cv.addEventListener('wheel', (e) => { e.preventDefault(); zoomAt(e.offsetX, e.offsetY, e.deltaY < 0 ? 1.18 : 1 / 1.18); }, { passive: false });
   function zoomAt(cx, cy, f) { const [wx, wy] = S2W(cx, cy); view.s = clamp(view.s * f, 8, 160); const [nx, ny] = S2W(cx, cy); view.x += wx - nx; view.y += wy - ny; draw(); }
-  mini.addEventListener('click', (e) => { const k = mini.width / 38; view.x = (e.offsetX * mini.width / mini.clientWidth - mini.width / 2) / k - 1; view.y = (e.offsetY * mini.height / mini.clientHeight - mini.height / 2) / k - 1; draw(); });
+  mini.addEventListener('click', (e) => { const k = MK(); view.x = (e.offsetX * mini.width / mini.clientWidth - mini.width / 2) / k + (B.x0 + B.x1) / 2; view.y = (e.offsetY * mini.height / mini.clientHeight - mini.height / 2) / k + (B.y0 + B.y1) / 2; draw(); });
 
   // toolbar
   app.addEventListener('click', async (e) => {
