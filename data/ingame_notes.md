@@ -223,3 +223,30 @@ Rune cards:
 Character panel:
 - "Equip best" (TH "ใส่ของดีสุด") puts on the strongest gear in the bag for your class. It weighs weapon power, your main stat and every rolled stat; what comes off goes back into the bag.
 - Shop "Sell all Common & Magic" sells junk gear in one click.
+
+## Facts confirmed 2026-11-30 (playing session, for the site update)
+
+- **Winter update** (2026-11-29 ~23:37): every map turned snowy and the town got Christmas decorations (lights, gift boxes at the fountain). All players were sent back to town, losing only their unsecured field gold, and boss timers and threat reset. No Thai label for the event was seen in-game.
+- **Unsecured field gold**: gold and items picked up in the field are counted as "Unsecured: X gold, Y items" under the Hunt bar (TH client: "ยังไม่ปลอดภัย").
+  - About once an hour, roughly 23k-30k (~3% of carried gold) disappeared from both characters with no death and no shop visit. Seen at Lv59-68, repeatedly.
+  - Dying loses the unsecured gold.
+  - Reaching town banks it: after a town trip the unsecured amount was added to gold.
+  - Advice: return to town (waystone E twice, or Town Portal scroll) every ~45 minutes.
+  - The fountain "Warp back" only works if you came home by waystone; a Town Portal scroll gives no free ride back.
+  - Not tested: whether the pillar or waystone alone secures gold.
+- **Morwen the Banshee Queen** (Lv54 boss): Varn Necropolis (Lv44-52). TH: มอร์เวน ราชินีแบนชี.
+  - Spawn warning location: Silent Crypts. TH: สุสานเงียบ.
+  - Roams to the Bone Garden, the Ashen Ruins entrance and the central waystone, where she killed both characters.
+- **Kragg the Magma Behemoth** (Lv42 boss): Emberfall Caldera (Lv31-40, east gate of Fallen Outskirts), near its entrance and waystone.
+  - Thai name not captured.
+- **Ashen Ruins boss**: the world-map tooltip spells it **Eclipsar Judge**, so use that spelling. "Eclipse Judge" was a typo.
+- **Abyssal Rift** (TH รอยแยกห้วงลึก, Lv52-62): reached through the purple crystal gate on the north edge of Varn Necropolis.
+  - Mobs: Abyssal Jelly, Void Elemental, Abyssal Mindreaver.
+  - Boss: The Oblivion Colossus (TH ยักษ์เหล็กแห่งการลืมเลือน), spawns at Maw of the Rift (TH ปากรอยแยก).
+- **New zones on the world map**:
+  - Coralhollow Reef, Lv94-102, east of Emberfall. Sub-areas: Drowned Shrine, Shipwreck Cove, Kelp Forest.
+  - Starfall Isles, Lv88-96. Sub-areas: Observatory Ruins, Constellation Circle, Moonpetal Meadow, Comet's Scar. Bosses: Astraea the Fallen Star, The Grand Orrery, Parallax Cartographer. Specials: Starborn Qilin, Astral Peacock.
+- **Class advancement** at the Trial Keeper (Eldoria, north of the Job Masters):
+  - Warrior → Paladin / Berserker / Warlord. The other base classes have three options each: Ranger → Marksman / Beastmaster / Shadowstalker; Mage → Elementalist / Chronomancer / Spellblade; Acolyte → Saint / Necromancer / Warlock.
+  - Requirements: Lv35, the Trial of Ascension quest (defeat 150 Lv28+ monsters), an Ascension Sigil (dropped by bosses and mini-bosses of Lv25+), and 40+ in the main stat.
+- **Race reroll** (J): costs 50 diamonds per roll. An Epic or better race is guaranteed within 40 rolls.
