@@ -29,7 +29,7 @@
   {"name": "Healing", "base": "+0%", "note": ""},
   {"name": "Fire / Ice / Lightning / Holy / Shadow / Nature Res.", "base": "0%", "note": "0.2% per FAI to all resistances."},
   {"name": "Main stat bonus", "base": "class main stat", "note": "Each point in your class's main stat (Warrior STR, Ranger DEX, Mage INT, Acolyte FAI) also gives +0.5 power and +1% weapon damage (in-game tooltip)."},
-  {"name": "Class change", "base": "-", "note": "Changing class resets your attribute points so you can spend them again. Stat Reset Scroll (5,500 gold) also refunds them."}
+  {"name": "Class change", "base": "-", "note": "Changing class resets your attribute points so you can spend them again. Stat Reset Scroll (5,500 gold early on; the price rises with level) also refunds them."}
  ],
  "formulas": {
   "Armor (base)": "0.5*a.STR + 0.3*a.VIT",

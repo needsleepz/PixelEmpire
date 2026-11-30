@@ -491,7 +491,8 @@
    }
   ],
   "tooltip_captured": true,
-  "source": "raw/worldmap/hover2/008.png"
+  "source": "raw/worldmap/hover2/008.png",
+  "note": "Reached through the purple crystal gate on the north edge of Varn Necropolis. Nyxara, Medusa of the Rift (Lv64 boss) sits right at the entrance and one-shots ~4,500 HP characters; her bar reads \"Weaken it below 30% HP first\". The Oblivion Colossus spawns at Maw of the Rift."
  },
  {
   "map": "Whisperwood",
@@ -687,7 +688,7 @@
   ],
   "tooltip_captured": true,
   "source": "raw/worldmap/hover2/011.png",
-  "note": "West of Ashen Ruins, through the gate at the west end of the Ashen Ruins middle road. Morwen the Banshee Queen (Lv54 boss) is announced at Silent Crypts and roams to the Bone Garden, the Ashen Ruins entrance and the central waystone. The purple crystal gate on the north edge leads to Abyssal Rift."
+  "note": "West of Ashen Ruins, through the gate at the west end of the Ashen Ruins middle road. Morwen the Banshee Queen (Lv54 boss) is announced at Silent Crypts and roams to the Bone Garden, the Ashen Ruins entrance and the central waystone. The purple crystal gate on the north edge (straight north of the central waystone) leads to Abyssal Rift. Lich Lord Varn (Lv54 boss) one-shots ~4,500 HP characters with a red beam, respawns fast and roams to the waystone and the entrance; Bone Dragon Morthak roams too."
  },
  {
   "map": "Ashen Ruins",

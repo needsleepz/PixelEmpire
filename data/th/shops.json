@@ -15,7 +15,7 @@
    {"id": "revival-herb", "name": "สมุนไพรฟื้นใจ", "name_en": "Revival Herb", "price": 2500, "buy": "x1 / x5 / x10", "effect": "ชุบชีวิตสัตว์เลี้ยงที่หมดสติ 1 ตัว"},
    {"id": "town-warp", "name": "ม้วนกระดาษวาร์ปกลับเมือง", "name_en": "Town Warp Scroll", "price": 150, "buy": "x1 / x5 / x10", "effect": "วาร์ปกลับเมือง และทำให้ของที่เก็บระหว่างล่าปลอดภัย"},
    {"id": "spirit-tome", "name": "คัมภีร์ศรวิญญาณ", "name_en": "Spirit Arrow Tome", "price": 3000, "buy": "x1 / x5 / x10", "effect": "ช่วงเวลาหนึ่ง กระสุน/ลูกธนูของคุณทะลุทุกเป้าหมาย"},
-   {"id": "stat-reset", "name": "ม้วนรีเซ็ตสเตตัส", "name_en": "Stat Reset Scroll", "price": 5500, "buy": "x1", "effect": "คืนแต้มสเตตัสทั้งหมด"},
+   {"id": "stat-reset", "name": "ม้วนรีเซ็ตสเตตัส", "name_en": "Stat Reset Scroll", "price": 5500, "buy": "x1", "effect": "คืนแต้มสเตตัสทั้งหมด ใช้จากกระเป๋า ราคาเพิ่มตามเลเวล (ราว Lv 70 ราคา 36,000 ทอง)"},
    {"id": "oblivion", "name": "ม้วนแห่งการลืมเลือน", "name_en": "Scroll of Oblivion", "price": 1000000, "buy": "x1", "effect": "ลืมโหนดพาสซีฟทั้งหมดและคืนแต้มทั้งหมด"},
    {"id": "rebirth", "name": "คัมภีร์เกิดใหม่", "name_en": "Rebirth Tome", "price": 1500000, "buy": "x1", "effect": "รีเซ็ตสายอาชีพและคืนแต้มทั้งหมด เพื่อเลือกอาชีพใหม่"}
   ],

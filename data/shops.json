@@ -15,7 +15,7 @@
    {"id": "revival-herb", "name": "Revival Herb", "name_th": "สมุนไพรฟื้นใจ", "price": 2500, "buy": "x1 / x5 / x10", "effect": "Revives 1 fainted pet."},
    {"id": "town-warp", "name": "Town Warp Scroll", "name_th": "ม้วนกระดาษวาร์ปกลับเมือง", "price": 150, "buy": "x1 / x5 / x10", "effect": "Warps you to town and secures the loot you picked up while hunting."},
    {"id": "spirit-tome", "name": "Spirit Arrow Tome", "name_th": "คัมภีร์ศรวิญญาณ", "price": 3000, "buy": "x1 / x5 / x10", "effect": "For a while, your projectiles pierce every target."},
-   {"id": "stat-reset", "name": "Stat Reset Scroll", "name_th": "ม้วนรีเซ็ตสเตตัส", "price": 5500, "buy": "x1", "effect": "Refunds all attribute points."},
+   {"id": "stat-reset", "name": "Stat Reset Scroll", "name_th": "ม้วนรีเซ็ตสเตตัส", "price": 5500, "buy": "x1", "effect": "Refunds all attribute points; use it from the bag. The price rises with your level (36,000 gold seen around Lv 70)."},
    {"id": "oblivion", "name": "Scroll of Oblivion", "name_th": "ม้วนแห่งการลืมเลือน", "price": 1000000, "buy": "x1", "effect": "Forgets every passive node and refunds all points."},
    {"id": "rebirth", "name": "Rebirth Tome", "name_th": "คัมภีร์เกิดใหม่", "price": 1500000, "buy": "x1", "effect": "Resets your class line and refunds all points, so you can pick a new class."}
   ],

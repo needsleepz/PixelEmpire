@@ -250,3 +250,31 @@ Character panel:
   - Warrior → Paladin / Berserker / Warlord. The other base classes have three options each: Ranger → Marksman / Beastmaster / Shadowstalker; Mage → Elementalist / Chronomancer / Spellblade; Acolyte → Saint / Necromancer / Warlock.
   - Requirements: Lv35, the Trial of Ascension quest (defeat 150 Lv28+ monsters), an Ascension Sigil (dropped by bosses and mini-bosses of Lv25+), and 40+ in the main stat.
 - **Race reroll** (J): costs 50 diamonds per roll. An Epic or better race is guaranteed within 40 rolls.
+
+## Facts confirmed 2026-11-30 afternoon to 2026-12-01 (playing session, for the site update)
+
+- **Quest book (L)**: turn in finished bounties from the quest book while in town (select the quest, green "Turn in" / "ส่งเควส" bottom-right). Max 10 active quests.
+  - **Daily tab** (TH ประจำวัน) resets at midnight. Bounty Board dailies seen at Lv69-72: Cull the Wilds (60 monsters near your level, up to 8 below; ~161k XP), Elite Contract (2 elites, ~235k XP), Warlord's Head (take part in killing 1 boss within 10 levels; ~294-309k XP), Joint Patrol (30 monsters while in a party with a member on the same map; ~161k XP), Frenzied Hunt (reach Hunt Lv8 in one hunt; ~141-152k XP), Stable Supplies.
+  - Warlord's Head only counts for a character that actually hit the boss: a party member who did not damage it got no credit.
+  - **Bounties tab** (TH ล่าค่าหัว) gives very large EXP at Lv69-72: Wailing Night (Lv45 banshees, ~182k), Boss Slayer (Lv30, 5 bosses, ~131k), Harpy Season (Lv57, Snow Harpies at Wyvern Perch, ~303k), Hrimnir (Lv68 frost dragon, ~538k), Bone Dragon. Rewards scale with your level.
+  - **Mail tab**: like-goal rewards arrive here (e.g. Featherwing Eggs); claims sometimes need a second click.
+- **Status Reset scroll** (TH ม้วนรีเซ็ตสเตตัส) at the Merchant refunds all attribute points; use it from the bag ("Use"). Price rises with level: 5,500 early on, 25,500-26,000 seen in the Lv50s, 36,000 around Lv70. Class change also resets attribute points.
+- **Shop selling**: "Select all shown" + Sell sells all bag equipment shown by the current filter (incl. Rare/Epic). Run Equip best first.
+- **Pets**: Eldoria Pet Sanctuary (east of the Arena Master; Pet Healer, Stable Master, Egg Vendor, Pet Capsule Kiosk; compressing needs Lv200).
+  - Egg Vendor → Starlight Egg: 10,000 gold, 5 per day. Hatching needs free bag space.
+  - Starlight Egg odds: Common 44%, Uncommon 25%, Rare 16%, Epic 8.5%, Legendary 3%, God 0.5%.
+  - Traits seen: Scholar (owner +10% EXP, +2% cooldown reduction), Lucky (+2% crit, +4% evasion).
+  - Character panel (C) → Pets tab → pick a pet → Summon. "Active 0/1" means no pet is out; 1 active slot.
+- **Party**: a 4-player party showed an EXP bonus of x2.45, split by level. A server restart disbanded the party.
+- **Ascendancy**: P → second tab. Nodes cost 2 points; the tooltip says "click to learn" or "must connect to a learned node". Elementalist nodes taken: Fire +25%, Ice +25%, Elemental Echo (15% recast), Arcane Current (homing bolt per 100 MP spent).
+- **Field waystone**: standing on it shows "Loot secured" (banks unsecured gold without going to town).
+- **Server restarts/updates** reload everyone into Eldoria (no reconnect needed); the fountain Warp back still works afterwards. One restart cost ~78k unsecured gold.
+- **Admin events**: an Admin teleported everyone to Eldoria and handed out Santa Ribbon Egg x30 (2026-11-30).
+- **Potions**: an INT Mage/Elementalist uses ~50-100 MP potions an hour. A quickbar slot only auto-uses the potion type bound to it; other sizes in the bag are not used.
+- **Boss dangers (Lv65-72 characters)**:
+  - Lich Lord Varn (Lv54, Varn Necropolis): red beam one-shots ~4.5k HP; respawns fast and roams to the Varn waystone and entrance.
+  - Morwen the Banshee Queen (Lv54) camps the Varn waystone; Bone Dragon Morthak also roams Varn.
+  - Nyxara, Medusa of the Rift (Lv64) sits at the Abyssal Rift entrance, just north of the Varn crystal gate, and one-shots ~4.5k HP. Her bar says "Weaken it below 30% HP first".
+  - Gargoyle Matriarch roams the Ashen Ruins west gate and waystone.
+- **Fast route to Abyssal Rift**: Fallen Outskirts middle road west → Ashen Ruins waystone → west ~17 s → Varn waystone → straight north ~10 s → crystal gate (~3 min from town).
+- Dying costs some EXP (a few % of the bar), not only unsecured gold.
